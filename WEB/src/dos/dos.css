@@ -155,6 +155,35 @@
   mask: var(--dos-checker) 0 0 / 2px 2px;
 }
 
+/* A single shadow cell: ▒ in LightGray on Black. */
+.dos-shadow-cell {
+  background-color: var(--dos-black);
+}
+
+.dos-shadow-cell::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background-color: var(--dos-light-gray);
+  mask: var(--dos-checker) 0 0 / 2px 2px;
+}
+
+/* A box interior, like a Crt window: text past its edges is not shown. */
+.dos-window {
+  overflow: hidden;
+}
+
+/* Attribute bit 7: the VGA blinks the character about twice a second. */
+.dos-blink {
+  animation: dos-blink 534ms steps(1) infinite;
+}
+
+@keyframes dos-blink {
+  50% {
+    color: transparent;
+  }
+}
+
 /* TextColor(0..15) */
 .fg-0 {
   color: var(--dos-black);

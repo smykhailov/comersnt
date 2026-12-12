@@ -29,6 +29,8 @@ void i18n
     resources,
     supportedLngs: Object.keys(resources),
     fallbackLng: 'ru-RU',
+    // Several original strings are deliberately empty, such as untitled boxes.
+    returnEmptyString: true,
     detection: { order: ['navigator'], caches: [] },
     interpolation: { escapeValue: false },
   })

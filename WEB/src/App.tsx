@@ -1,12 +1,16 @@
 import { useEffect, useState } from 'react'
-import Footer from './components/Footer.tsx'
-import Header from './components/Header.tsx'
-import Main from './components/Main.tsx'
-import './dos/dos.css'
+import { Display } from './components/Display.tsx'
+import type { Screen } from './engine/screen.ts'
+import type { BrowserIO } from './platform/browserIo.ts'
+import { dosKey } from './platform/keyboard.ts'
 
-// Static entry screen. fg-N / bg-N in the components are the TextColor(N) /
-// TextBackground(N) calls of the Pascal routines they reproduce.
-function App() {
+interface AppProps {
+  screen: Screen
+  io: BrowserIO
+}
+
+/** Shows the game screen and feeds key presses to the engine; Alt+Enter toggles the size. */
+function App({ screen, io }: AppProps) {
   const [isNativeSize, setIsNativeSize] = useState(false)
 
   useEffect(() => {
@@ -22,23 +26,21 @@ function App() {
         if (!event.repeat) {
           setIsNativeSize((nativeSize) => !nativeSize)
         }
+        return
+      }
+      io.speaker.unlock()
+      const bytes = dosKey(event)
+      if (bytes) {
+        event.preventDefault()
+        io.press(bytes)
       }
     }
 
     window.addEventListener('keydown', handleKeyDown)
     return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [])
+  }, [io])
 
-  return (
-    <div
-      className={`dos-screen fg-7 bg-0${isNativeSize ? ' dos-screen-native' : ''}`}
-      aria-keyshortcuts="Alt+Enter"
-    >
-      <Header />
-      <Main />
-      <Footer />
-    </div>
-  )
+  return <Display screen={screen} nativeSize={isNativeSize} />
 }
 
 export default App

@@ -4,5 +4,6 @@ import type ruRu from './strings.ru-ru.json'
 declare module 'i18next' {
   interface CustomTypeOptions {
     resources: { translation: typeof ruRu }
+    returnEmptyString: true
   }
 }
