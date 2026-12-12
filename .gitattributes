@@ -1,0 +1,14 @@
+# Text files are stored with LF and checked out with CRLF on every platform: the DOS
+# toolchain needs CRLF, and WEB's EditorConfig and Prettier settings require it.
+* text=auto eol=crlf
+
+# DOS sources hold raw CP866 bytes. Git converts only their line endings, never the
+# encoding; do not add a working-tree-encoding attribute.
+*.[Pp][Aa][Ss] text eol=crlf
+*.[Aa][Ss][Mm] text eol=crlf
+*.[Ii][Nn][Cc] text eol=crlf
+
+*.woff binary
+*.woff2 binary
+*.png binary
+*.ico binary

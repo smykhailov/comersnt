@@ -1,0 +1,38 @@
+{
+  "publisher": "Rada Ltd.",
+  "releaseYear": "1991",
+  "gameTitle": "Коммерсантъ",
+  "hud": {
+    "today": "Сегодня :",
+    "accountBalance": "У Вас на счету:",
+    "debts": "Вы должны     :",
+    "loans": "Вам должны    :",
+    "profit": "Итого прибыль :",
+    "houseFee": "Плата за дом :",
+    "landFee": "Плата за землю :",
+    "creditInterest": "Процент под кредит:",
+    "loanInterest": "Процент под долг  :",
+    "incomeTax": "Подоходный налог:",
+    "businessStatus": "BC:"
+  },
+  "weekdays": ["Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота", "ВОСКРЕСЕНЬЕ"],
+  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "cash": {
+    "currency_one": "Гробль",
+    "currency_few": "Гробля",
+    "currency_many": "Гроблей",
+    "currency_other": "Гробля",
+    "scaledCurrency": "Гроблей",
+    "million": "млн",
+    "billion": "млрд",
+    "trillion": "трлн"
+  },
+  "menu": {
+    "bank": "Банк",
+    "market": "Рынок",
+    "exchange": "Биржа",
+    "household": "Хозяйство",
+    "secretary": "Секретарь",
+    "exit": "Выход"
+  }
+}

@@ -1,0 +1,482 @@
+; Original load-relative segment 1400.
+section .seg1400 align=1 start=93184 vstart=0
+
+Proc_1400_0000:
+    L_1400_0000: push bp
+    L_1400_0001: mov bp, sp
+    L_1400_0003: call 0x30
+    L_1400_0006: mov di, 0x48fe
+    L_1400_0009: push ds
+    L_1400_000A: push di
+    L_1400_000B: push cs
+    L_1400_000C: call 0x32e
+    L_1400_000F: mov di, 0x48fe
+    L_1400_0012: push ds
+    L_1400_0013: push di
+    L_1400_0014: call word 0x1462:0x14BE
+    L_1400_0019: mov di, 0x49fe
+    L_1400_001C: push ds
+    L_1400_001D: push di
+    L_1400_001E: push cs
+    L_1400_001F: call 0x32e
+    L_1400_0022: mov di, 0x49fe
+    L_1400_0025: push ds
+    L_1400_0026: push di
+    L_1400_0027: call word 0x1462:0x14C3
+    L_1400_002C: mov sp, bp
+    L_1400_002E: pop bp
+    L_1400_002F: retf
+
+Proc_1400_0030:
+    L_1400_0030: mov ah, 0xf
+    L_1400_0032: call 0x608
+    L_1400_0035: cmp al, 7
+    L_1400_0037: je short 0x43
+    L_1400_0039: cmp al, 3
+    L_1400_003B: jbe short 0x43
+    L_1400_003D: mov ax, 3
+    L_1400_0040: call 0x99
+    L_1400_0043: call 0xe7
+    L_1400_0046: mov ah, 8
+    L_1400_0048: db 0x32, 0xFF ; xor bh, bh
+    L_1400_004A: call 0x608
+    L_1400_004D: db 0x8A, 0xC4 ; mov al, ah
+    L_1400_004F: and al, 0x7f
+    L_1400_0051: mov byte [0x48fa], al
+    L_1400_0054: mov byte [0x48f0], al
+    L_1400_0057: db 0x33, 0xC0 ; xor ax, ax
+    L_1400_0059: mov byte [0x48eb], al
+    L_1400_005C: mov byte [0x48fb], al
+    L_1400_005F: mov byte [0x48fc], al
+    L_1400_0062: inc ax
+    L_1400_0063: mov byte [0x48ea], al
+    L_1400_0066: mov ax, 0x40
+    L_1400_0069: mov es, ax
+    L_1400_006B: mov di, 0x6c
+    L_1400_006E: mov al, byte [es:di]
+    L_1400_0071: cmp al, byte [es:di]
+    L_1400_0074: je short 0x71
+    L_1400_0076: mov al, byte [es:di]
+    L_1400_0079: mov cx, 0xffff
+    L_1400_007C: call 0x2be
+    L_1400_007F: mov ax, 0x37
+    L_1400_0082: xchg cx, ax
+    L_1400_0083: not ax
+    L_1400_0085: db 0x33, 0xD2 ; xor dx, dx
+    L_1400_0087: div cx
+    L_1400_0089: mov word [0x48f6], ax
+    L_1400_008C: push ds
+    L_1400_008D: push cs
+    L_1400_008E: pop ds
+    L_1400_008F: mov dx, 0x12f
+    L_1400_0092: mov ax, 0x251b
+    L_1400_0095: int 0x21
+    L_1400_0097: pop ds
+    L_1400_0098: ret
+
+Proc_1400_0099:
+    L_1400_0099: mov dx, 0x40
+    L_1400_009C: mov es, dx
+    L_1400_009E: and byte [es:0x87], 0xfe
+    L_1400_00A4: cmp al, 7
+    L_1400_00A6: je short 0xae
+    L_1400_00A8: cmp al, 4
+    L_1400_00AA: jb short 0xae
+    L_1400_00AC: mov al, 3
+    L_1400_00AE: push ax
+    L_1400_00AF: mov ah, 0
+    L_1400_00B1: call 0x608
+    L_1400_00B4: pop ax
+    L_1400_00B5: db 0x0A, 0xE4 ; or ah, ah
+    L_1400_00B7: je short 0xe6
+    L_1400_00B9: mov ax, 0x1112
+    L_1400_00BC: mov bl, 0
+    L_1400_00BE: call 0x608
+    L_1400_00C1: mov ax, 0x1130
+    L_1400_00C4: mov bh, 0
+    L_1400_00C6: mov dl, 0
+    L_1400_00C8: call 0x608
+    L_1400_00CB: cmp dl, 0x2a
+    L_1400_00CE: jne short 0xe6
+    L_1400_00D0: or byte [es:0x87], 1
+    L_1400_00D6: mov ax, 0x100
+    L_1400_00D9: mov cx, 0x600
+    L_1400_00DC: call 0x608
+    L_1400_00DF: mov ah, 0x12
+    L_1400_00E1: mov bl, 0x20
+    L_1400_00E3: call 0x608
+    L_1400_00E6: ret
+
+Proc_1400_00E7:
+    L_1400_00E7: mov ah, 0xf
+    L_1400_00E9: call 0x608
+    L_1400_00EC: push ax
+    L_1400_00ED: mov ax, 0x1130
+    L_1400_00F0: mov bh, 0
+    L_1400_00F2: mov dl, 0
+    L_1400_00F4: call 0x608
+    L_1400_00F7: pop ax
+    L_1400_00F8: mov cl, 0
+    L_1400_00FA: db 0x0A, 0xD2 ; or dl, dl
+    L_1400_00FC: jne short 0x106
+    L_1400_00FE: mov dl, 0x18
+    L_1400_0100: cmp al, 3
+    L_1400_0102: ja short 0x106
+    L_1400_0104: mov cl, 1
+    L_1400_0106: db 0x8A, 0xF2 ; mov dh, dl
+    L_1400_0108: db 0x8A, 0xD4 ; mov dl, ah
+    L_1400_010A: dec dl
+    L_1400_010C: mov ah, 0
+    L_1400_010E: cmp dh, 0x18
+    L_1400_0111: jbe short 0x115
+    L_1400_0113: mov ah, 1
+    L_1400_0115: mov word [0x48ee], ax
+    L_1400_0118: mov word [0x48f8], dx
+    L_1400_011C: mov byte [0x48ed], cl
+    L_1400_0120: mov byte [0x48ec], 1
+    L_1400_0125: db 0x33, 0xC0 ; xor ax, ax
+    L_1400_0127: mov word [0x48f2], ax
+    L_1400_012A: mov word [0x48f4], dx
+    L_1400_012E: ret
+    D_1400_012F: db 0x50, 0x1E, 0xB8, 0x29, 0x16, 0x8E, 0xD8, 0x80, 0x3E, 0xEA, 0x48, 0x00, 0x74, 0x05, 0xC6, 0x06 ; P..)....>.H.t...
+    D_1400_013F: db 0xFC, 0x48, 0x01, 0x1F, 0x58, 0xCF ; .H..X.
+
+Proc_1400_0145:
+    L_1400_0145: cmp byte [0x48fc], 0
+    L_1400_014A: jne short 0x14d
+    L_1400_014C: ret
+    L_1400_014D: mov byte [0x48fc], 0
+    L_1400_0152: mov ah, 1
+    L_1400_0154: int 0x16
+    L_1400_0156: je short 0x15e
+    L_1400_0158: mov ah, 0
+    L_1400_015A: int 0x16
+    L_1400_015C: jmp short 0x152
+    L_1400_015E: mov al, 0x5e
+    L_1400_0160: call 0x47b
+    L_1400_0163: mov al, 0x43
+    L_1400_0165: call 0x47b
+    L_1400_0168: call 0x474
+    L_1400_016B: int 0x23
+    L_1400_016D: db 0x8B, 0xDC ; mov bx, sp
+    L_1400_016F: mov ax, word [ss:bx + 4]
+    L_1400_0173: call 0x99
+    L_1400_0176: call 0xe7
+    L_1400_0179: mov al, byte [0x48fa]
+    L_1400_017C: mov byte [0x48f0], al
+    L_1400_017F: retf 2
+
+Proc_1400_0182:
+    L_1400_0182: db 0x8B, 0xDC ; mov bx, sp
+    L_1400_0184: mov dl, byte [ss:bx + 0xa]
+    L_1400_0188: mov dh, byte [ss:bx + 8]
+    L_1400_018C: mov cl, byte [ss:bx + 6]
+    L_1400_0190: mov ch, byte [ss:bx + 4]
+    L_1400_0194: db 0x3A, 0xD1 ; cmp dl, cl
+    L_1400_0196: ja short 0x1bf
+    L_1400_0198: db 0x3A, 0xF5 ; cmp dh, ch
+    L_1400_019A: ja short 0x1bf
+    L_1400_019C: dec dl
+    L_1400_019E: js short 0x1bf
+    L_1400_01A0: dec dh
+    L_1400_01A2: js short 0x1bf
+    L_1400_01A4: dec cl
+    L_1400_01A6: cmp cl, byte [0x48f8]
+    L_1400_01AA: ja short 0x1bf
+    L_1400_01AC: dec ch
+    L_1400_01AE: cmp ch, byte [0x48f9]
+    L_1400_01B2: ja short 0x1bf
+    L_1400_01B4: mov word [0x48f2], dx
+    L_1400_01B8: mov word [0x48f4], cx
+    L_1400_01BC: call 0x4fc
+    L_1400_01BF: retf 8
+
+Proc_1400_01C2:
+    L_1400_01C2: mov ax, 0x600
+    L_1400_01C5: mov bh, byte [0x48f0]
+    L_1400_01C9: mov cx, word [0x48f2]
+    L_1400_01CD: mov dx, word [0x48f4]
+    L_1400_01D1: call 0x608
+    L_1400_01D4: mov dx, word [0x48f2]
+    L_1400_01D8: call 0x4fc
+    L_1400_01DB: retf
+
+Proc_1400_01DC:
+    L_1400_01DC: call 0x4f5
+    L_1400_01DF: mov ax, 0x600
+    L_1400_01E2: mov bh, byte [0x48f0]
+    L_1400_01E6: db 0x8B, 0xCA ; mov cx, dx
+    L_1400_01E8: mov dl, byte [0x48f4]
+    L_1400_01EC: call 0x608
+    L_1400_01EF: retf
+    D_1400_01F0: db 0xB8, 0x01, 0x07, 0xEB, 0x03, 0xB8, 0x01, 0x06, 0x50, 0xE8, 0xF9, 0x02, 0x58, 0x8A, 0x3E, 0xF0 ; ........P...X.>.
+    D_1400_0200: db 0x48, 0x8A, 0x0E, 0xF2, 0x48, 0x8A, 0xEE, 0x8B, 0x16, 0xF4, 0x48, 0x3A, 0xEE, 0x75, 0x02, 0x32 ; H...H.....H:.u.2
+    D_1400_0210: db 0xC0, 0xE8, 0xF4, 0x03, 0xCB ; .....
+
+Proc_1400_0215:
+    L_1400_0215: db 0x8B, 0xDC ; mov bx, sp
+    L_1400_0217: mov dl, byte [ss:bx + 6]
+    L_1400_021B: mov dh, byte [ss:bx + 4]
+    L_1400_021F: dec dl
+    L_1400_0221: add dl, byte [0x48f2]
+    L_1400_0225: jb short 0x23e
+    L_1400_0227: cmp dl, byte [0x48f4]
+    L_1400_022B: ja short 0x23e
+    L_1400_022D: dec dh
+    L_1400_022F: add dh, byte [0x48f3]
+    L_1400_0233: jb short 0x23e
+    L_1400_0235: cmp dh, byte [0x48f5]
+    L_1400_0239: ja short 0x23e
+    L_1400_023B: call 0x4fc
+    L_1400_023E: retf 4
+
+Proc_1400_0241:
+    L_1400_0241: call 0x4f5
+    L_1400_0244: db 0x8A, 0xC2 ; mov al, dl
+    L_1400_0246: sub al, byte [0x48f2]
+    L_1400_024A: inc al
+    L_1400_024C: retf
+
+Proc_1400_024D:
+    L_1400_024D: call 0x4f5
+    L_1400_0250: db 0x8A, 0xC6 ; mov al, dh
+    L_1400_0252: sub al, byte [0x48f3]
+    L_1400_0256: inc al
+    L_1400_0258: retf
+
+Proc_1400_0259:
+    L_1400_0259: db 0x8B, 0xDC ; mov bx, sp
+    L_1400_025B: mov al, byte [ss:bx + 4]
+    L_1400_025F: test al, 0xf0
+    L_1400_0261: je short 0x267
+    L_1400_0263: and al, 0xf
+    L_1400_0265: or al, 0x80
+    L_1400_0267: and byte [0x48f0], 0x70
+    L_1400_026C: or byte [0x48f0], al
+    L_1400_0270: retf 2
+
+Proc_1400_0273:
+    L_1400_0273: db 0x8B, 0xDC ; mov bx, sp
+    L_1400_0275: mov al, byte [ss:bx + 4]
+    L_1400_0279: and al, 7
+    L_1400_027B: mov cl, 4
+    L_1400_027D: shl al, cl
+    L_1400_027F: and byte [0x48f0], 0x8f
+    L_1400_0284: or byte [0x48f0], al
+    L_1400_0288: retf 2
+    D_1400_028B: db 0x80, 0x26, 0xF0, 0x48, 0xF7, 0xCB, 0x80, 0x0E, 0xF0, 0x48, 0x08, 0xCB, 0xA0, 0xFA, 0x48, 0xA2 ; .&.H.....H....H.
+    D_1400_029B: db 0xF0, 0x48, 0xCB ; .H.
+
+Proc_1400_029E:
+    L_1400_029E: db 0x8B, 0xDC ; mov bx, sp
+    L_1400_02A0: mov dx, word [ss:bx + 4]
+    L_1400_02A4: db 0x0B, 0xD2 ; or dx, dx
+    L_1400_02A6: je short 0x2bb
+    L_1400_02A8: db 0x33, 0xFF ; xor di, di
+    L_1400_02AA: mov es, di
+    L_1400_02AC: mov al, byte [es:di]
+    L_1400_02AF: mov bx, word [0x48f6]
+    L_1400_02B3: db 0x8B, 0xCB ; mov cx, bx
+    L_1400_02B5: call 0x2be
+    L_1400_02B8: dec dx
+    L_1400_02B9: jne short 0x2b3
+    L_1400_02BB: retf 2
+
+Proc_1400_02BE:
+    L_1400_02BE: cmp al, byte [es:di]
+    L_1400_02C1: jne short 0x2c5
+    L_1400_02C3: loop 0x2be
+    L_1400_02C5: ret
+
+Proc_1400_02C6:
+    L_1400_02C6: db 0x8B, 0xDC ; mov bx, sp
+    L_1400_02C8: mov bx, word [ss:bx + 4]
+    L_1400_02CC: mov ax, 0x34dd
+    L_1400_02CF: mov dx, 0x12
+    L_1400_02D2: db 0x3B, 0xD3 ; cmp dx, bx
+    L_1400_02D4: jae short 0x2f0
+    L_1400_02D6: div bx
+    L_1400_02D8: db 0x8B, 0xD8 ; mov bx, ax
+    L_1400_02DA: in al, 0x61
+    L_1400_02DC: test al, 3
+    L_1400_02DE: jne short 0x2e8
+    L_1400_02E0: or al, 3
+    L_1400_02E2: out 0x61, al
+    L_1400_02E4: mov al, 0xb6
+    L_1400_02E6: out 0x43, al
+    L_1400_02E8: db 0x8A, 0xC3 ; mov al, bl
+    L_1400_02EA: out 0x42, al
+    L_1400_02EC: db 0x8A, 0xC7 ; mov al, bh
+    L_1400_02EE: out 0x42, al
+    L_1400_02F0: retf 2
+
+Proc_1400_02F3:
+    L_1400_02F3: in al, 0x61
+    L_1400_02F5: and al, 0xfc
+    L_1400_02F7: out 0x61, al
+    L_1400_02F9: retf
+
+Proc_1400_02FA:
+    L_1400_02FA: cmp byte [0x48fb], 0
+    L_1400_02FF: jne short 0x309
+    L_1400_0301: mov ah, 1
+    L_1400_0303: int 0x16
+    L_1400_0305: mov al, 0
+    L_1400_0307: je short 0x30b
+    L_1400_0309: mov al, 1
+    L_1400_030B: retf
+
+Proc_1400_030C:
+    L_1400_030C: mov al, byte [0x48fb]
+    L_1400_030F: mov byte [0x48fb], 0
+    L_1400_0314: db 0x0A, 0xC0 ; or al, al
+    L_1400_0316: jne short 0x32a
+    L_1400_0318: db 0x32, 0xE4 ; xor ah, ah
+    L_1400_031A: int 0x16
+    L_1400_031C: db 0x0A, 0xC0 ; or al, al
+    L_1400_031E: jne short 0x32a
+    L_1400_0320: mov byte [0x48fb], ah
+    L_1400_0324: db 0x0A, 0xE4 ; or ah, ah
+    L_1400_0326: jne short 0x32a
+    L_1400_0328: mov al, 3
+    L_1400_032A: call 0x145
+    L_1400_032D: retf
+
+Proc_1400_032E:
+    L_1400_032E: db 0x8B, 0xDC ; mov bx, sp
+    L_1400_0330: push ds
+    L_1400_0331: lds di, [ss:bx + 4]
+    L_1400_0335: mov word [di + 2], 0xd7b0
+    L_1400_033A: mov word [di + 4], 0x80
+    L_1400_033F: lea ax, [di + 0x80]
+    L_1400_0343: mov word [di + 0xc], ax
+    L_1400_0346: mov word [di + 0xe], ds
+    L_1400_0349: mov word [di + 0x10], 0x359
+    L_1400_034E: mov word [di + 0x12], cs
+    L_1400_0351: mov byte [di + 0x30], 0
+    L_1400_0355: pop ds
+    L_1400_0356: retf 4
+    D_1400_0359: db 0x8B, 0xDC, 0x1E, 0x36, 0xC5, 0x7F, 0x04, 0xB8, 0x91, 0x03, 0xBB, 0x6F, 0x04, 0x8B, 0xCB, 0x81 ; ...6.......o....
+    D_1400_0369: db 0x7D, 0x02, 0xB1, 0xD7, 0x74, 0x0A, 0xC7, 0x45, 0x02, 0xB2, 0xD7, 0xB8, 0x3E, 0x04, 0x8B, 0xD8 ; }...t..E....>...
+    D_1400_0379: db 0x89, 0x45, 0x14, 0x8C, 0x4D, 0x16, 0x89, 0x5D, 0x18, 0x8C, 0x4D, 0x1A, 0x89, 0x4D, 0x1C, 0x8C ; .E..M..]..M..M..
+    D_1400_0389: db 0x4D, 0x1E, 0x33, 0xC0, 0x1F, 0xCA, 0x04, 0x00, 0x55, 0x8B, 0xEC, 0xC4, 0x7E, 0x06, 0x26, 0x8B ; M.3.....U...~.&.
+    D_1400_0399: db 0x55, 0x04, 0x4A, 0x4A, 0x26, 0x8B, 0x75, 0x08, 0x26, 0xC4, 0x7D, 0x0C, 0x33, 0xDB, 0xC6, 0x06 ; U.JJ&.u.&.}.3...
+    D_1400_03A9: db 0xFB, 0x48, 0x00, 0x0E, 0xE8, 0x5C, 0xFF, 0xB9, 0x01, 0x00, 0x3C, 0x08, 0x74, 0x34, 0x3C, 0x13 ; .H...\....<.t4<.
+    D_1400_03B9: db 0x74, 0x30, 0x3C, 0x04, 0x74, 0x44, 0x49, 0x3C, 0x1B, 0x74, 0x27, 0x3C, 0x01, 0x74, 0x23, 0x3C ; t0<.tDI<.t'<.t#<
+    D_1400_03C9: db 0x06, 0x74, 0x37, 0x3C, 0x1A, 0x74, 0x46, 0x3C, 0x0D, 0x74, 0x4F, 0x3C, 0x20, 0x72, 0xCF, 0x3B ; .t7<.tF<.tO< r.;
+    D_1400_03D9: db 0xDA, 0x74, 0xCB, 0x26, 0x88, 0x01, 0x43, 0xE8, 0x98, 0x00, 0x3B, 0xDE, 0x76, 0xC0, 0x8B, 0xF3 ; .t.&..C...;.v...
+    D_1400_03E9: db 0xEB, 0xBC, 0x0B, 0xDB, 0x74, 0xB8, 0xB0, 0x08, 0xE8, 0x87, 0x00, 0xB0, 0x20, 0xE8, 0x82, 0x00 ; ....t....... ...
+    D_1400_03F9: db 0xB0, 0x08, 0xE8, 0x7D, 0x00, 0x4B, 0xE2, 0xEA, 0xEB, 0xA4, 0x3B, 0xDE, 0x74, 0xA0, 0x26, 0x8A ; ...}.K....;.t.&.
+    D_1400_0409: db 0x01, 0x3C, 0x20, 0x72, 0x99, 0xE8, 0x6A, 0x00, 0x43, 0xE2, 0xEF, 0xEB, 0x91, 0x80, 0x3E, 0xEB ; .< r..j.C.....>.
+    D_1400_0419: db 0x48, 0x00, 0x74, 0x8A, 0x26, 0x88, 0x01, 0x43, 0xEB, 0x0A, 0xE8, 0x4E, 0x00, 0x26, 0xC7, 0x01 ; H.t.&..C...N.&..
+    D_1400_0429: db 0x0D, 0x0A, 0x43, 0x43, 0xC4, 0x7E, 0x06, 0x33, 0xC0, 0x26, 0x89, 0x45, 0x08, 0x26, 0x89, 0x5D ; ..CC.~.3.&.E.&.]
+    D_1400_0439: db 0x0A, 0x5D, 0xCA, 0x04, 0x00, 0x8B, 0xDC, 0x36, 0xC4, 0x7F, 0x04, 0x26, 0x8B, 0x4D, 0x08, 0x26 ; .].....6...&.M.&
+    D_1400_0449: db 0x29, 0x4D, 0x08, 0xE3, 0x19, 0x26, 0xC4, 0x7D, 0x0C, 0x80, 0x3E, 0xEC, 0x48, 0x00, 0x75, 0x0B ; )M...&.}..>.H.u.
+    D_1400_0459: db 0x26, 0x8A, 0x05, 0xE8, 0x1C, 0x00, 0x47, 0xE2, 0xF7, 0xEB, 0x03, 0xE8, 0x9C, 0x00, 0xE8, 0xDB ; &.....G.........
+    D_1400_0469: db 0xFC, 0x33, 0xC0, 0xCA, 0x04, 0x00, 0x33, 0xC0, 0xCA, 0x04, 0x00 ; .3....3....
+
+Proc_1400_0474:
+    L_1400_0474: mov al, 0xd
+    L_1400_0476: call 0x47b
+    L_1400_0479: mov al, 0xa
+
+Proc_1400_047B:
+    L_1400_047B: push bx
+    L_1400_047C: push cx
+    L_1400_047D: push dx
+    L_1400_047E: push es
+    L_1400_047F: push ax
+    L_1400_0480: call 0x4f5
+    L_1400_0483: pop ax
+    L_1400_0484: cmp al, 7
+    L_1400_0486: je short 0x4b2
+    L_1400_0488: cmp al, 8
+    L_1400_048A: je short 0x4b9
+    L_1400_048C: cmp al, 0xd
+    L_1400_048E: je short 0x4c3
+    L_1400_0490: cmp al, 0xa
+    L_1400_0492: je short 0x4c9
+    L_1400_0494: mov ah, 9
+    L_1400_0496: mov bl, byte [0x48f0]
+    L_1400_049A: db 0x32, 0xFF ; xor bh, bh
+    L_1400_049C: mov cx, 1
+    L_1400_049F: push dx
+    L_1400_04A0: call 0x608
+    L_1400_04A3: pop dx
+    L_1400_04A4: inc dl
+    L_1400_04A6: cmp dl, byte [0x48f4]
+    L_1400_04AA: jbe short 0x4cc
+    L_1400_04AC: mov dl, byte [0x48f2]
+    L_1400_04B0: jmp short 0x4c9
+    L_1400_04B2: mov ah, 0xe
+    L_1400_04B4: call 0x608
+    L_1400_04B7: jmp short 0x4cc
+    L_1400_04B9: cmp dl, byte [0x48f2]
+    L_1400_04BD: je short 0x4cc
+    L_1400_04BF: dec dl
+    L_1400_04C1: jmp short 0x4cc
+    L_1400_04C3: mov dl, byte [0x48f2]
+    L_1400_04C7: jmp short 0x4cc
+    L_1400_04C9: call 0x4d4
+    L_1400_04CC: call 0x4fc
+    L_1400_04CF: pop es
+    L_1400_04D0: pop dx
+    L_1400_04D1: pop cx
+    L_1400_04D2: pop bx
+    L_1400_04D3: ret
+
+Proc_1400_04D4:
+    L_1400_04D4: inc dh
+    L_1400_04D6: cmp dh, byte [0x48f5]
+    L_1400_04DA: jbe short 0x4f4
+    L_1400_04DC: dec dh
+    L_1400_04DE: push cx
+    L_1400_04DF: push dx
+    L_1400_04E0: mov ax, 0x601
+    L_1400_04E3: mov bh, byte [0x48f0]
+    L_1400_04E7: mov cx, word [0x48f2]
+    L_1400_04EB: mov dx, word [0x48f4]
+    L_1400_04EF: call 0x608
+    L_1400_04F2: pop dx
+    L_1400_04F3: pop cx
+    L_1400_04F4: ret
+
+Proc_1400_04F5:
+    L_1400_04F5: mov ah, 3
+    L_1400_04F7: db 0x32, 0xFF ; xor bh, bh
+    L_1400_04F9: jmp near 0x608
+
+Proc_1400_04FC:
+    L_1400_04FC: mov ah, 2
+    L_1400_04FE: db 0x32, 0xFF ; xor bh, bh
+    L_1400_0500: jmp near 0x608
+    D_1400_0503: db 0x1E, 0xB8, 0x40, 0x00, 0x8E, 0xD8, 0x8B, 0x16, 0x50, 0x00, 0x1F, 0x8B, 0xDA, 0x8B, 0xF7, 0x26 ; ..@.....P......&
+    D_1400_0513: db 0x8A, 0x05, 0x3C, 0x07, 0x74, 0x21, 0x3C, 0x08, 0x74, 0x2C, 0x3C, 0x0A, 0x74, 0x35, 0x3C, 0x0D ; ..<.t!<.t,<.t5<.
+    D_1400_0523: db 0x74, 0x39, 0x47, 0xFE, 0xC2, 0x3A, 0x16, 0xF4, 0x48, 0x76, 0x3C, 0xE8, 0x6F, 0x00, 0xE8, 0xA0 ; t9G..:..Hv<.o...
+    D_1400_0533: db 0xFF, 0x8A, 0x16, 0xF2, 0x48, 0xEB, 0x2C, 0xE8, 0x63, 0x00, 0x51, 0x52, 0xB8, 0x07, 0x0E, 0xE8 ; ....H.,.c.QR....
+    D_1400_0543: db 0xC3, 0x00, 0x5A, 0x59, 0xEB, 0x1C, 0xE8, 0x54, 0x00, 0x3A, 0x16, 0xF2, 0x48, 0x74, 0x13, 0xFE ; ..ZY...T.:..Ht..
+    D_1400_0553: db 0xCA, 0xEB, 0x0F, 0xE8, 0x47, 0x00, 0xE8, 0x78, 0xFF, 0xEB, 0x07, 0xE8, 0x3F, 0x00, 0x8A, 0x16 ; ....G..x....?...
+    D_1400_0563: db 0xF2, 0x48, 0x47, 0x8B, 0xF7, 0x8B, 0xDA, 0xE2, 0xA6, 0xE8, 0x31, 0x00, 0x1E, 0xB8, 0x40, 0x00 ; .HG.......1...@.
+    D_1400_0573: db 0x8E, 0xD8, 0x89, 0x16, 0x50, 0x00, 0x8A, 0xC6, 0xF6, 0x26, 0x4A, 0x00, 0x32, 0xF6, 0x03, 0xC2 ; ....P....&J.2...
+    D_1400_0583: db 0x8B, 0xC8, 0x8B, 0x16, 0x63, 0x00, 0xB0, 0x0E, 0xEE, 0xEB, 0x00, 0x8A, 0xC5, 0x42, 0xEE, 0xEB ; ....c........B..
+    D_1400_0593: db 0x00, 0x4A, 0xB0, 0x0F, 0xEE, 0xEB, 0x00, 0x8A, 0xC1, 0x42, 0xEE, 0x1F, 0xC3, 0x3B, 0xF7, 0x74 ; .J.......B...;.t
+    D_1400_05A3: db 0x63, 0x51, 0x52, 0x57, 0x1E, 0x06, 0x8B, 0xCF, 0x2B, 0xCE, 0x8A, 0x16, 0xED, 0x48, 0x8A, 0x36 ; cQRW....+....H.6
+    D_1400_05B3: db 0xF0, 0x48, 0xB8, 0x40, 0x00, 0x8E, 0xD8, 0x8A, 0xC7, 0xF6, 0x26, 0x4A, 0x00, 0x32, 0xFF, 0x03 ; .H.@......&J.2..
+    D_1400_05C3: db 0xC3, 0xD1, 0xE0, 0x8B, 0xF8, 0x8B, 0xDA, 0x8B, 0x16, 0x63, 0x00, 0x83, 0xC2, 0x06, 0xB8, 0x00 ; .........c......
+    D_1400_05D3: db 0xB8, 0x80, 0x3E, 0x49, 0x00, 0x07, 0x75, 0x02, 0xB4, 0xB0, 0x06, 0x1F, 0x8E, 0xC0, 0xFC, 0x0A ; ..>I..u.........
+    D_1400_05E3: db 0xDB, 0x74, 0x16, 0xAC, 0x8A, 0xD8, 0xEC, 0xA8, 0x01, 0x75, 0xFB, 0xFA, 0xEC, 0xA8, 0x01, 0x74 ; .t.......u.....t
+    D_1400_05F3: db 0xFB, 0x8B, 0xC3, 0xAB, 0xFB, 0xE2, 0xEC, 0xEB, 0x06, 0x8A, 0xE7, 0xAC, 0xAB, 0xE2, 0xFC, 0x07 ; ................
+    D_1400_0603: db 0x1F, 0x5F, 0x5A, 0x59, 0xC3 ; ._ZY.
+
+Proc_1400_0608:
+    L_1400_0608: push si
+    L_1400_0609: push di
+    L_1400_060A: push bp
+    L_1400_060B: push es
+    L_1400_060C: int 0x10
+    L_1400_060E: pop es
+    L_1400_060F: pop bp
+    L_1400_0610: pop di
+    L_1400_0611: pop si
+    L_1400_0612: ret
+    D_1400_0613: db 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 ; .............

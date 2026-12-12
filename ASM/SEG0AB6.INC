@@ -1,0 +1,3200 @@
+; Original load-relative segment 0AB6.
+section .seg0AB6 align=1 start=55136 vstart=0
+
+Proc_0AB6_0000:
+    L_0AB6_0000: push bp
+    L_0AB6_0001: mov bp, sp
+    L_0AB6_0003: mov ax, 8
+    L_0AB6_0006: call word 0x1462:0x0244
+    L_0AB6_000B: sub sp, 8
+    L_0AB6_000E: mov al, byte [0x48f2]
+    L_0AB6_0011: xor ah, ah
+    L_0AB6_0013: inc ax
+    L_0AB6_0014: mov byte [bp - 3], al
+    L_0AB6_0017: mov al, byte [0x48f3]
+    L_0AB6_001A: xor ah, ah
+    L_0AB6_001C: inc ax
+    L_0AB6_001D: mov byte [bp - 4], al
+    L_0AB6_0020: mov al, byte [0x48f4]
+    L_0AB6_0023: xor ah, ah
+    L_0AB6_0025: inc ax
+    L_0AB6_0026: mov byte [bp - 5], al
+    L_0AB6_0029: mov al, byte [0x48f5]
+    L_0AB6_002C: xor ah, ah
+    L_0AB6_002E: inc ax
+    L_0AB6_002F: mov byte [bp - 6], al
+    L_0AB6_0032: mov al, byte [bp - 5]
+    L_0AB6_0035: mov byte [bp - 7], al
+    L_0AB6_0038: mov al, byte [bp - 3]
+    L_0AB6_003B: cmp al, byte [bp - 7]
+    L_0AB6_003E: ja short 0x91
+    L_0AB6_0040: mov byte [bp - 1], al
+    L_0AB6_0043: jmp short 0x48
+    L_0AB6_0045: inc byte [bp - 1]
+    L_0AB6_0048: mov al, byte [bp - 6]
+    L_0AB6_004B: mov byte [bp - 8], al
+    L_0AB6_004E: mov al, byte [bp - 4]
+    L_0AB6_0051: cmp al, byte [bp - 8]
+    L_0AB6_0054: ja short 0x89
+    L_0AB6_0056: mov byte [bp - 2], al
+    L_0AB6_0059: jmp short 0x5e
+    L_0AB6_005B: inc byte [bp - 2]
+    L_0AB6_005E: mov al, byte [bp + 4]
+    L_0AB6_0061: push ax
+    L_0AB6_0062: mov al, byte [bp - 1]
+    L_0AB6_0065: xor ah, ah
+    L_0AB6_0067: push ax
+    L_0AB6_0068: mov al, byte [bp - 2]
+    L_0AB6_006B: xor ah, ah
+    L_0AB6_006D: push ax
+    L_0AB6_006E: call word 0x0DB6:0x03DC
+    L_0AB6_0073: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0075: shl di, 1
+    L_0AB6_0077: mov si, 0xb800
+    L_0AB6_007A: mov es, si
+    L_0AB6_007C: pop ax
+    L_0AB6_007D: mov byte [es:di - 2], al
+    L_0AB6_0081: mov al, byte [bp - 2]
+    L_0AB6_0084: cmp al, byte [bp - 8]
+    L_0AB6_0087: jne short 0x5b
+    L_0AB6_0089: mov al, byte [bp - 1]
+    L_0AB6_008C: cmp al, byte [bp - 7]
+    L_0AB6_008F: jne short 0x45
+    L_0AB6_0091: mov sp, bp
+    L_0AB6_0093: pop bp
+    L_0AB6_0094: ret 2
+
+Proc_0AB6_0097:
+    L_0AB6_0097: push bp
+    L_0AB6_0098: mov bp, sp
+    L_0AB6_009A: mov ax, 0x1fe4
+    L_0AB6_009D: call word 0x1462:0x0244
+    L_0AB6_00A2: sub sp, 0x1fe4
+    L_0AB6_00A6: les di, [bp + 8]
+    L_0AB6_00A9: push es
+    L_0AB6_00AA: push di
+    L_0AB6_00AB: lea di, [bp - 0xfa0]
+    L_0AB6_00AF: push ss
+    L_0AB6_00B0: push di
+    L_0AB6_00B1: mov ax, 0xfa0
+    L_0AB6_00B4: push ax
+    L_0AB6_00B5: call word 0x1462:0x025D
+    L_0AB6_00BA: call word 0x0DB6:0x03A1
+    L_0AB6_00BF: mov byte [bp - 0xfa3], al
+    L_0AB6_00C3: mov si, 0xb800
+    L_0AB6_00C6: mov es, si
+    L_0AB6_00C8: mov di, 0
+    L_0AB6_00CB: push es
+    L_0AB6_00CC: push di
+    L_0AB6_00CD: lea di, [bp - 0x1f44]
+    L_0AB6_00D1: push ss
+    L_0AB6_00D2: push di
+    L_0AB6_00D3: mov ax, 0xfa0
+    L_0AB6_00D6: push ax
+    L_0AB6_00D7: call word 0x1462:0x025D
+    L_0AB6_00DC: mov al, byte [bp + 6]
+    L_0AB6_00DF: cmp al, 1
+    L_0AB6_00E1: je short 0xe6
+    L_0AB6_00E3: jmp near 0x180
+    L_0AB6_00E6: mov byte [bp - 0xfa1], 1
+    L_0AB6_00EB: jmp short 0xf1
+    L_0AB6_00ED: inc byte [bp - 0xfa1]
+    L_0AB6_00F1: mov byte [bp - 0xfa2], 1
+    L_0AB6_00F6: jmp short 0xfc
+    L_0AB6_00F8: inc byte [bp - 0xfa2]
+    L_0AB6_00FC: mov al, byte [bp - 0xfa1]
+    L_0AB6_0100: xor ah, ah
+    L_0AB6_0102: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_0104: mov ax, 0x51
+    L_0AB6_0107: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_0109: push ax
+    L_0AB6_010A: mov al, byte [bp - 0xfa2]
+    L_0AB6_010E: xor ah, ah
+    L_0AB6_0110: push ax
+    L_0AB6_0111: call word 0x0DB6:0x03DC
+    L_0AB6_0116: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0118: shl di, 1
+    L_0AB6_011A: lea di, [bp + di - 0xfa2]
+    L_0AB6_011E: push ss
+    L_0AB6_011F: push di
+    L_0AB6_0120: mov ax, 1
+    L_0AB6_0123: push ax
+    L_0AB6_0124: mov al, byte [bp - 0xfa2]
+    L_0AB6_0128: xor ah, ah
+    L_0AB6_012A: push ax
+    L_0AB6_012B: call word 0x0DB6:0x03DC
+    L_0AB6_0130: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0132: shl di, 1
+    L_0AB6_0134: lea di, [bp + di - 0x1f46]
+    L_0AB6_0138: push ss
+    L_0AB6_0139: push di
+    L_0AB6_013A: mov al, byte [bp - 0xfa1]
+    L_0AB6_013E: xor ah, ah
+    L_0AB6_0140: shl ax, 1
+    L_0AB6_0142: push ax
+    L_0AB6_0143: call word 0x1462:0x1C39
+    L_0AB6_0148: cmp byte [bp - 0xfa2], 0x19
+    L_0AB6_014D: jne short 0xf8
+    L_0AB6_014F: lea di, [bp - 0x1f44]
+    L_0AB6_0153: push ss
+    L_0AB6_0154: push di
+    L_0AB6_0155: mov si, 0xb800
+    L_0AB6_0158: mov es, si
+    L_0AB6_015A: mov di, 0
+    L_0AB6_015D: push es
+    L_0AB6_015E: push di
+    L_0AB6_015F: mov ax, 0xfa0
+    L_0AB6_0162: push ax
+    L_0AB6_0163: call word 0x1462:0x025D
+    L_0AB6_0168: mov al, byte [bp + 4]
+    L_0AB6_016B: xor ah, ah
+    L_0AB6_016D: push ax
+    L_0AB6_016E: call word 0x1400:0x029E
+    L_0AB6_0173: cmp byte [bp - 0xfa1], 0x50
+    L_0AB6_0178: je short 0x17d
+    L_0AB6_017A: jmp near 0xed
+    L_0AB6_017D: jmp near 0x81f
+    L_0AB6_0180: cmp al, 2
+    L_0AB6_0182: je short 0x187
+    L_0AB6_0184: jmp near 0x221
+    L_0AB6_0187: mov byte [bp - 0xfa1], 1
+    L_0AB6_018C: jmp short 0x192
+    L_0AB6_018E: inc byte [bp - 0xfa1]
+    L_0AB6_0192: mov byte [bp - 0xfa2], 1
+    L_0AB6_0197: jmp short 0x19d
+    L_0AB6_0199: inc byte [bp - 0xfa2]
+    L_0AB6_019D: mov ax, 1
+    L_0AB6_01A0: push ax
+    L_0AB6_01A1: mov al, byte [bp - 0xfa2]
+    L_0AB6_01A5: xor ah, ah
+    L_0AB6_01A7: push ax
+    L_0AB6_01A8: call word 0x0DB6:0x03DC
+    L_0AB6_01AD: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_01AF: shl di, 1
+    L_0AB6_01B1: lea di, [bp + di - 0xfa2]
+    L_0AB6_01B5: push ss
+    L_0AB6_01B6: push di
+    L_0AB6_01B7: mov al, byte [bp - 0xfa1]
+    L_0AB6_01BB: xor ah, ah
+    L_0AB6_01BD: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_01BF: mov ax, 0x51
+    L_0AB6_01C2: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_01C4: push ax
+    L_0AB6_01C5: mov al, byte [bp - 0xfa2]
+    L_0AB6_01C9: xor ah, ah
+    L_0AB6_01CB: push ax
+    L_0AB6_01CC: call word 0x0DB6:0x03DC
+    L_0AB6_01D1: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_01D3: shl di, 1
+    L_0AB6_01D5: lea di, [bp + di - 0x1f46]
+    L_0AB6_01D9: push ss
+    L_0AB6_01DA: push di
+    L_0AB6_01DB: mov al, byte [bp - 0xfa1]
+    L_0AB6_01DF: xor ah, ah
+    L_0AB6_01E1: shl ax, 1
+    L_0AB6_01E3: push ax
+    L_0AB6_01E4: call word 0x1462:0x1C39
+    L_0AB6_01E9: cmp byte [bp - 0xfa2], 0x19
+    L_0AB6_01EE: jne short 0x199
+    L_0AB6_01F0: lea di, [bp - 0x1f44]
+    L_0AB6_01F4: push ss
+    L_0AB6_01F5: push di
+    L_0AB6_01F6: mov si, 0xb800
+    L_0AB6_01F9: mov es, si
+    L_0AB6_01FB: mov di, 0
+    L_0AB6_01FE: push es
+    L_0AB6_01FF: push di
+    L_0AB6_0200: mov ax, 0xfa0
+    L_0AB6_0203: push ax
+    L_0AB6_0204: call word 0x1462:0x025D
+    L_0AB6_0209: mov al, byte [bp + 4]
+    L_0AB6_020C: xor ah, ah
+    L_0AB6_020E: push ax
+    L_0AB6_020F: call word 0x1400:0x029E
+    L_0AB6_0214: cmp byte [bp - 0xfa1], 0x50
+    L_0AB6_0219: je short 0x21e
+    L_0AB6_021B: jmp near 0x18e
+    L_0AB6_021E: jmp near 0x81f
+    L_0AB6_0221: cmp al, 3
+    L_0AB6_0223: je short 0x228
+    L_0AB6_0225: jmp near 0x2aa
+    L_0AB6_0228: mov byte [bp - 0xfa2], 1
+    L_0AB6_022D: jmp short 0x233
+    L_0AB6_022F: inc byte [bp - 0xfa2]
+    L_0AB6_0233: mov ax, 1
+    L_0AB6_0236: push ax
+    L_0AB6_0237: mov al, byte [bp - 0xfa2]
+    L_0AB6_023B: xor ah, ah
+    L_0AB6_023D: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_023F: mov ax, 0x1a
+    L_0AB6_0242: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_0244: push ax
+    L_0AB6_0245: call word 0x0DB6:0x03DC
+    L_0AB6_024A: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_024C: shl di, 1
+    L_0AB6_024E: lea di, [bp + di - 0xfa2]
+    L_0AB6_0252: push ss
+    L_0AB6_0253: push di
+    L_0AB6_0254: mov ax, 1
+    L_0AB6_0257: push ax
+    L_0AB6_0258: mov ax, 1
+    L_0AB6_025B: push ax
+    L_0AB6_025C: call word 0x0DB6:0x03DC
+    L_0AB6_0261: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0263: shl di, 1
+    L_0AB6_0265: lea di, [bp + di - 0x1f46]
+    L_0AB6_0269: push ss
+    L_0AB6_026A: push di
+    L_0AB6_026B: mov al, byte [bp - 0xfa2]
+    L_0AB6_026F: xor ah, ah
+    L_0AB6_0271: mov cx, 0xa0
+    L_0AB6_0274: imul cx
+    L_0AB6_0276: push ax
+    L_0AB6_0277: call word 0x1462:0x1C39
+    L_0AB6_027C: lea di, [bp - 0x1f44]
+    L_0AB6_0280: push ss
+    L_0AB6_0281: push di
+    L_0AB6_0282: mov si, 0xb800
+    L_0AB6_0285: mov es, si
+    L_0AB6_0287: mov di, 0
+    L_0AB6_028A: push es
+    L_0AB6_028B: push di
+    L_0AB6_028C: mov ax, 0xfa0
+    L_0AB6_028F: push ax
+    L_0AB6_0290: call word 0x1462:0x025D
+    L_0AB6_0295: mov al, byte [bp + 4]
+    L_0AB6_0298: xor ah, ah
+    L_0AB6_029A: push ax
+    L_0AB6_029B: call word 0x1400:0x029E
+    L_0AB6_02A0: cmp byte [bp - 0xfa2], 0x19
+    L_0AB6_02A5: jne short 0x22f
+    L_0AB6_02A7: jmp near 0x81f
+    L_0AB6_02AA: cmp al, 4
+    L_0AB6_02AC: je short 0x2b1
+    L_0AB6_02AE: jmp near 0x333
+    L_0AB6_02B1: mov byte [bp - 0xfa2], 1
+    L_0AB6_02B6: jmp short 0x2bc
+    L_0AB6_02B8: inc byte [bp - 0xfa2]
+    L_0AB6_02BC: mov ax, 1
+    L_0AB6_02BF: push ax
+    L_0AB6_02C0: mov ax, 1
+    L_0AB6_02C3: push ax
+    L_0AB6_02C4: call word 0x0DB6:0x03DC
+    L_0AB6_02C9: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_02CB: shl di, 1
+    L_0AB6_02CD: lea di, [bp + di - 0xfa2]
+    L_0AB6_02D1: push ss
+    L_0AB6_02D2: push di
+    L_0AB6_02D3: mov ax, 1
+    L_0AB6_02D6: push ax
+    L_0AB6_02D7: mov al, byte [bp - 0xfa2]
+    L_0AB6_02DB: xor ah, ah
+    L_0AB6_02DD: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_02DF: mov ax, 0x1a
+    L_0AB6_02E2: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_02E4: push ax
+    L_0AB6_02E5: call word 0x0DB6:0x03DC
+    L_0AB6_02EA: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_02EC: shl di, 1
+    L_0AB6_02EE: lea di, [bp + di - 0x1f46]
+    L_0AB6_02F2: push ss
+    L_0AB6_02F3: push di
+    L_0AB6_02F4: mov al, byte [bp - 0xfa2]
+    L_0AB6_02F8: xor ah, ah
+    L_0AB6_02FA: mov cx, 0xa0
+    L_0AB6_02FD: imul cx
+    L_0AB6_02FF: push ax
+    L_0AB6_0300: call word 0x1462:0x1C39
+    L_0AB6_0305: lea di, [bp - 0x1f44]
+    L_0AB6_0309: push ss
+    L_0AB6_030A: push di
+    L_0AB6_030B: mov si, 0xb800
+    L_0AB6_030E: mov es, si
+    L_0AB6_0310: mov di, 0
+    L_0AB6_0313: push es
+    L_0AB6_0314: push di
+    L_0AB6_0315: mov ax, 0xfa0
+    L_0AB6_0318: push ax
+    L_0AB6_0319: call word 0x1462:0x025D
+    L_0AB6_031E: mov al, byte [bp + 4]
+    L_0AB6_0321: xor ah, ah
+    L_0AB6_0323: push ax
+    L_0AB6_0324: call word 0x1400:0x029E
+    L_0AB6_0329: cmp byte [bp - 0xfa2], 0x19
+    L_0AB6_032E: jne short 0x2b8
+    L_0AB6_0330: jmp near 0x81f
+    L_0AB6_0333: cmp al, 5
+    L_0AB6_0335: je short 0x33a
+    L_0AB6_0337: jmp near 0x403
+    L_0AB6_033A: mov byte [bp - 0xfa1], 1
+    L_0AB6_033F: jmp short 0x345
+    L_0AB6_0341: inc byte [bp - 0xfa1]
+    L_0AB6_0345: mov byte [bp - 0xfa2], 1
+    L_0AB6_034A: jmp short 0x350
+    L_0AB6_034C: inc byte [bp - 0xfa2]
+    L_0AB6_0350: mov ax, 1
+    L_0AB6_0353: push ax
+    L_0AB6_0354: mov al, byte [bp - 0xfa2]
+    L_0AB6_0358: xor ah, ah
+    L_0AB6_035A: push ax
+    L_0AB6_035B: call word 0x0DB6:0x03DC
+    L_0AB6_0360: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0362: shl di, 1
+    L_0AB6_0364: lea di, [bp + di - 0x1f46]
+    L_0AB6_0368: push ss
+    L_0AB6_0369: push di
+    L_0AB6_036A: mov ax, 2
+    L_0AB6_036D: push ax
+    L_0AB6_036E: mov al, byte [bp - 0xfa2]
+    L_0AB6_0372: xor ah, ah
+    L_0AB6_0374: push ax
+    L_0AB6_0375: call word 0x0DB6:0x03DC
+    L_0AB6_037A: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_037C: shl di, 1
+    L_0AB6_037E: lea di, [bp + di - 0x1f46]
+    L_0AB6_0382: push ss
+    L_0AB6_0383: push di
+    L_0AB6_0384: mov ax, 0x9e
+    L_0AB6_0387: push ax
+    L_0AB6_0388: call word 0x1462:0x1C39
+    L_0AB6_038D: mov al, byte [bp - 0xfa1]
+    L_0AB6_0391: xor ah, ah
+    L_0AB6_0393: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_0395: mov ax, 0x51
+    L_0AB6_0398: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_039A: push ax
+    L_0AB6_039B: mov al, byte [bp - 0xfa2]
+    L_0AB6_039F: xor ah, ah
+    L_0AB6_03A1: push ax
+    L_0AB6_03A2: call word 0x0DB6:0x03DC
+    L_0AB6_03A7: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_03A9: shl di, 1
+    L_0AB6_03AB: push word [bp + di - 0xfa2]
+    L_0AB6_03AF: mov ax, 1
+    L_0AB6_03B2: push ax
+    L_0AB6_03B3: mov al, byte [bp - 0xfa2]
+    L_0AB6_03B7: xor ah, ah
+    L_0AB6_03B9: push ax
+    L_0AB6_03BA: call word 0x0DB6:0x03DC
+    L_0AB6_03BF: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_03C1: shl di, 1
+    L_0AB6_03C3: pop ax
+    L_0AB6_03C4: mov word [bp + di - 0x1f46], ax
+    L_0AB6_03C8: cmp byte [bp - 0xfa2], 0x19
+    L_0AB6_03CD: je short 0x3d2
+    L_0AB6_03CF: jmp near 0x34c
+    L_0AB6_03D2: lea di, [bp - 0x1f44]
+    L_0AB6_03D6: push ss
+    L_0AB6_03D7: push di
+    L_0AB6_03D8: mov si, 0xb800
+    L_0AB6_03DB: mov es, si
+    L_0AB6_03DD: mov di, 0
+    L_0AB6_03E0: push es
+    L_0AB6_03E1: push di
+    L_0AB6_03E2: mov ax, 0xfa0
+    L_0AB6_03E5: push ax
+    L_0AB6_03E6: call word 0x1462:0x025D
+    L_0AB6_03EB: mov al, byte [bp + 4]
+    L_0AB6_03EE: xor ah, ah
+    L_0AB6_03F0: push ax
+    L_0AB6_03F1: call word 0x1400:0x029E
+    L_0AB6_03F6: cmp byte [bp - 0xfa1], 0x50
+    L_0AB6_03FB: je short 0x400
+    L_0AB6_03FD: jmp near 0x341
+    L_0AB6_0400: jmp near 0x81f
+    L_0AB6_0403: cmp al, 6
+    L_0AB6_0405: je short 0x40a
+    L_0AB6_0407: jmp near 0x4c9
+    L_0AB6_040A: mov byte [bp - 0xfa1], 1
+    L_0AB6_040F: jmp short 0x415
+    L_0AB6_0411: inc byte [bp - 0xfa1]
+    L_0AB6_0415: mov byte [bp - 0xfa2], 1
+    L_0AB6_041A: jmp short 0x420
+    L_0AB6_041C: inc byte [bp - 0xfa2]
+    L_0AB6_0420: mov ax, 2
+    L_0AB6_0423: push ax
+    L_0AB6_0424: mov al, byte [bp - 0xfa2]
+    L_0AB6_0428: xor ah, ah
+    L_0AB6_042A: push ax
+    L_0AB6_042B: call word 0x0DB6:0x03DC
+    L_0AB6_0430: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0432: shl di, 1
+    L_0AB6_0434: lea di, [bp + di - 0x1f46]
+    L_0AB6_0438: push ss
+    L_0AB6_0439: push di
+    L_0AB6_043A: mov ax, 1
+    L_0AB6_043D: push ax
+    L_0AB6_043E: mov al, byte [bp - 0xfa2]
+    L_0AB6_0442: xor ah, ah
+    L_0AB6_0444: push ax
+    L_0AB6_0445: call word 0x0DB6:0x03DC
+    L_0AB6_044A: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_044C: shl di, 1
+    L_0AB6_044E: lea di, [bp + di - 0x1f46]
+    L_0AB6_0452: push ss
+    L_0AB6_0453: push di
+    L_0AB6_0454: mov ax, 0x9e
+    L_0AB6_0457: push ax
+    L_0AB6_0458: call word 0x1462:0x1C39
+    L_0AB6_045D: mov al, byte [bp - 0xfa1]
+    L_0AB6_0461: xor ah, ah
+    L_0AB6_0463: push ax
+    L_0AB6_0464: mov al, byte [bp - 0xfa2]
+    L_0AB6_0468: xor ah, ah
+    L_0AB6_046A: push ax
+    L_0AB6_046B: call word 0x0DB6:0x03DC
+    L_0AB6_0470: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0472: shl di, 1
+    L_0AB6_0474: push word [bp + di - 0xfa2]
+    L_0AB6_0478: mov ax, 0x50
+    L_0AB6_047B: push ax
+    L_0AB6_047C: mov al, byte [bp - 0xfa2]
+    L_0AB6_0480: xor ah, ah
+    L_0AB6_0482: push ax
+    L_0AB6_0483: call word 0x0DB6:0x03DC
+    L_0AB6_0488: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_048A: shl di, 1
+    L_0AB6_048C: pop ax
+    L_0AB6_048D: mov word [bp + di - 0x1f46], ax
+    L_0AB6_0491: cmp byte [bp - 0xfa2], 0x19
+    L_0AB6_0496: jne short 0x41c
+    L_0AB6_0498: lea di, [bp - 0x1f44]
+    L_0AB6_049C: push ss
+    L_0AB6_049D: push di
+    L_0AB6_049E: mov si, 0xb800
+    L_0AB6_04A1: mov es, si
+    L_0AB6_04A3: mov di, 0
+    L_0AB6_04A6: push es
+    L_0AB6_04A7: push di
+    L_0AB6_04A8: mov ax, 0xfa0
+    L_0AB6_04AB: push ax
+    L_0AB6_04AC: call word 0x1462:0x025D
+    L_0AB6_04B1: mov al, byte [bp + 4]
+    L_0AB6_04B4: xor ah, ah
+    L_0AB6_04B6: push ax
+    L_0AB6_04B7: call word 0x1400:0x029E
+    L_0AB6_04BC: cmp byte [bp - 0xfa1], 0x50
+    L_0AB6_04C1: je short 0x4c6
+    L_0AB6_04C3: jmp near 0x411
+    L_0AB6_04C6: jmp near 0x81f
+    L_0AB6_04C9: cmp al, 7
+    L_0AB6_04CB: je short 0x4d0
+    L_0AB6_04CD: jmp near 0x584
+    L_0AB6_04D0: mov byte [bp - 0xfa2], 1
+    L_0AB6_04D5: jmp short 0x4db
+    L_0AB6_04D7: inc byte [bp - 0xfa2]
+    L_0AB6_04DB: mov ax, 1
+    L_0AB6_04DE: push ax
+    L_0AB6_04DF: mov ax, 1
+    L_0AB6_04E2: push ax
+    L_0AB6_04E3: call word 0x0DB6:0x03DC
+    L_0AB6_04E8: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_04EA: shl di, 1
+    L_0AB6_04EC: lea di, [bp + di - 0x1f46]
+    L_0AB6_04F0: push ss
+    L_0AB6_04F1: push di
+    L_0AB6_04F2: mov ax, 1
+    L_0AB6_04F5: push ax
+    L_0AB6_04F6: mov ax, 2
+    L_0AB6_04F9: push ax
+    L_0AB6_04FA: call word 0x0DB6:0x03DC
+    L_0AB6_04FF: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0501: shl di, 1
+    L_0AB6_0503: lea di, [bp + di - 0x1f46]
+    L_0AB6_0507: push ss
+    L_0AB6_0508: push di
+    L_0AB6_0509: mov ax, 0xf00
+    L_0AB6_050C: push ax
+    L_0AB6_050D: call word 0x1462:0x1C39
+    L_0AB6_0512: mov ax, 1
+    L_0AB6_0515: push ax
+    L_0AB6_0516: mov al, byte [bp - 0xfa2]
+    L_0AB6_051A: xor ah, ah
+    L_0AB6_051C: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_051E: mov ax, 0x1a
+    L_0AB6_0521: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_0523: push ax
+    L_0AB6_0524: call word 0x0DB6:0x03DC
+    L_0AB6_0529: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_052B: shl di, 1
+    L_0AB6_052D: lea di, [bp + di - 0xfa2]
+    L_0AB6_0531: push ss
+    L_0AB6_0532: push di
+    L_0AB6_0533: mov ax, 1
+    L_0AB6_0536: push ax
+    L_0AB6_0537: mov ax, 1
+    L_0AB6_053A: push ax
+    L_0AB6_053B: call word 0x0DB6:0x03DC
+    L_0AB6_0540: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0542: shl di, 1
+    L_0AB6_0544: lea di, [bp + di - 0x1f46]
+    L_0AB6_0548: push ss
+    L_0AB6_0549: push di
+    L_0AB6_054A: mov ax, 0xa0
+    L_0AB6_054D: push ax
+    L_0AB6_054E: call word 0x1462:0x1C39
+    L_0AB6_0553: lea di, [bp - 0x1f44]
+    L_0AB6_0557: push ss
+    L_0AB6_0558: push di
+    L_0AB6_0559: mov si, 0xb800
+    L_0AB6_055C: mov es, si
+    L_0AB6_055E: mov di, 0
+    L_0AB6_0561: push es
+    L_0AB6_0562: push di
+    L_0AB6_0563: mov ax, 0xfa0
+    L_0AB6_0566: push ax
+    L_0AB6_0567: call word 0x1462:0x025D
+    L_0AB6_056C: mov al, byte [bp + 4]
+    L_0AB6_056F: xor ah, ah
+    L_0AB6_0571: push ax
+    L_0AB6_0572: call word 0x1400:0x029E
+    L_0AB6_0577: cmp byte [bp - 0xfa2], 0x19
+    L_0AB6_057C: je short 0x581
+    L_0AB6_057E: jmp near 0x4d7
+    L_0AB6_0581: jmp near 0x81f
+    L_0AB6_0584: cmp al, 8
+    L_0AB6_0586: je short 0x58b
+    L_0AB6_0588: jmp near 0x638
+    L_0AB6_058B: mov byte [bp - 0xfa2], 1
+    L_0AB6_0590: jmp short 0x596
+    L_0AB6_0592: inc byte [bp - 0xfa2]
+    L_0AB6_0596: mov ax, 1
+    L_0AB6_0599: push ax
+    L_0AB6_059A: mov ax, 2
+    L_0AB6_059D: push ax
+    L_0AB6_059E: call word 0x0DB6:0x03DC
+    L_0AB6_05A3: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_05A5: shl di, 1
+    L_0AB6_05A7: lea di, [bp + di - 0x1f46]
+    L_0AB6_05AB: push ss
+    L_0AB6_05AC: push di
+    L_0AB6_05AD: mov ax, 1
+    L_0AB6_05B0: push ax
+    L_0AB6_05B1: mov ax, 1
+    L_0AB6_05B4: push ax
+    L_0AB6_05B5: call word 0x0DB6:0x03DC
+    L_0AB6_05BA: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_05BC: shl di, 1
+    L_0AB6_05BE: lea di, [bp + di - 0x1f46]
+    L_0AB6_05C2: push ss
+    L_0AB6_05C3: push di
+    L_0AB6_05C4: mov ax, 0xf00
+    L_0AB6_05C7: push ax
+    L_0AB6_05C8: call word 0x1462:0x1C39
+    L_0AB6_05CD: mov ax, 1
+    L_0AB6_05D0: push ax
+    L_0AB6_05D1: mov al, byte [bp - 0xfa2]
+    L_0AB6_05D5: xor ah, ah
+    L_0AB6_05D7: push ax
+    L_0AB6_05D8: call word 0x0DB6:0x03DC
+    L_0AB6_05DD: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_05DF: shl di, 1
+    L_0AB6_05E1: lea di, [bp + di - 0xfa2]
+    L_0AB6_05E5: push ss
+    L_0AB6_05E6: push di
+    L_0AB6_05E7: mov ax, 1
+    L_0AB6_05EA: push ax
+    L_0AB6_05EB: mov ax, 0x19
+    L_0AB6_05EE: push ax
+    L_0AB6_05EF: call word 0x0DB6:0x03DC
+    L_0AB6_05F4: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_05F6: shl di, 1
+    L_0AB6_05F8: lea di, [bp + di - 0x1f46]
+    L_0AB6_05FC: push ss
+    L_0AB6_05FD: push di
+    L_0AB6_05FE: mov ax, 0xa0
+    L_0AB6_0601: push ax
+    L_0AB6_0602: call word 0x1462:0x1C39
+    L_0AB6_0607: lea di, [bp - 0x1f44]
+    L_0AB6_060B: push ss
+    L_0AB6_060C: push di
+    L_0AB6_060D: mov si, 0xb800
+    L_0AB6_0610: mov es, si
+    L_0AB6_0612: mov di, 0
+    L_0AB6_0615: push es
+    L_0AB6_0616: push di
+    L_0AB6_0617: mov ax, 0xfa0
+    L_0AB6_061A: push ax
+    L_0AB6_061B: call word 0x1462:0x025D
+    L_0AB6_0620: mov al, byte [bp + 4]
+    L_0AB6_0623: xor ah, ah
+    L_0AB6_0625: push ax
+    L_0AB6_0626: call word 0x1400:0x029E
+    L_0AB6_062B: cmp byte [bp - 0xfa2], 0x19
+    L_0AB6_0630: je short 0x635
+    L_0AB6_0632: jmp near 0x592
+    L_0AB6_0635: jmp near 0x81f
+    L_0AB6_0638: cmp al, 9
+    L_0AB6_063A: je short 0x63f
+    L_0AB6_063C: jmp near 0x732
+    L_0AB6_063F: mov byte [bp - 0xfa1], 1
+    L_0AB6_0644: jmp short 0x64a
+    L_0AB6_0646: inc byte [bp - 0xfa1]
+    L_0AB6_064A: mov byte [bp - 0xfa2], 1
+    L_0AB6_064F: jmp short 0x655
+    L_0AB6_0651: inc byte [bp - 0xfa2]
+    L_0AB6_0655: mov al, byte [bp - 0xfa2]
+    L_0AB6_0659: shr al, 1
+    L_0AB6_065B: jae short 0x6ab
+    L_0AB6_065D: mov al, byte [bp - 0xfa1]
+    L_0AB6_0661: xor ah, ah
+    L_0AB6_0663: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_0665: mov ax, 0x51
+    L_0AB6_0668: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_066A: push ax
+    L_0AB6_066B: mov al, byte [bp - 0xfa2]
+    L_0AB6_066F: xor ah, ah
+    L_0AB6_0671: push ax
+    L_0AB6_0672: call word 0x0DB6:0x03DC
+    L_0AB6_0677: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0679: shl di, 1
+    L_0AB6_067B: lea di, [bp + di - 0xfa2]
+    L_0AB6_067F: push ss
+    L_0AB6_0680: push di
+    L_0AB6_0681: mov ax, 1
+    L_0AB6_0684: push ax
+    L_0AB6_0685: mov al, byte [bp - 0xfa2]
+    L_0AB6_0689: xor ah, ah
+    L_0AB6_068B: push ax
+    L_0AB6_068C: call word 0x0DB6:0x03DC
+    L_0AB6_0691: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0693: shl di, 1
+    L_0AB6_0695: lea di, [bp + di - 0x1f46]
+    L_0AB6_0699: push ss
+    L_0AB6_069A: push di
+    L_0AB6_069B: mov al, byte [bp - 0xfa1]
+    L_0AB6_069F: xor ah, ah
+    L_0AB6_06A1: shl ax, 1
+    L_0AB6_06A3: push ax
+    L_0AB6_06A4: call word 0x1462:0x1C39
+    L_0AB6_06A9: jmp short 0x6f7
+    L_0AB6_06AB: mov ax, 1
+    L_0AB6_06AE: push ax
+    L_0AB6_06AF: mov al, byte [bp - 0xfa2]
+    L_0AB6_06B3: xor ah, ah
+    L_0AB6_06B5: push ax
+    L_0AB6_06B6: call word 0x0DB6:0x03DC
+    L_0AB6_06BB: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_06BD: shl di, 1
+    L_0AB6_06BF: lea di, [bp + di - 0xfa2]
+    L_0AB6_06C3: push ss
+    L_0AB6_06C4: push di
+    L_0AB6_06C5: mov al, byte [bp - 0xfa1]
+    L_0AB6_06C9: xor ah, ah
+    L_0AB6_06CB: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_06CD: mov ax, 0x51
+    L_0AB6_06D0: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_06D2: push ax
+    L_0AB6_06D3: mov al, byte [bp - 0xfa2]
+    L_0AB6_06D7: xor ah, ah
+    L_0AB6_06D9: push ax
+    L_0AB6_06DA: call word 0x0DB6:0x03DC
+    L_0AB6_06DF: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_06E1: shl di, 1
+    L_0AB6_06E3: lea di, [bp + di - 0x1f46]
+    L_0AB6_06E7: push ss
+    L_0AB6_06E8: push di
+    L_0AB6_06E9: mov al, byte [bp - 0xfa1]
+    L_0AB6_06ED: xor ah, ah
+    L_0AB6_06EF: shl ax, 1
+    L_0AB6_06F1: push ax
+    L_0AB6_06F2: call word 0x1462:0x1C39
+    L_0AB6_06F7: cmp byte [bp - 0xfa2], 0x19
+    L_0AB6_06FC: je short 0x701
+    L_0AB6_06FE: jmp near 0x651
+    L_0AB6_0701: lea di, [bp - 0x1f44]
+    L_0AB6_0705: push ss
+    L_0AB6_0706: push di
+    L_0AB6_0707: mov si, 0xb800
+    L_0AB6_070A: mov es, si
+    L_0AB6_070C: mov di, 0
+    L_0AB6_070F: push es
+    L_0AB6_0710: push di
+    L_0AB6_0711: mov ax, 0xfa0
+    L_0AB6_0714: push ax
+    L_0AB6_0715: call word 0x1462:0x025D
+    L_0AB6_071A: mov al, byte [bp + 4]
+    L_0AB6_071D: xor ah, ah
+    L_0AB6_071F: push ax
+    L_0AB6_0720: call word 0x1400:0x029E
+    L_0AB6_0725: cmp byte [bp - 0xfa1], 0x50
+    L_0AB6_072A: je short 0x72f
+    L_0AB6_072C: jmp near 0x646
+    L_0AB6_072F: jmp near 0x81f
+    L_0AB6_0732: cmp al, 0xa
+    L_0AB6_0734: je short 0x739
+    L_0AB6_0736: jmp near 0x81f
+    L_0AB6_0739: mov byte [bp - 0xfa1], 1
+    L_0AB6_073E: jmp short 0x744
+    L_0AB6_0740: inc byte [bp - 0xfa1]
+    L_0AB6_0744: mov byte [bp - 0xfa2], 1
+    L_0AB6_0749: jmp short 0x74f
+    L_0AB6_074B: inc byte [bp - 0xfa2]
+    L_0AB6_074F: mov al, byte [bp - 0xfa1]
+    L_0AB6_0753: xor ah, ah
+    L_0AB6_0755: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_0757: mov ax, 0x29
+    L_0AB6_075A: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_075C: push ax
+    L_0AB6_075D: mov al, byte [bp - 0xfa2]
+    L_0AB6_0761: xor ah, ah
+    L_0AB6_0763: push ax
+    L_0AB6_0764: call word 0x0DB6:0x03DC
+    L_0AB6_0769: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_076B: shl di, 1
+    L_0AB6_076D: lea di, [bp + di - 0xfa2]
+    L_0AB6_0771: push ss
+    L_0AB6_0772: push di
+    L_0AB6_0773: mov ax, 1
+    L_0AB6_0776: push ax
+    L_0AB6_0777: mov al, byte [bp - 0xfa2]
+    L_0AB6_077B: xor ah, ah
+    L_0AB6_077D: push ax
+    L_0AB6_077E: call word 0x0DB6:0x03DC
+    L_0AB6_0783: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0785: shl di, 1
+    L_0AB6_0787: lea di, [bp + di - 0x1f46]
+    L_0AB6_078B: push ss
+    L_0AB6_078C: push di
+    L_0AB6_078D: mov al, byte [bp - 0xfa1]
+    L_0AB6_0791: xor ah, ah
+    L_0AB6_0793: shl ax, 1
+    L_0AB6_0795: push ax
+    L_0AB6_0796: call word 0x1462:0x1C39
+    L_0AB6_079B: mov ax, 0x29
+    L_0AB6_079E: push ax
+    L_0AB6_079F: mov al, byte [bp - 0xfa2]
+    L_0AB6_07A3: xor ah, ah
+    L_0AB6_07A5: push ax
+    L_0AB6_07A6: call word 0x0DB6:0x03DC
+    L_0AB6_07AB: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_07AD: shl di, 1
+    L_0AB6_07AF: lea di, [bp + di - 0xfa2]
+    L_0AB6_07B3: push ss
+    L_0AB6_07B4: push di
+    L_0AB6_07B5: mov al, byte [bp - 0xfa1]
+    L_0AB6_07B9: xor ah, ah
+    L_0AB6_07BB: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_07BD: mov ax, 0x51
+    L_0AB6_07C0: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_07C2: push ax
+    L_0AB6_07C3: mov al, byte [bp - 0xfa2]
+    L_0AB6_07C7: xor ah, ah
+    L_0AB6_07C9: push ax
+    L_0AB6_07CA: call word 0x0DB6:0x03DC
+    L_0AB6_07CF: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_07D1: shl di, 1
+    L_0AB6_07D3: lea di, [bp + di - 0x1f46]
+    L_0AB6_07D7: push ss
+    L_0AB6_07D8: push di
+    L_0AB6_07D9: mov al, byte [bp - 0xfa1]
+    L_0AB6_07DD: xor ah, ah
+    L_0AB6_07DF: shl ax, 1
+    L_0AB6_07E1: push ax
+    L_0AB6_07E2: call word 0x1462:0x1C39
+    L_0AB6_07E7: cmp byte [bp - 0xfa2], 0x19
+    L_0AB6_07EC: je short 0x7f1
+    L_0AB6_07EE: jmp near 0x74b
+    L_0AB6_07F1: lea di, [bp - 0x1f44]
+    L_0AB6_07F5: push ss
+    L_0AB6_07F6: push di
+    L_0AB6_07F7: mov si, 0xb800
+    L_0AB6_07FA: mov es, si
+    L_0AB6_07FC: mov di, 0
+    L_0AB6_07FF: push es
+    L_0AB6_0800: push di
+    L_0AB6_0801: mov ax, 0xfa0
+    L_0AB6_0804: push ax
+    L_0AB6_0805: call word 0x1462:0x025D
+    L_0AB6_080A: mov al, byte [bp + 4]
+    L_0AB6_080D: xor ah, ah
+    L_0AB6_080F: push ax
+    L_0AB6_0810: call word 0x1400:0x029E
+    L_0AB6_0815: cmp byte [bp - 0xfa1], 0x28
+    L_0AB6_081A: je short 0x81f
+    L_0AB6_081C: jmp near 0x740
+    L_0AB6_081F: mov ax, 0x3c
+    L_0AB6_0822: push ax
+    L_0AB6_0823: call word 0x1400:0x02C6
+    L_0AB6_0828: mov ax, 2
+    L_0AB6_082B: push ax
+    L_0AB6_082C: call word 0x1400:0x029E
+    L_0AB6_0831: call word 0x1400:0x02F3
+    L_0AB6_0836: mov sp, bp
+    L_0AB6_0838: pop bp
+    L_0AB6_0839: ret 8
+    D_0AB6_083C: db 0x0F, 0x20, 0x20, 0x20, 0x20, 0x8A, 0x8E, 0x8C, 0x8C, 0x85, 0x90, 0x91, 0x80, 0x8D, 0x92, 0x9A ; .    ...........
+    D_0AB6_084C: db 0x00 ; .
+
+Proc_0AB6_084D:
+    L_0AB6_084D: push bp
+    L_0AB6_084E: mov bp, sp
+    L_0AB6_0850: mov ax, 0x10a2
+    L_0AB6_0853: call word 0x1462:0x0244
+    L_0AB6_0858: sub sp, 0x10a2
+    L_0AB6_085C: mov byte [0x469c], 0
+    L_0AB6_0861: call word 0x1462:0x0ED6
+    L_0AB6_0866: mov ax, 0x205b
+    L_0AB6_0869: mov dx, 0xab6
+    L_0AB6_086C: mov di, ax
+    L_0AB6_086E: mov es, dx
+    L_0AB6_0870: push es
+    L_0AB6_0871: push di
+    L_0AB6_0872: lea di, [bp - 0xfa2]
+    L_0AB6_0876: push ss
+    L_0AB6_0877: push di
+    L_0AB6_0878: mov ax, 0xfa0
+    L_0AB6_087B: push ax
+    L_0AB6_087C: call word 0x1462:0x1C39
+    L_0AB6_0881: lea di, [bp - 0xfa2]
+    L_0AB6_0885: push ss
+    L_0AB6_0886: push di
+    L_0AB6_0887: mov ax, 0xa
+    L_0AB6_088A: push ax
+    L_0AB6_088B: call word 0x1462:0x0E4F
+    L_0AB6_0890: inc ax
+    L_0AB6_0891: push ax
+    L_0AB6_0892: mov al, 0x32
+    L_0AB6_0894: push ax
+    L_0AB6_0895: call 0x97
+    L_0AB6_0898: call word 0x0DB6:0x01E4
+    L_0AB6_089D: mov byte [0x1d0f], al
+    L_0AB6_08A0: call word 0x0DB6:0x5488
+    L_0AB6_08A5: mov al, 3
+    L_0AB6_08A7: push ax
+    L_0AB6_08A8: call word 0x1400:0x0273
+    L_0AB6_08AD: call word 0x1400:0x01C2
+    L_0AB6_08B2: mov byte [0x4699], 1
+    L_0AB6_08B7: mov byte [0x468c], 1
+    L_0AB6_08BC: jmp short 0x8c2
+    L_0AB6_08BE: inc byte [0x468c]
+    L_0AB6_08C2: cmp byte [0x468c], 4
+    L_0AB6_08C7: jae short 0x8eb
+    L_0AB6_08C9: mov al, byte [0x468c]
+    L_0AB6_08CC: xor ah, ah
+    L_0AB6_08CE: mov dx, 7
+    L_0AB6_08D1: mul dx
+    L_0AB6_08D3: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_08D5: add di, 0x101
+    L_0AB6_08D9: push ds
+    L_0AB6_08DA: push di
+    L_0AB6_08DB: mov di, 0x46a2
+    L_0AB6_08DE: push ds
+    L_0AB6_08DF: push di
+    L_0AB6_08E0: mov ax, 0x50
+    L_0AB6_08E3: push ax
+    L_0AB6_08E4: call word 0x1462:0x0343
+    L_0AB6_08E9: jmp short 0x8f0
+    L_0AB6_08EB: mov byte [0x46a2], 0
+    L_0AB6_08F0: cmp byte [0x468c], 8
+    L_0AB6_08F5: jae short 0x934
+    L_0AB6_08F7: mov al, byte [0x468c]
+    L_0AB6_08FA: xor ah, ah
+    L_0AB6_08FC: mov cx, 2
+    L_0AB6_08FF: shl ax, cl
+    L_0AB6_0901: push ax
+    L_0AB6_0902: mov al, byte [0x468c]
+    L_0AB6_0905: xor ah, ah
+    L_0AB6_0907: inc ax
+    L_0AB6_0908: push ax
+    L_0AB6_0909: mov al, byte [0x468c]
+    L_0AB6_090C: xor ah, ah
+    L_0AB6_090E: mov cx, 2
+    L_0AB6_0911: shl ax, cl
+    L_0AB6_0913: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_0915: mov ax, 0x50
+    L_0AB6_0918: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_091A: push ax
+    L_0AB6_091B: mov al, byte [0x468c]
+    L_0AB6_091E: xor ah, ah
+    L_0AB6_0920: shl ax, 1
+    L_0AB6_0922: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_0924: mov ax, 0x18
+    L_0AB6_0927: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_0929: push ax
+    L_0AB6_092A: mov di, 0x46a2
+    L_0AB6_092D: push ds
+    L_0AB6_092E: push di
+    L_0AB6_092F: call word 0x0DB6:0x0662
+    L_0AB6_0934: cmp byte [0x468c], 8
+    L_0AB6_0939: jae short 0x94d
+    L_0AB6_093B: mov al, byte [0x468c]
+    L_0AB6_093E: xor ah, ah
+    L_0AB6_0940: mov cx, 0xa
+    L_0AB6_0943: imul cx
+    L_0AB6_0945: push ax
+    L_0AB6_0946: call word 0x1400:0x029E
+    L_0AB6_094B: jmp short 0x956
+    L_0AB6_094D: mov ax, 0xa0
+    L_0AB6_0950: push ax
+    L_0AB6_0951: call word 0x1400:0x029E
+    L_0AB6_0956: call word 0x1400:0x02F3
+    L_0AB6_095B: mov ax, 0xa
+    L_0AB6_095E: push ax
+    L_0AB6_095F: call word 0x1400:0x029E
+    L_0AB6_0964: cmp byte [0x469e], 0
+    L_0AB6_0969: je short 0x9aa
+    L_0AB6_096B: mov al, byte [0x468c]
+    L_0AB6_096E: xor ah, ah
+    L_0AB6_0970: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0972: mov al, byte [di + 0xfb]
+    L_0AB6_0976: xor ah, ah
+    L_0AB6_0978: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_097A: shl di, 1
+    L_0AB6_097C: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_097E: shl di, 1
+    L_0AB6_0980: db 0x03, 0xFE ; add di, si
+    L_0AB6_0982: mov ax, word [di + 0x1c84]
+    L_0AB6_0986: mov bx, word [di + 0x1c86]
+    L_0AB6_098A: mov dx, word [di + 0x1c88]
+    L_0AB6_098E: mov cx, word [0x1c60]
+    L_0AB6_0992: mov si, word [0x1c62]
+    L_0AB6_0996: mov di, word [0x1c64]
+    L_0AB6_099A: call word 0x1462:0x09A4
+    L_0AB6_099F: call word 0x1462:0x09C4
+    L_0AB6_09A4: push ax
+    L_0AB6_09A5: call word 0x1400:0x02C6
+    L_0AB6_09AA: cmp byte [0x468c], 0xc
+    L_0AB6_09AF: jne short 0x9ba
+    L_0AB6_09B1: mov ax, 0xa0
+    L_0AB6_09B4: push ax
+    L_0AB6_09B5: call word 0x1400:0x029E
+    L_0AB6_09BA: cmp byte [0x468c], 0xc
+    L_0AB6_09BF: je short 0x9c4
+    L_0AB6_09C1: jmp near 0x8be
+    L_0AB6_09C4: mov byte [0x4699], 0
+    L_0AB6_09C9: call word 0x1400:0x02F3
+    L_0AB6_09CE: mov di, 0x83c
+    L_0AB6_09D1: push cs
+    L_0AB6_09D2: push di
+    L_0AB6_09D3: mov di, 0x46a2
+    L_0AB6_09D6: push ds
+    L_0AB6_09D7: push di
+    L_0AB6_09D8: mov ax, 0x50
+    L_0AB6_09DB: push ax
+    L_0AB6_09DC: call word 0x1462:0x0343
+    L_0AB6_09E1: mov al, 0
+    L_0AB6_09E3: push ax
+    L_0AB6_09E4: call word 0x1400:0x0259
+    L_0AB6_09E9: mov byte [0x468c], 1
+    L_0AB6_09EE: jmp short 0x9f4
+    L_0AB6_09F0: inc byte [0x468c]
+    L_0AB6_09F4: mov al, byte [0x468c]
+    L_0AB6_09F7: push ax
+    L_0AB6_09F8: call word 0x1400:0x0259
+    L_0AB6_09FD: mov al, 3
+    L_0AB6_09FF: push ax
+    L_0AB6_0A00: mov al, 1
+    L_0AB6_0A02: push ax
+    L_0AB6_0A03: lea di, [bp - 0x10a2]
+    L_0AB6_0A07: push ss
+    L_0AB6_0A08: push di
+    L_0AB6_0A09: mov di, 0x46a2
+    L_0AB6_0A0C: push ds
+    L_0AB6_0A0D: push di
+    L_0AB6_0A0E: mov al, byte [0x468c]
+    L_0AB6_0A11: xor ah, ah
+    L_0AB6_0A13: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_0A15: mov ax, 0x10
+    L_0AB6_0A18: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_0A1A: push ax
+    L_0AB6_0A1B: mov ax, 0xf
+    L_0AB6_0A1E: push ax
+    L_0AB6_0A1F: call word 0x1462:0x0375
+    L_0AB6_0A24: call word 0x0DB6:0x0458
+    L_0AB6_0A29: mov ax, 0x64
+    L_0AB6_0A2C: push ax
+    L_0AB6_0A2D: call word 0x1400:0x029E
+    L_0AB6_0A32: cmp byte [0x468c], 0xf
+    L_0AB6_0A37: jne short 0x9f0
+    L_0AB6_0A39: mov byte [0x468c], 3
+    L_0AB6_0A3E: mov byte [bp - 1], 5
+    L_0AB6_0A42: mov byte [0x468d], 1
+    L_0AB6_0A47: xor ax, ax
+    L_0AB6_0A49: mov word [0x4874], ax
+    L_0AB6_0A4C: mov byte [0x469e], 1
+    L_0AB6_0A51: cmp byte [0x468c], 0xf
+    L_0AB6_0A56: jae short 0xa5e
+    L_0AB6_0A58: inc byte [0x468c]
+    L_0AB6_0A5C: jmp short 0xa63
+    L_0AB6_0A5E: mov byte [0x468c], 4
+    L_0AB6_0A63: mov al, byte [0x468c]
+    L_0AB6_0A66: xor ah, ah
+    L_0AB6_0A68: db 0x2D, 0x04, 0x00 ; sub ax, 4
+    L_0AB6_0A6B: db 0x99 ; cdq
+    L_0AB6_0A6C: mov cx, 6
+    L_0AB6_0A6F: idiv cx
+    L_0AB6_0A71: xchg dx, ax
+    L_0AB6_0A72: inc ax
+    L_0AB6_0A73: push ax
+    L_0AB6_0A74: call word 0x1400:0x0259
+    L_0AB6_0A79: mov al, byte [0x468c]
+    L_0AB6_0A7C: xor ah, ah
+    L_0AB6_0A7E: db 0x05, 0x02, 0x00 ; add ax, 2
+    L_0AB6_0A81: push ax
+    L_0AB6_0A82: mov al, 1
+    L_0AB6_0A84: push ax
+    L_0AB6_0A85: lea di, [bp - 0x10a2]
+    L_0AB6_0A89: push ss
+    L_0AB6_0A8A: push di
+    L_0AB6_0A8B: mov al, byte [0x468c]
+    L_0AB6_0A8E: xor ah, ah
+    L_0AB6_0A90: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0A92: mov al, byte [di + 0x46a2]
+    L_0AB6_0A96: push ax
+    L_0AB6_0A97: call word 0x1462:0x0459
+    L_0AB6_0A9C: call word 0x0DB6:0x0458
+    L_0AB6_0AA1: mov al, 0
+    L_0AB6_0AA3: push ax
+    L_0AB6_0AA4: call word 0x1400:0x0259
+    L_0AB6_0AA9: cmp byte [0x469e], 0
+    L_0AB6_0AAE: je short 0xab9
+    L_0AB6_0AB0: mov ax, 0x50
+    L_0AB6_0AB3: push ax
+    L_0AB6_0AB4: call word 0x1400:0x029E
+    L_0AB6_0AB9: cmp byte [0x468c], 8
+    L_0AB6_0ABE: jae short 0xb0b
+    L_0AB6_0AC0: cmp byte [0x469e], 0
+    L_0AB6_0AC5: je short 0xb0b
+    L_0AB6_0AC7: mov al, byte [0x468c]
+    L_0AB6_0ACA: xor ah, ah
+    L_0AB6_0ACC: db 0x2D, 0x03, 0x00 ; sub ax, 3
+    L_0AB6_0ACF: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0AD1: mov al, byte [di + 0xfb]
+    L_0AB6_0AD5: xor ah, ah
+    L_0AB6_0AD7: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0AD9: shl di, 1
+    L_0AB6_0ADB: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_0ADD: shl di, 1
+    L_0AB6_0ADF: db 0x03, 0xFE ; add di, si
+    L_0AB6_0AE1: mov ax, word [di + 0x1c84]
+    L_0AB6_0AE5: mov bx, word [di + 0x1c86]
+    L_0AB6_0AE9: mov dx, word [di + 0x1c88]
+    L_0AB6_0AED: mov cx, word [0x1c60]
+    L_0AB6_0AF1: mov si, word [0x1c62]
+    L_0AB6_0AF5: mov di, word [0x1c64]
+    L_0AB6_0AF9: call word 0x1462:0x09A4
+    L_0AB6_0AFE: call word 0x1462:0x09C4
+    L_0AB6_0B03: push ax
+    L_0AB6_0B04: call word 0x1400:0x02C6
+    L_0AB6_0B09: jmp short 0xb10
+    L_0AB6_0B0B: call word 0x1400:0x02F3
+    L_0AB6_0B10: cmp byte [0x468c], 0xd
+    L_0AB6_0B15: jne short 0xb6d
+    L_0AB6_0B17: cmp byte [0x469e], 0
+    L_0AB6_0B1C: je short 0xb6d
+    L_0AB6_0B1E: mov al, byte [bp - 1]
+    L_0AB6_0B21: xor ah, ah
+    L_0AB6_0B23: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0B25: shl di, 1
+    L_0AB6_0B27: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_0B29: shl di, 1
+    L_0AB6_0B2B: db 0x03, 0xFE ; add di, si
+    L_0AB6_0B2D: mov ax, word [di + 0x1c4e]
+    L_0AB6_0B31: mov bx, word [di + 0x1c50]
+    L_0AB6_0B35: mov dx, word [di + 0x1c52]
+    L_0AB6_0B39: mov cx, word [0x1c96]
+    L_0AB6_0B3D: mov si, word [0x1c98]
+    L_0AB6_0B41: mov di, word [0x1c9a]
+    L_0AB6_0B45: call word 0x1462:0x09A4
+    L_0AB6_0B4A: call word 0x1462:0x09C4
+    L_0AB6_0B4F: push ax
+    L_0AB6_0B50: call word 0x1400:0x02C6
+    L_0AB6_0B55: cmp byte [bp - 1], 2
+    L_0AB6_0B59: jbe short 0xb60
+    L_0AB6_0B5B: dec byte [bp - 1]
+    L_0AB6_0B5E: jmp short 0xb64
+    L_0AB6_0B60: mov byte [bp - 1], 5
+    L_0AB6_0B64: mov ax, 0x28
+    L_0AB6_0B67: push ax
+    L_0AB6_0B68: call word 0x1400:0x029E
+    L_0AB6_0B6D: mov ax, word [0x4874]
+    L_0AB6_0B70: inc ax
+    L_0AB6_0B71: mov word [0x4874], ax
+    L_0AB6_0B74: cmp word [0x4874], 0x1f3
+    L_0AB6_0B7A: jle short 0xb93
+    L_0AB6_0B7C: cmp byte [0x46a1], 0
+    L_0AB6_0B81: je short 0xb93
+    L_0AB6_0B83: mov byte [0x469e], 0
+    L_0AB6_0B88: call word 0x0DB6:0x54D3
+    L_0AB6_0B8D: mov word [0x4874], 0x1f4
+    L_0AB6_0B93: mov al, byte [0x468c]
+    L_0AB6_0B96: xor ah, ah
+    L_0AB6_0B98: db 0x05, 0x02, 0x00 ; add ax, 2
+    L_0AB6_0B9B: push ax
+    L_0AB6_0B9C: mov al, 1
+    L_0AB6_0B9E: push ax
+    L_0AB6_0B9F: lea di, [bp - 0x10a2]
+    L_0AB6_0BA3: push ss
+    L_0AB6_0BA4: push di
+    L_0AB6_0BA5: mov al, byte [0x468c]
+    L_0AB6_0BA8: xor ah, ah
+    L_0AB6_0BAA: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0BAC: mov al, byte [di + 0x46a2]
+    L_0AB6_0BB0: push ax
+    L_0AB6_0BB1: call word 0x1462:0x0459
+    L_0AB6_0BB6: call word 0x0DB6:0x0458
+    L_0AB6_0BBB: call word 0x1400:0x02FA
+    L_0AB6_0BC0: or al, al
+    L_0AB6_0BC2: jne short 0xbc7
+    L_0AB6_0BC4: jmp near 0xa51
+    L_0AB6_0BC7: call word 0x1400:0x02F3
+    L_0AB6_0BCC: call word 0x0DB6:0x01E4
+    L_0AB6_0BD1: mov byte [0x1d0f], al
+    L_0AB6_0BD4: cmp byte [0x1d0f], 0xd3
+    L_0AB6_0BD9: jne short 0xbdf
+    L_0AB6_0BDB: mov al, 0
+    L_0AB6_0BDD: jmp short 0xbe1
+    L_0AB6_0BDF: mov al, 1
+    L_0AB6_0BE1: mov byte [0x469e], al
+    L_0AB6_0BE4: mov byte [0x468c], 0xa
+    L_0AB6_0BE9: jmp short 0xbef
+    L_0AB6_0BEB: dec byte [0x468c]
+    L_0AB6_0BEF: mov al, byte [0x468c]
+    L_0AB6_0BF2: xor ah, ah
+    L_0AB6_0BF4: mov cx, 3
+    L_0AB6_0BF7: imul cx
+    L_0AB6_0BF9: push ax
+    L_0AB6_0BFA: mov al, byte [0x468c]
+    L_0AB6_0BFD: xor ah, ah
+    L_0AB6_0BFF: inc ax
+    L_0AB6_0C00: push ax
+    L_0AB6_0C01: mov al, byte [0x468c]
+    L_0AB6_0C04: xor ah, ah
+    L_0AB6_0C06: mov cx, 3
+    L_0AB6_0C09: imul cx
+    L_0AB6_0C0B: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_0C0D: mov ax, 0x50
+    L_0AB6_0C10: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_0C12: push ax
+    L_0AB6_0C13: mov al, byte [0x468c]
+    L_0AB6_0C16: xor ah, ah
+    L_0AB6_0C18: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_0C1A: mov ax, 0x18
+    L_0AB6_0C1D: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_0C1F: push ax
+    L_0AB6_0C20: mov di, 0x84c
+    L_0AB6_0C23: push cs
+    L_0AB6_0C24: push di
+    L_0AB6_0C25: call word 0x0DB6:0x0662
+    L_0AB6_0C2A: cmp byte [0x468c], 1
+    L_0AB6_0C2F: jne short 0xbeb
+    L_0AB6_0C31: mov al, 1
+    L_0AB6_0C33: push ax
+    L_0AB6_0C34: mov al, 1
+    L_0AB6_0C36: push ax
+    L_0AB6_0C37: mov al, 0x50
+    L_0AB6_0C39: push ax
+    L_0AB6_0C3A: mov al, 0x19
+    L_0AB6_0C3C: push ax
+    L_0AB6_0C3D: call word 0x1400:0x0182
+    L_0AB6_0C42: call word 0x1462:0x0ED6
+    L_0AB6_0C47: mov sp, bp
+    L_0AB6_0C49: pop bp
+    L_0AB6_0C4A: retf
+    D_0AB6_0C4B: db 0x09, 0x52, 0x61, 0x64, 0x61, 0x20, 0x4C, 0x74, 0x64, 0x2E, 0x04, 0x31, 0x39, 0x39, 0x31, 0x01 ; .Rada Ltd..1991.
+    D_0AB6_0C5B: db 0x2D ; -
+
+Proc_0AB6_0C5C:
+    L_0AB6_0C5C: push bp
+    L_0AB6_0C5D: mov bp, sp
+    L_0AB6_0C5F: mov ax, 0x100
+    L_0AB6_0C62: call word 0x1462:0x0244
+    L_0AB6_0C67: sub sp, 0x100
+    L_0AB6_0C6B: mov al, 0
+    L_0AB6_0C6D: push ax
+    L_0AB6_0C6E: call word 0x1400:0x0273
+    L_0AB6_0C73: call word 0x1400:0x01C2
+    L_0AB6_0C78: mov al, 7
+    L_0AB6_0C7A: push ax
+    L_0AB6_0C7B: call word 0x1400:0x0259
+    L_0AB6_0C80: mov al, 2
+    L_0AB6_0C82: push ax
+    L_0AB6_0C83: mov al, 1
+    L_0AB6_0C85: push ax
+    L_0AB6_0C86: mov di, 0xc4b
+    L_0AB6_0C89: push cs
+    L_0AB6_0C8A: push di
+    L_0AB6_0C8B: call word 0x0DB6:0x0458
+    L_0AB6_0C90: mov al, 0x4b
+    L_0AB6_0C92: push ax
+    L_0AB6_0C93: mov al, 1
+    L_0AB6_0C95: push ax
+    L_0AB6_0C96: mov di, 0xc55
+    L_0AB6_0C99: push cs
+    L_0AB6_0C9A: push di
+    L_0AB6_0C9B: call word 0x0DB6:0x0458
+    L_0AB6_0CA0: mov al, 0xf
+    L_0AB6_0CA2: push ax
+    L_0AB6_0CA3: call word 0x1400:0x0273
+    L_0AB6_0CA8: mov al, 4
+    L_0AB6_0CAA: push ax
+    L_0AB6_0CAB: call word 0x1400:0x0259
+    L_0AB6_0CB0: mov byte [0x468c], 0
+    L_0AB6_0CB5: jmp short 0xcbb
+    L_0AB6_0CB7: inc byte [0x468c]
+    L_0AB6_0CBB: mov al, byte [0x468c]
+    L_0AB6_0CBE: xor ah, ah
+    L_0AB6_0CC0: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0CC2: mov al, byte [di + 0x178]
+    L_0AB6_0CC6: xor ah, ah
+    L_0AB6_0CC8: db 0x05, 0x07, 0x00 ; add ax, 7
+    L_0AB6_0CCB: push ax
+    L_0AB6_0CCC: mov al, 0x19
+    L_0AB6_0CCE: push ax
+    L_0AB6_0CCF: mov al, byte [0x468c]
+    L_0AB6_0CD2: xor ah, ah
+    L_0AB6_0CD4: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0CD6: shl di, 1
+    L_0AB6_0CD8: shl di, 1
+    L_0AB6_0CDA: add di, 0x11e
+    L_0AB6_0CDE: push ds
+    L_0AB6_0CDF: push di
+    L_0AB6_0CE0: call word 0x0DB6:0x0458
+    L_0AB6_0CE5: cmp byte [0x468c], 5
+    L_0AB6_0CEA: jne short 0xcb7
+    L_0AB6_0CEC: mov al, 0
+    L_0AB6_0CEE: push ax
+    L_0AB6_0CEF: call word 0x1400:0x0259
+    L_0AB6_0CF4: mov byte [0x468c], 0
+    L_0AB6_0CF9: jmp short 0xcff
+    L_0AB6_0CFB: inc byte [0x468c]
+    L_0AB6_0CFF: mov al, byte [0x468c]
+    L_0AB6_0D02: xor ah, ah
+    L_0AB6_0D04: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0D06: mov al, byte [di + 0x178]
+    L_0AB6_0D0A: xor ah, ah
+    L_0AB6_0D0C: db 0x05, 0x03, 0x00 ; add ax, 3
+    L_0AB6_0D0F: db 0x05, 0x07, 0x00 ; add ax, 7
+    L_0AB6_0D12: push ax
+    L_0AB6_0D13: mov al, 0x19
+    L_0AB6_0D15: push ax
+    L_0AB6_0D16: lea di, [bp - 0x100]
+    L_0AB6_0D1A: push ss
+    L_0AB6_0D1B: push di
+    L_0AB6_0D1C: mov di, 0xc5a
+    L_0AB6_0D1F: push cs
+    L_0AB6_0D20: push di
+    L_0AB6_0D21: call word 0x1462:0x0329
+    L_0AB6_0D26: mov al, byte [0x468c]
+    L_0AB6_0D29: xor ah, ah
+    L_0AB6_0D2B: mov dx, 0xb
+    L_0AB6_0D2E: mul dx
+    L_0AB6_0D30: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0D32: add di, 0x136
+    L_0AB6_0D36: push ds
+    L_0AB6_0D37: push di
+    L_0AB6_0D38: call word 0x1462:0x03B6
+    L_0AB6_0D3D: call word 0x0DB6:0x0458
+    L_0AB6_0D42: cmp byte [0x468c], 5
+    L_0AB6_0D47: jne short 0xcfb
+    L_0AB6_0D49: mov sp, bp
+    L_0AB6_0D4B: pop bp
+    L_0AB6_0D4C: retf
+
+Proc_0AB6_0D4D:
+    L_0AB6_0D4D: push bp
+    L_0AB6_0D4E: mov bp, sp
+    L_0AB6_0D50: mov ax, 2
+    L_0AB6_0D53: call word 0x1462:0x0244
+    L_0AB6_0D58: sub sp, 2
+    L_0AB6_0D5B: call word 0x0DB6:0x5488
+    L_0AB6_0D60: mov ax, 0xf
+    L_0AB6_0D63: push ax
+    L_0AB6_0D64: call word 0x1462:0x0E4F
+    L_0AB6_0D69: db 0x05, 0x07, 0x00 ; add ax, 7
+    L_0AB6_0D6C: xor dx, dx
+    L_0AB6_0D6E: call word 0x1462:0x09B8
+    L_0AB6_0D73: mov cx, 0x87
+    L_0AB6_0D76: xor si, si
+    L_0AB6_0D78: mov di, 0x4800
+    L_0AB6_0D7B: call word 0x1462:0x09AA
+    L_0AB6_0D80: mov word [0x4480], ax
+    L_0AB6_0D83: mov word [0x4482], bx
+    L_0AB6_0D87: mov word [0x4484], dx
+    L_0AB6_0D8B: mov ax, 7
+    L_0AB6_0D8E: push ax
+    L_0AB6_0D8F: call word 0x1462:0x0E4F
+    L_0AB6_0D94: inc ax
+    L_0AB6_0D95: xor dx, dx
+    L_0AB6_0D97: call word 0x1462:0x09B8
+    L_0AB6_0D9C: mov cx, 0x87
+    L_0AB6_0D9F: xor si, si
+    L_0AB6_0DA1: mov di, 0x4800
+    L_0AB6_0DA4: call word 0x1462:0x09AA
+    L_0AB6_0DA9: mov word [0x4486], ax
+    L_0AB6_0DAC: mov word [0x4488], bx
+    L_0AB6_0DB0: mov word [0x448a], dx
+    L_0AB6_0DB4: mov ax, 0xc8
+    L_0AB6_0DB7: push ax
+    L_0AB6_0DB8: call word 0x1462:0x0E4F
+    L_0AB6_0DBD: add ax, 0xc8
+    L_0AB6_0DC0: xor dx, dx
+    L_0AB6_0DC2: call word 0x1462:0x09B8
+    L_0AB6_0DC7: mov word [0x44ce], ax
+    L_0AB6_0DCA: mov word [0x44d0], bx
+    L_0AB6_0DCE: mov word [0x44d2], dx
+    L_0AB6_0DD2: mov ax, 0x14
+    L_0AB6_0DD5: push ax
+    L_0AB6_0DD6: call word 0x1462:0x0E4F
+    L_0AB6_0DDB: db 0x05, 0x14, 0x00 ; add ax, 0x14
+    L_0AB6_0DDE: xor dx, dx
+    L_0AB6_0DE0: call word 0x1462:0x09B8
+    L_0AB6_0DE5: mov word [0x44d4], ax
+    L_0AB6_0DE8: mov word [0x44d6], bx
+    L_0AB6_0DEC: mov word [0x44d8], dx
+    L_0AB6_0DF0: mov al, byte [0x4694]
+    L_0AB6_0DF3: mov byte [bp - 1], al
+    L_0AB6_0DF6: mov al, 1
+    L_0AB6_0DF8: cmp al, byte [bp - 1]
+    L_0AB6_0DFB: ja short 0xe65
+    L_0AB6_0DFD: mov byte [0x4695], al
+    L_0AB6_0E00: jmp short 0xe06
+    L_0AB6_0E02: inc byte [0x4695]
+    L_0AB6_0E06: call word 0x1462:0x0E65
+    L_0AB6_0E0B: mov cx, 0x90
+    L_0AB6_0E0E: xor si, si
+    L_0AB6_0E10: mov di, 0x4350
+    L_0AB6_0E13: call word 0x1462:0x09A4
+    L_0AB6_0E18: mov cx, 0x90
+    L_0AB6_0E1B: xor si, si
+    L_0AB6_0E1D: mov di, 0x4350
+    L_0AB6_0E20: call word 0x1462:0x0992
+    L_0AB6_0E25: call word 0x1462:0x0B66
+    L_0AB6_0E2A: mov cx, 0x82
+    L_0AB6_0E2D: xor si, si
+    L_0AB6_0E2F: mov di, 0x4000
+    L_0AB6_0E32: call word 0x1462:0x09AA
+    L_0AB6_0E37: call word 0x1462:0x099E
+    L_0AB6_0E3C: push dx
+    L_0AB6_0E3D: push bx
+    L_0AB6_0E3E: push ax
+    L_0AB6_0E3F: mov al, byte [0x4695]
+    L_0AB6_0E42: xor ah, ah
+    L_0AB6_0E44: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0E46: shl di, 1
+    L_0AB6_0E48: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_0E4A: shl di, 1
+    L_0AB6_0E4C: db 0x03, 0xFE ; add di, si
+    L_0AB6_0E4E: pop ax
+    L_0AB6_0E4F: pop bx
+    L_0AB6_0E50: pop dx
+    L_0AB6_0E51: mov word [di + 0x44d4], ax
+    L_0AB6_0E55: mov word [di + 0x44d6], bx
+    L_0AB6_0E59: mov word [di + 0x44d8], dx
+    L_0AB6_0E5D: mov al, byte [0x4695]
+    L_0AB6_0E60: cmp al, byte [bp - 1]
+    L_0AB6_0E63: jne short 0xe02
+    L_0AB6_0E65: call word 0x1462:0x0E65
+    L_0AB6_0E6A: mov cx, word [0x44da]
+    L_0AB6_0E6E: mov si, word [0x44dc]
+    L_0AB6_0E72: mov di, word [0x44de]
+    L_0AB6_0E76: call word 0x1462:0x09A4
+    L_0AB6_0E7B: mov cx, 0x83
+    L_0AB6_0E7E: xor si, si
+    L_0AB6_0E80: xor di, di
+    L_0AB6_0E82: call word 0x1462:0x09AA
+    L_0AB6_0E87: push dx
+    L_0AB6_0E88: push bx
+    L_0AB6_0E89: push ax
+    L_0AB6_0E8A: mov ax, word [0x44da]
+    L_0AB6_0E8D: mov bx, word [0x44dc]
+    L_0AB6_0E91: mov dx, word [0x44de]
+    L_0AB6_0E95: mov cx, 0x83
+    L_0AB6_0E98: xor si, si
+    L_0AB6_0E9A: xor di, di
+    L_0AB6_0E9C: call word 0x1462:0x09AA
+    L_0AB6_0EA1: pop cx
+    L_0AB6_0EA2: pop si
+    L_0AB6_0EA3: pop di
+    L_0AB6_0EA4: call word 0x1462:0x0992
+    L_0AB6_0EA9: mov word [0x44b6], ax
+    L_0AB6_0EAC: mov word [0x44b8], bx
+    L_0AB6_0EB0: mov word [0x44ba], dx
+    L_0AB6_0EB4: mov byte [0x468c], 1
+    L_0AB6_0EB9: jmp short 0xebf
+    L_0AB6_0EBB: inc byte [0x468c]
+    L_0AB6_0EBF: mov ax, 0xc8
+    L_0AB6_0EC2: push ax
+    L_0AB6_0EC3: call word 0x1462:0x0E4F
+    L_0AB6_0EC8: add ax, 0xc8
+    L_0AB6_0ECB: xor dx, dx
+    L_0AB6_0ECD: call word 0x1462:0x09B8
+    L_0AB6_0ED2: push dx
+    L_0AB6_0ED3: push bx
+    L_0AB6_0ED4: push ax
+    L_0AB6_0ED5: mov al, byte [0x468c]
+    L_0AB6_0ED8: xor ah, ah
+    L_0AB6_0EDA: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0EDC: shl di, 1
+    L_0AB6_0EDE: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_0EE0: shl di, 1
+    L_0AB6_0EE2: db 0x03, 0xFE ; add di, si
+    L_0AB6_0EE4: pop ax
+    L_0AB6_0EE5: pop bx
+    L_0AB6_0EE6: pop dx
+    L_0AB6_0EE7: mov word [di + 0x459c], ax
+    L_0AB6_0EEB: mov word [di + 0x459e], bx
+    L_0AB6_0EEF: mov word [di + 0x45a0], dx
+    L_0AB6_0EF3: mov ax, 0x14
+    L_0AB6_0EF6: push ax
+    L_0AB6_0EF7: call word 0x1462:0x0E4F
+    L_0AB6_0EFC: db 0x05, 0x14, 0x00 ; add ax, 0x14
+    L_0AB6_0EFF: xor dx, dx
+    L_0AB6_0F01: call word 0x1462:0x09B8
+    L_0AB6_0F06: push dx
+    L_0AB6_0F07: push bx
+    L_0AB6_0F08: push ax
+    L_0AB6_0F09: mov al, byte [0x468c]
+    L_0AB6_0F0C: xor ah, ah
+    L_0AB6_0F0E: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0F10: shl di, 1
+    L_0AB6_0F12: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_0F14: shl di, 1
+    L_0AB6_0F16: db 0x03, 0xFE ; add di, si
+    L_0AB6_0F18: pop ax
+    L_0AB6_0F19: pop bx
+    L_0AB6_0F1A: pop dx
+    L_0AB6_0F1B: mov word [di + 0x4554], ax
+    L_0AB6_0F1F: mov word [di + 0x4556], bx
+    L_0AB6_0F23: mov word [di + 0x4558], dx
+    L_0AB6_0F27: mov al, byte [0x4694]
+    L_0AB6_0F2A: mov byte [bp - 1], al
+    L_0AB6_0F2D: mov al, 1
+    L_0AB6_0F2F: cmp al, byte [bp - 1]
+    L_0AB6_0F32: jbe short 0xf37
+    L_0AB6_0F34: jmp near 0x1017
+    L_0AB6_0F37: mov byte [0x4695], al
+    L_0AB6_0F3A: jmp short 0xf40
+    L_0AB6_0F3C: inc byte [0x4695]
+    L_0AB6_0F40: mov al, byte [0x4695]
+    L_0AB6_0F43: xor ah, ah
+    L_0AB6_0F45: shl ax, 1
+    L_0AB6_0F47: db 0x8B, 0xC8 ; mov cx, ax
+    L_0AB6_0F49: mov al, byte [0x468c]
+    L_0AB6_0F4C: xor ah, ah
+    L_0AB6_0F4E: mov dx, 0xa
+    L_0AB6_0F51: mul dx
+    L_0AB6_0F53: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0F55: db 0x03, 0xF9 ; add di, cx
+    L_0AB6_0F57: xor ax, ax
+    L_0AB6_0F59: mov word [di + 0x43f6], ax
+    L_0AB6_0F5D: mov al, byte [0x4695]
+    L_0AB6_0F60: xor ah, ah
+    L_0AB6_0F62: shl ax, 1
+    L_0AB6_0F64: db 0x8B, 0xC8 ; mov cx, ax
+    L_0AB6_0F66: mov al, byte [0x468c]
+    L_0AB6_0F69: xor ah, ah
+    L_0AB6_0F6B: mov dx, 0xa
+    L_0AB6_0F6E: mul dx
+    L_0AB6_0F70: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0F72: db 0x03, 0xF9 ; add di, cx
+    L_0AB6_0F74: xor ax, ax
+    L_0AB6_0F76: mov word [di + 0x437e], ax
+    L_0AB6_0F7A: mov al, byte [0x4695]
+    L_0AB6_0F7D: xor ah, ah
+    L_0AB6_0F7F: shl ax, 1
+    L_0AB6_0F81: db 0x8B, 0xF0 ; mov si, ax
+    L_0AB6_0F83: shl ax, 1
+    L_0AB6_0F85: db 0x03, 0xC6 ; add ax, si
+    L_0AB6_0F87: db 0x8B, 0xC8 ; mov cx, ax
+    L_0AB6_0F89: mov al, byte [0x468c]
+    L_0AB6_0F8C: xor ah, ah
+    L_0AB6_0F8E: mov dx, 0x1e
+    L_0AB6_0F91: mul dx
+    L_0AB6_0F93: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0F95: db 0x03, 0xF9 ; add di, cx
+    L_0AB6_0F97: mov word [di + 0x401e], 0
+    L_0AB6_0F9D: mov word [di + 0x4020], 0
+    L_0AB6_0FA3: mov word [di + 0x4022], 0
+    L_0AB6_0FA9: mov al, byte [0x4695]
+    L_0AB6_0FAC: xor ah, ah
+    L_0AB6_0FAE: shl ax, 1
+    L_0AB6_0FB0: db 0x8B, 0xF0 ; mov si, ax
+    L_0AB6_0FB2: shl ax, 1
+    L_0AB6_0FB4: db 0x03, 0xC6 ; add ax, si
+    L_0AB6_0FB6: db 0x8B, 0xC8 ; mov cx, ax
+    L_0AB6_0FB8: mov al, byte [0x468c]
+    L_0AB6_0FBB: xor ah, ah
+    L_0AB6_0FBD: mov dx, 0x1e
+    L_0AB6_0FC0: mul dx
+    L_0AB6_0FC2: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0FC4: db 0x03, 0xF9 ; add di, cx
+    L_0AB6_0FC6: mov word [di + 0x4186], 0
+    L_0AB6_0FCC: mov word [di + 0x4188], 0
+    L_0AB6_0FD2: mov word [di + 0x418a], 0
+    L_0AB6_0FD8: mov al, byte [0x4695]
+    L_0AB6_0FDB: xor ah, ah
+    L_0AB6_0FDD: db 0x8B, 0xC8 ; mov cx, ax
+    L_0AB6_0FDF: mov al, byte [0x468c]
+    L_0AB6_0FE2: xor ah, ah
+    L_0AB6_0FE4: mov dx, 5
+    L_0AB6_0FE7: mul dx
+    L_0AB6_0FE9: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_0FEB: db 0x03, 0xF9 ; add di, cx
+    L_0AB6_0FED: mov byte [di + 0x430c], 0
+    L_0AB6_0FF2: mov al, byte [0x4695]
+    L_0AB6_0FF5: xor ah, ah
+    L_0AB6_0FF7: db 0x8B, 0xC8 ; mov cx, ax
+    L_0AB6_0FF9: mov al, byte [0x468c]
+    L_0AB6_0FFC: xor ah, ah
+    L_0AB6_0FFE: mov dx, 5
+    L_0AB6_1001: mul dx
+    L_0AB6_1003: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1005: db 0x03, 0xF9 ; add di, cx
+    L_0AB6_1007: mov byte [di + 0x4348], 0
+    L_0AB6_100C: mov al, byte [0x4695]
+    L_0AB6_100F: cmp al, byte [bp - 1]
+    L_0AB6_1012: je short 0x1017
+    L_0AB6_1014: jmp near 0xf3c
+    L_0AB6_1017: cmp byte [0x468c], 0xc
+    L_0AB6_101C: je short 0x1021
+    L_0AB6_101E: jmp near 0xebb
+    L_0AB6_1021: mov word [0x4672], 2
+    L_0AB6_1027: mov ax, 3
+    L_0AB6_102A: push ax
+    L_0AB6_102B: call word 0x1462:0x0E4F
+    L_0AB6_1030: inc ax
+    L_0AB6_1031: xor dx, dx
+    L_0AB6_1033: call word 0x1462:0x09B8
+    L_0AB6_1038: mov word [0x449e], ax
+    L_0AB6_103B: mov word [0x44a0], bx
+    L_0AB6_103F: mov word [0x44a2], dx
+    L_0AB6_1043: mov ax, 0xa
+    L_0AB6_1046: push ax
+    L_0AB6_1047: call word 0x1462:0x0E4F
+    L_0AB6_104C: db 0x05, 0x08, 0x00 ; add ax, 8
+    L_0AB6_104F: mov word [0x4688], ax
+    L_0AB6_1052: mov ax, 0xa
+    L_0AB6_1055: push ax
+    L_0AB6_1056: call word 0x1462:0x0E4F
+    L_0AB6_105B: db 0x05, 0x08, 0x00 ; add ax, 8
+    L_0AB6_105E: mov word [0x468a], ax
+    L_0AB6_1061: mov ax, 0x32
+    L_0AB6_1064: push ax
+    L_0AB6_1065: call word 0x1462:0x0E4F
+    L_0AB6_106A: db 0x05, 0x32, 0x00 ; add ax, 0x32
+    L_0AB6_106D: mov byte [0x4691], al
+    L_0AB6_1070: mov ax, 0x32
+    L_0AB6_1073: push ax
+    L_0AB6_1074: call word 0x1462:0x0E4F
+    L_0AB6_1079: db 0x05, 0x32, 0x00 ; add ax, 0x32
+    L_0AB6_107C: mov byte [0x4692], al
+    L_0AB6_107F: mov byte [0x468c], 0
+    L_0AB6_1084: jmp short 0x108a
+    L_0AB6_1086: inc byte [0x468c]
+    L_0AB6_108A: mov al, byte [0x468c]
+    L_0AB6_108D: xor ah, ah
+    L_0AB6_108F: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1091: mov byte [di + 0x3ff3], 0
+    L_0AB6_1096: cmp byte [0x468c], 0xb
+    L_0AB6_109B: jne short 0x1086
+    L_0AB6_109D: mov al, byte [0x4694]
+    L_0AB6_10A0: mov byte [bp - 1], al
+    L_0AB6_10A3: mov al, 1
+    L_0AB6_10A5: cmp al, byte [bp - 1]
+    L_0AB6_10A8: jbe short 0x10ad
+    L_0AB6_10AA: jmp near 0x12dd
+    L_0AB6_10AD: mov byte [0x4695], al
+    L_0AB6_10B0: jmp short 0x10b6
+    L_0AB6_10B2: inc byte [0x4695]
+    L_0AB6_10B6: mov al, byte [0x4695]
+    L_0AB6_10B9: xor ah, ah
+    L_0AB6_10BB: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_10BD: shl di, 1
+    L_0AB6_10BF: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_10C1: shl di, 1
+    L_0AB6_10C3: db 0x03, 0xFE ; add di, si
+    L_0AB6_10C5: mov word [di + 0x3ffa], 0
+    L_0AB6_10CB: mov word [di + 0x3ffc], 0
+    L_0AB6_10D1: mov word [di + 0x3ffe], 0
+    L_0AB6_10D7: mov al, byte [0x4695]
+    L_0AB6_10DA: xor ah, ah
+    L_0AB6_10DC: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_10DE: shl di, 1
+    L_0AB6_10E0: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_10E2: shl di, 1
+    L_0AB6_10E4: db 0x03, 0xFE ; add di, si
+    L_0AB6_10E6: mov word [di + 0x4018], 0
+    L_0AB6_10EC: mov word [di + 0x401a], 0
+    L_0AB6_10F2: mov word [di + 0x401c], 0
+    L_0AB6_10F8: mov ax, 0x32
+    L_0AB6_10FB: push ax
+    L_0AB6_10FC: call word 0x1462:0x0E4F
+    L_0AB6_1101: db 0x05, 0x32, 0x00 ; add ax, 0x32
+    L_0AB6_1104: xor dx, dx
+    L_0AB6_1106: call word 0x1462:0x09B8
+    L_0AB6_110B: push dx
+    L_0AB6_110C: push bx
+    L_0AB6_110D: push ax
+    L_0AB6_110E: mov al, byte [0x4695]
+    L_0AB6_1111: xor ah, ah
+    L_0AB6_1113: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1115: shl di, 1
+    L_0AB6_1117: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_1119: shl di, 1
+    L_0AB6_111B: db 0x03, 0xFE ; add di, si
+    L_0AB6_111D: pop ax
+    L_0AB6_111E: pop bx
+    L_0AB6_111F: pop dx
+    L_0AB6_1120: mov word [di + 0x4510], ax
+    L_0AB6_1124: mov word [di + 0x4512], bx
+    L_0AB6_1128: mov word [di + 0x4514], dx
+    L_0AB6_112C: mov ax, 0x96
+    L_0AB6_112F: push ax
+    L_0AB6_1130: call word 0x1462:0x0E4F
+    L_0AB6_1135: add ax, 0x96
+    L_0AB6_1138: xor dx, dx
+    L_0AB6_113A: call word 0x1462:0x09B8
+    L_0AB6_113F: push dx
+    L_0AB6_1140: push bx
+    L_0AB6_1141: push ax
+    L_0AB6_1142: mov al, byte [0x4695]
+    L_0AB6_1145: xor ah, ah
+    L_0AB6_1147: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1149: shl di, 1
+    L_0AB6_114B: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_114D: shl di, 1
+    L_0AB6_114F: db 0x03, 0xFE ; add di, si
+    L_0AB6_1151: pop ax
+    L_0AB6_1152: pop bx
+    L_0AB6_1153: pop dx
+    L_0AB6_1154: mov word [di + 0x452e], ax
+    L_0AB6_1158: mov word [di + 0x4530], bx
+    L_0AB6_115C: mov word [di + 0x4532], dx
+    L_0AB6_1160: mov ax, 0x4e20
+    L_0AB6_1163: push ax
+    L_0AB6_1164: call word 0x1462:0x0E4F
+    L_0AB6_1169: xor dx, dx
+    L_0AB6_116B: call word 0x1462:0x09B8
+    L_0AB6_1170: push dx
+    L_0AB6_1171: push bx
+    L_0AB6_1172: push ax
+    L_0AB6_1173: mov al, byte [0x4695]
+    L_0AB6_1176: xor ah, ah
+    L_0AB6_1178: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_117A: shl di, 1
+    L_0AB6_117C: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_117E: shl di, 1
+    L_0AB6_1180: db 0x03, 0xFE ; add di, si
+    L_0AB6_1182: mov ax, word [di + 0x4510]
+    L_0AB6_1186: mov bx, word [di + 0x4512]
+    L_0AB6_118A: mov dx, word [di + 0x4514]
+    L_0AB6_118E: mov cx, word [0x44ce]
+    L_0AB6_1192: mov si, word [0x44d0]
+    L_0AB6_1196: mov di, word [0x44d2]
+    L_0AB6_119A: call word 0x1462:0x09A4
+    L_0AB6_119F: pop cx
+    L_0AB6_11A0: pop si
+    L_0AB6_11A1: pop di
+    L_0AB6_11A2: call word 0x1462:0x0992
+    L_0AB6_11A7: mov cx, 0x8f
+    L_0AB6_11AA: xor si, si
+    L_0AB6_11AC: mov di, 0x1c40
+    L_0AB6_11AF: call word 0x1462:0x0992
+    L_0AB6_11B4: push dx
+    L_0AB6_11B5: push bx
+    L_0AB6_11B6: push ax
+    L_0AB6_11B7: mov al, byte [0x4695]
+    L_0AB6_11BA: xor ah, ah
+    L_0AB6_11BC: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_11BE: shl di, 1
+    L_0AB6_11C0: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_11C2: shl di, 1
+    L_0AB6_11C4: db 0x03, 0xFE ; add di, si
+    L_0AB6_11C6: pop ax
+    L_0AB6_11C7: pop bx
+    L_0AB6_11C8: pop dx
+    L_0AB6_11C9: mov word [di + 0x44f2], ax
+    L_0AB6_11CD: mov word [di + 0x44f4], bx
+    L_0AB6_11D1: mov word [di + 0x44f6], dx
+    L_0AB6_11D5: mov ax, 7
+    L_0AB6_11D8: push ax
+    L_0AB6_11D9: call word 0x1462:0x0E4F
+    L_0AB6_11DE: inc ax
+    L_0AB6_11DF: db 0x8A, 0xD0 ; mov dl, al
+    L_0AB6_11E1: mov al, byte [0x4695]
+    L_0AB6_11E4: xor ah, ah
+    L_0AB6_11E6: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_11E8: mov byte [di + 0x4878], dl
+    L_0AB6_11EC: mov ax, 7
+    L_0AB6_11EF: push ax
+    L_0AB6_11F0: call word 0x1462:0x0E4F
+    L_0AB6_11F5: inc ax
+    L_0AB6_11F6: db 0x8A, 0xD0 ; mov dl, al
+    L_0AB6_11F8: mov al, byte [0x4695]
+    L_0AB6_11FB: xor ah, ah
+    L_0AB6_11FD: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_11FF: mov byte [di + 0x487e], dl
+    L_0AB6_1203: call word 0x0DB6:0x0FD1
+    L_0AB6_1208: call word 0x0DB6:0x12F1
+    L_0AB6_120D: mov al, byte [0x4695]
+    L_0AB6_1210: xor ah, ah
+    L_0AB6_1212: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1214: mov al, byte [di + 0x4878]
+    L_0AB6_1218: xor ah, ah
+    L_0AB6_121A: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_121C: shl di, 1
+    L_0AB6_121E: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_1220: shl di, 1
+    L_0AB6_1222: db 0x03, 0xFE ; add di, si
+    L_0AB6_1224: mov ax, word [di + 0x45e4]
+    L_0AB6_1228: mov bx, word [di + 0x45e6]
+    L_0AB6_122C: mov dx, word [di + 0x45e8]
+    L_0AB6_1230: mov word [0x44c2], ax
+    L_0AB6_1233: mov word [0x44c4], bx
+    L_0AB6_1237: mov word [0x44c6], dx
+    L_0AB6_123B: mov al, byte [0x4695]
+    L_0AB6_123E: xor ah, ah
+    L_0AB6_1240: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1242: mov al, byte [di + 0x487e]
+    L_0AB6_1246: xor ah, ah
+    L_0AB6_1248: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_124A: shl di, 1
+    L_0AB6_124C: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_124E: shl di, 1
+    L_0AB6_1250: db 0x03, 0xFE ; add di, si
+    L_0AB6_1252: mov ax, word [di + 0x4626]
+    L_0AB6_1256: mov bx, word [di + 0x4628]
+    L_0AB6_125A: mov dx, word [di + 0x462a]
+    L_0AB6_125E: mov word [0x44c8], ax
+    L_0AB6_1261: mov word [0x44ca], bx
+    L_0AB6_1265: mov word [0x44cc], dx
+    L_0AB6_1269: mov al, 0xc
+    L_0AB6_126B: push ax
+    L_0AB6_126C: call word 0x0DB6:0x19C0
+    L_0AB6_1271: xor ah, ah
+    L_0AB6_1273: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_1275: mov al, byte [0x4695]
+    L_0AB6_1278: xor ah, ah
+    L_0AB6_127A: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_127C: shl di, 1
+    L_0AB6_127E: mov word [di + 0x467c], dx
+    L_0AB6_1282: mov al, byte [0x4695]
+    L_0AB6_1285: xor ah, ah
+    L_0AB6_1287: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1289: shl di, 1
+    L_0AB6_128B: cmp word [di + 0x467c], 2
+    L_0AB6_1290: jne short 0x12ad
+    L_0AB6_1292: mov al, 0x1c
+    L_0AB6_1294: push ax
+    L_0AB6_1295: call word 0x0DB6:0x19C0
+    L_0AB6_129A: xor ah, ah
+    L_0AB6_129C: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_129E: mov al, byte [0x4695]
+    L_0AB6_12A1: xor ah, ah
+    L_0AB6_12A3: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_12A5: shl di, 1
+    L_0AB6_12A7: mov word [di + 0x4672], dx
+    L_0AB6_12AB: jmp short 0x12c6
+    L_0AB6_12AD: mov al, 0x1e
+    L_0AB6_12AF: push ax
+    L_0AB6_12B0: call word 0x0DB6:0x19C0
+    L_0AB6_12B5: xor ah, ah
+    L_0AB6_12B7: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_12B9: mov al, byte [0x4695]
+    L_0AB6_12BC: xor ah, ah
+    L_0AB6_12BE: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_12C0: shl di, 1
+    L_0AB6_12C2: mov word [di + 0x4672], dx
+    L_0AB6_12C6: mov al, byte [0x4695]
+    L_0AB6_12C9: xor ah, ah
+    L_0AB6_12CB: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_12CD: mov byte [di + 0x403b], 0
+    L_0AB6_12D2: mov al, byte [0x4695]
+    L_0AB6_12D5: cmp al, byte [bp - 1]
+    L_0AB6_12D8: je short 0x12dd
+    L_0AB6_12DA: jmp near 0x10b2
+    L_0AB6_12DD: mov sp, bp
+    L_0AB6_12DF: pop bp
+    L_0AB6_12E0: retf
+    D_0AB6_12E1: db 0x12, 0x81, 0xA8, 0xE0, 0xA6, 0xA5, 0xA2, 0xEB, 0xA5, 0x20, 0xA2, 0xA5, 0xA4, 0xAE, 0xAC, 0xAE ; ......... ......
+    D_0AB6_12F1: db 0xE1, 0xE2, 0xA8, 0x11, 0x88, 0xA7, 0xAC, 0xA5, 0xAD, 0xA5, 0xAD, 0xA8, 0xA5, 0x20, 0xE6, 0xA5 ; ............. ..
+    D_0AB6_1301: db 0xAD, 0x20, 0xAD, 0xA0, 0x20, 0x03, 0x20, 0xA2, 0x20, 0x06, 0x20, 0xA3, 0xAE, 0xA4, 0xE3, 0x2E ; . .. . . . .....
+    D_0AB6_1311: db 0x01, 0xB3, 0x01, 0xC4, 0x01, 0xC0, 0x01, 0x18, 0x01, 0x1A, 0x01, 0xC2, 0x01, 0xB4, 0x03, 0xB1 ; ................
+    D_0AB6_1321: db 0xB1, 0xB1, 0x01, 0xDB, 0x01, 0xDC ; ......
+
+Proc_0AB6_1327:
+    L_0AB6_1327: push bp
+    L_0AB6_1328: mov bp, sp
+    L_0AB6_132A: mov ax, 0x262
+    L_0AB6_132D: call word 0x1462:0x0244
+    L_0AB6_1332: sub sp, 0x262
+    L_0AB6_1336: les di, [bp + 0xa]
+    L_0AB6_1339: push es
+    L_0AB6_133A: push di
+    L_0AB6_133B: lea di, [bp - 0x48]
+    L_0AB6_133E: push ss
+    L_0AB6_133F: push di
+    L_0AB6_1340: mov ax, 0x48
+    L_0AB6_1343: push ax
+    L_0AB6_1344: call word 0x1462:0x025D
+    L_0AB6_1349: les di, [bp + 6]
+    L_0AB6_134C: push es
+    L_0AB6_134D: push di
+    L_0AB6_134E: lea di, [bp - 0x148]
+    L_0AB6_1352: push ss
+    L_0AB6_1353: push di
+    L_0AB6_1354: mov ax, 0xff
+    L_0AB6_1357: push ax
+    L_0AB6_1358: call word 0x1462:0x0343
+    L_0AB6_135D: mov al, 6
+    L_0AB6_135F: push ax
+    L_0AB6_1360: mov al, 3
+    L_0AB6_1362: push ax
+    L_0AB6_1363: mov al, 0x4b
+    L_0AB6_1365: push ax
+    L_0AB6_1366: mov al, 0x15
+    L_0AB6_1368: push ax
+    L_0AB6_1369: mov di, 0x12e1
+    L_0AB6_136C: push cs
+    L_0AB6_136D: push di
+    L_0AB6_136E: call word 0x0DB6:0x0662
+    L_0AB6_1373: mov al, 0
+    L_0AB6_1375: push ax
+    L_0AB6_1376: call word 0x1400:0x0259
+    L_0AB6_137B: mov di, 0x49fe
+    L_0AB6_137E: push ds
+    L_0AB6_137F: push di
+    L_0AB6_1380: lea di, [bp - 0x262]
+    L_0AB6_1384: push ss
+    L_0AB6_1385: push di
+    L_0AB6_1386: mov di, 0x12f4
+    L_0AB6_1389: push cs
+    L_0AB6_138A: push di
+    L_0AB6_138B: call word 0x1462:0x0329
+    L_0AB6_1390: lea di, [bp - 0x148]
+    L_0AB6_1394: push ss
+    L_0AB6_1395: push di
+    L_0AB6_1396: call word 0x1462:0x03B6
+    L_0AB6_139B: mov di, 0x1306
+    L_0AB6_139E: push cs
+    L_0AB6_139F: push di
+    L_0AB6_13A0: call word 0x1462:0x03B6
+    L_0AB6_13A5: mov ax, 0x28
+    L_0AB6_13A8: push ax
+    L_0AB6_13A9: call word 0x1462:0x1862
+    L_0AB6_13AE: call word 0x1462:0x17B9
+    L_0AB6_13B3: call word 0x1462:0x020E
+    L_0AB6_13B8: mov di, 0x49fe
+    L_0AB6_13BB: push ds
+    L_0AB6_13BC: push di
+    L_0AB6_13BD: mov ax, word [0x3a8]
+    L_0AB6_13C0: xor dx, dx
+    L_0AB6_13C2: push dx
+    L_0AB6_13C3: push ax
+    L_0AB6_13C4: xor ax, ax
+    L_0AB6_13C6: push ax
+    L_0AB6_13C7: call word 0x1462:0x18F8
+    L_0AB6_13CC: mov di, 0x130a
+    L_0AB6_13CF: push cs
+    L_0AB6_13D0: push di
+    L_0AB6_13D1: xor ax, ax
+    L_0AB6_13D3: push ax
+    L_0AB6_13D4: call word 0x1462:0x1862
+    L_0AB6_13D9: call word 0x1462:0x179A
+    L_0AB6_13DE: call word 0x1462:0x020E
+    L_0AB6_13E3: mov word [bp - 0x150], 0
+    L_0AB6_13E9: mov word [bp - 0x14e], 0
+    L_0AB6_13EF: mov word [bp - 0x14c], 0
+    L_0AB6_13F5: mov word [bp - 0x156], 0x9f
+    L_0AB6_13FB: mov word [bp - 0x154], 0x2800
+    L_0AB6_1401: mov word [bp - 0x152], 0x6e6b
+    L_0AB6_1407: mov byte [0x468c], 1
+    L_0AB6_140C: jmp short 0x1412
+    L_0AB6_140E: inc byte [0x468c]
+    L_0AB6_1412: mov al, byte [0x468c]
+    L_0AB6_1415: xor ah, ah
+    L_0AB6_1417: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1419: shl di, 1
+    L_0AB6_141B: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_141D: shl di, 1
+    L_0AB6_141F: db 0x03, 0xFE ; add di, si
+    L_0AB6_1421: mov ax, word [bp + di - 0x4e]
+    L_0AB6_1424: mov bx, word [bp + di - 0x4c]
+    L_0AB6_1427: mov dx, word [bp + di - 0x4a]
+    L_0AB6_142A: mov cx, word [bp - 0x156]
+    L_0AB6_142E: mov si, word [bp - 0x154]
+    L_0AB6_1432: mov di, word [bp - 0x152]
+    L_0AB6_1436: call word 0x1462:0x09B4
+    L_0AB6_143B: jae short 0x1461
+    L_0AB6_143D: mov al, byte [0x468c]
+    L_0AB6_1440: xor ah, ah
+    L_0AB6_1442: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1444: shl di, 1
+    L_0AB6_1446: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_1448: shl di, 1
+    L_0AB6_144A: db 0x03, 0xFE ; add di, si
+    L_0AB6_144C: mov ax, word [bp + di - 0x4e]
+    L_0AB6_144F: mov bx, word [bp + di - 0x4c]
+    L_0AB6_1452: mov dx, word [bp + di - 0x4a]
+    L_0AB6_1455: mov word [bp - 0x156], ax
+    L_0AB6_1459: mov word [bp - 0x154], bx
+    L_0AB6_145D: mov word [bp - 0x152], dx
+    L_0AB6_1461: mov al, byte [0x468c]
+    L_0AB6_1464: xor ah, ah
+    L_0AB6_1466: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1468: shl di, 1
+    L_0AB6_146A: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_146C: shl di, 1
+    L_0AB6_146E: db 0x03, 0xFE ; add di, si
+    L_0AB6_1470: mov ax, word [bp + di - 0x4e]
+    L_0AB6_1473: mov bx, word [bp + di - 0x4c]
+    L_0AB6_1476: mov dx, word [bp + di - 0x4a]
+    L_0AB6_1479: mov cx, word [bp - 0x150]
+    L_0AB6_147D: mov si, word [bp - 0x14e]
+    L_0AB6_1481: mov di, word [bp - 0x14c]
+    L_0AB6_1485: call word 0x1462:0x09B4
+    L_0AB6_148A: jbe short 0x14b0
+    L_0AB6_148C: mov al, byte [0x468c]
+    L_0AB6_148F: xor ah, ah
+    L_0AB6_1491: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1493: shl di, 1
+    L_0AB6_1495: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_1497: shl di, 1
+    L_0AB6_1499: db 0x03, 0xFE ; add di, si
+    L_0AB6_149B: mov ax, word [bp + di - 0x4e]
+    L_0AB6_149E: mov bx, word [bp + di - 0x4c]
+    L_0AB6_14A1: mov dx, word [bp + di - 0x4a]
+    L_0AB6_14A4: mov word [bp - 0x150], ax
+    L_0AB6_14A8: mov word [bp - 0x14e], bx
+    L_0AB6_14AC: mov word [bp - 0x14c], dx
+    L_0AB6_14B0: cmp byte [0x468c], 0xc
+    L_0AB6_14B5: je short 0x14ba
+    L_0AB6_14B7: jmp near 0x140e
+    L_0AB6_14BA: mov ax, word [bp - 0x150]
+    L_0AB6_14BE: mov bx, word [bp - 0x14e]
+    L_0AB6_14C2: mov dx, word [bp - 0x14c]
+    L_0AB6_14C6: mov cx, word [bp - 0x156]
+    L_0AB6_14CA: mov si, word [bp - 0x154]
+    L_0AB6_14CE: mov di, word [bp - 0x152]
+    L_0AB6_14D2: call word 0x1462:0x0998
+    L_0AB6_14D7: push dx
+    L_0AB6_14D8: push bx
+    L_0AB6_14D9: push ax
+    L_0AB6_14DA: mov ax, 0x84
+    L_0AB6_14DD: xor bx, bx
+    L_0AB6_14DF: mov dx, 0x5000
+    L_0AB6_14E2: pop cx
+    L_0AB6_14E3: pop si
+    L_0AB6_14E4: pop di
+    L_0AB6_14E5: call word 0x1462:0x09AA
+    L_0AB6_14EA: mov word [bp - 0x15c], ax
+    L_0AB6_14EE: mov word [bp - 0x15a], bx
+    L_0AB6_14F2: mov word [bp - 0x158], dx
+    L_0AB6_14F6: mov ax, word [bp - 0x150]
+    L_0AB6_14FA: mov bx, word [bp - 0x14e]
+    L_0AB6_14FE: mov dx, word [bp - 0x14c]
+    L_0AB6_1502: mov cx, word [bp - 0x156]
+    L_0AB6_1506: mov si, word [bp - 0x154]
+    L_0AB6_150A: mov di, word [bp - 0x152]
+    L_0AB6_150E: call word 0x1462:0x0998
+    L_0AB6_1513: mov cx, 0x84
+    L_0AB6_1516: xor si, si
+    L_0AB6_1518: mov di, 0x5000
+    L_0AB6_151B: call word 0x1462:0x09AA
+    L_0AB6_1520: mov word [bp - 0x162], ax
+    L_0AB6_1524: mov word [bp - 0x160], bx
+    L_0AB6_1528: mov word [bp - 0x15e], dx
+    L_0AB6_152C: mov byte [0x468c], 1
+    L_0AB6_1531: jmp short 0x1537
+    L_0AB6_1533: inc byte [0x468c]
+    L_0AB6_1537: mov al, byte [0x468c]
+    L_0AB6_153A: xor ah, ah
+    L_0AB6_153C: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_153E: shl di, 1
+    L_0AB6_1540: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_1542: shl di, 1
+    L_0AB6_1544: db 0x03, 0xFE ; add di, si
+    L_0AB6_1546: mov ax, word [bp + di - 0x4e]
+    L_0AB6_1549: mov bx, word [bp + di - 0x4c]
+    L_0AB6_154C: mov dx, word [bp + di - 0x4a]
+    L_0AB6_154F: mov cx, word [bp - 0x156]
+    L_0AB6_1553: mov si, word [bp - 0x154]
+    L_0AB6_1557: mov di, word [bp - 0x152]
+    L_0AB6_155B: call word 0x1462:0x0998
+    L_0AB6_1560: mov cx, word [bp - 0x15c]
+    L_0AB6_1564: mov si, word [bp - 0x15a]
+    L_0AB6_1568: mov di, word [bp - 0x158]
+    L_0AB6_156C: call word 0x1462:0x09A4
+    L_0AB6_1571: call word 0x1462:0x09C4
+    L_0AB6_1576: db 0x05, 0x01, 0x00 ; add ax, 1
+    L_0AB6_1579: adc dx, 0
+    L_0AB6_157C: call word 0x1462:0x09B8
+    L_0AB6_1581: push dx
+    L_0AB6_1582: push bx
+    L_0AB6_1583: push ax
+    L_0AB6_1584: mov al, byte [0x468c]
+    L_0AB6_1587: xor ah, ah
+    L_0AB6_1589: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_158B: shl di, 1
+    L_0AB6_158D: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_158F: shl di, 1
+    L_0AB6_1591: db 0x03, 0xFE ; add di, si
+    L_0AB6_1593: pop ax
+    L_0AB6_1594: pop bx
+    L_0AB6_1595: pop dx
+    L_0AB6_1596: mov word [bp + di - 0x4e], ax
+    L_0AB6_1599: mov word [bp + di - 0x4c], bx
+    L_0AB6_159C: mov word [bp + di - 0x4a], dx
+    L_0AB6_159F: cmp byte [0x468c], 0xc
+    L_0AB6_15A4: jne short 0x1533
+    L_0AB6_15A6: mov al, 0xf
+    L_0AB6_15A8: push ax
+    L_0AB6_15A9: call word 0x1400:0x0259
+    L_0AB6_15AE: mov byte [0x468c], 2
+    L_0AB6_15B3: jmp short 0x15b9
+    L_0AB6_15B5: inc byte [0x468c]
+    L_0AB6_15B9: mov al, 5
+    L_0AB6_15BB: push ax
+    L_0AB6_15BC: mov al, byte [0x468c]
+    L_0AB6_15BF: push ax
+    L_0AB6_15C0: mov di, 0x1311
+    L_0AB6_15C3: push cs
+    L_0AB6_15C4: push di
+    L_0AB6_15C5: call word 0x0DB6:0x0458
+    L_0AB6_15CA: cmp byte [0x468c], 0x10
+    L_0AB6_15CF: jne short 0x15b5
+    L_0AB6_15D1: mov byte [0x468c], 6
+    L_0AB6_15D6: jmp short 0x15dc
+    L_0AB6_15D8: inc byte [0x468c]
+    L_0AB6_15DC: mov al, byte [0x468c]
+    L_0AB6_15DF: push ax
+    L_0AB6_15E0: mov al, 0x10
+    L_0AB6_15E2: push ax
+    L_0AB6_15E3: mov di, 0x1313
+    L_0AB6_15E6: push cs
+    L_0AB6_15E7: push di
+    L_0AB6_15E8: call word 0x0DB6:0x0458
+    L_0AB6_15ED: cmp byte [0x468c], 0x40
+    L_0AB6_15F2: jne short 0x15d8
+    L_0AB6_15F4: mov al, 5
+    L_0AB6_15F6: push ax
+    L_0AB6_15F7: mov al, 0x10
+    L_0AB6_15F9: push ax
+    L_0AB6_15FA: mov di, 0x1315
+    L_0AB6_15FD: push cs
+    L_0AB6_15FE: push di
+    L_0AB6_15FF: call word 0x0DB6:0x0458
+    L_0AB6_1604: mov al, 5
+    L_0AB6_1606: push ax
+    L_0AB6_1607: mov al, 2
+    L_0AB6_1609: push ax
+    L_0AB6_160A: mov di, 0x1317
+    L_0AB6_160D: push cs
+    L_0AB6_160E: push di
+    L_0AB6_160F: call word 0x0DB6:0x0458
+    L_0AB6_1614: mov al, 0x41
+    L_0AB6_1616: push ax
+    L_0AB6_1617: mov al, 0x10
+    L_0AB6_1619: push ax
+    L_0AB6_161A: mov di, 0x1319
+    L_0AB6_161D: push cs
+    L_0AB6_161E: push di
+    L_0AB6_161F: call word 0x0DB6:0x0458
+    L_0AB6_1624: mov byte [0x468c], 1
+    L_0AB6_1629: jmp short 0x162f
+    L_0AB6_162B: inc byte [0x468c]
+    L_0AB6_162F: mov al, byte [0x468c]
+    L_0AB6_1632: xor ah, ah
+    L_0AB6_1634: mov cx, 5
+    L_0AB6_1637: imul cx
+    L_0AB6_1639: db 0x05, 0x02, 0x00 ; add ax, 2
+    L_0AB6_163C: push ax
+    L_0AB6_163D: mov al, 0x10
+    L_0AB6_163F: push ax
+    L_0AB6_1640: mov di, 0x131b
+    L_0AB6_1643: push cs
+    L_0AB6_1644: push di
+    L_0AB6_1645: call word 0x0DB6:0x0458
+    L_0AB6_164A: cmp byte [0x468c], 0xc
+    L_0AB6_164F: jne short 0x162b
+    L_0AB6_1651: mov byte [0x468c], 2
+    L_0AB6_1656: jmp short 0x165c
+    L_0AB6_1658: inc byte [0x468c]
+    L_0AB6_165C: mov al, byte [0x468c]
+    L_0AB6_165F: shr al, 1
+    L_0AB6_1661: jae short 0x16d2
+    L_0AB6_1663: mov al, 2
+    L_0AB6_1665: push ax
+    L_0AB6_1666: mov al, byte [0x468c]
+    L_0AB6_1669: push ax
+    L_0AB6_166A: call word 0x1400:0x0215
+    L_0AB6_166F: mov di, 0x49fe
+    L_0AB6_1672: push ds
+    L_0AB6_1673: push di
+    L_0AB6_1674: mov al, byte [0x468c]
+    L_0AB6_1677: xor ah, ah
+    L_0AB6_1679: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_167B: mov ax, 0xf
+    L_0AB6_167E: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_1680: db 0x99 ; cdq
+    L_0AB6_1681: call word 0x1462:0x09B8
+    L_0AB6_1686: mov cx, word [bp - 0x162]
+    L_0AB6_168A: mov si, word [bp - 0x160]
+    L_0AB6_168E: mov di, word [bp - 0x15e]
+    L_0AB6_1692: call word 0x1462:0x09A4
+    L_0AB6_1697: mov cx, word [bp - 0x156]
+    L_0AB6_169B: mov si, word [bp - 0x154]
+    L_0AB6_169F: mov di, word [bp - 0x152]
+    L_0AB6_16A3: call word 0x1462:0x0992
+    L_0AB6_16A8: push dx
+    L_0AB6_16A9: push bx
+    L_0AB6_16AA: push ax
+    L_0AB6_16AB: mov ax, 3
+    L_0AB6_16AE: push ax
+    L_0AB6_16AF: xor ax, ax
+    L_0AB6_16B1: push ax
+    L_0AB6_16B2: call word 0x1462:0x199B
+    L_0AB6_16B7: call word 0x1462:0x17B9
+    L_0AB6_16BC: call word 0x1462:0x020E
+    L_0AB6_16C1: mov al, 5
+    L_0AB6_16C3: push ax
+    L_0AB6_16C4: mov al, byte [0x468c]
+    L_0AB6_16C7: push ax
+    L_0AB6_16C8: mov di, 0x131d
+    L_0AB6_16CB: push cs
+    L_0AB6_16CC: push di
+    L_0AB6_16CD: call word 0x0DB6:0x0458
+    L_0AB6_16D2: cmp byte [0x468c], 0xf
+    L_0AB6_16D7: je short 0x16dc
+    L_0AB6_16D9: jmp near 0x1658
+    L_0AB6_16DC: mov al, 2
+    L_0AB6_16DE: push ax
+    L_0AB6_16DF: call word 0x1400:0x0259
+    L_0AB6_16E4: mov byte [0x468c], 1
+    L_0AB6_16E9: jmp short 0x16ef
+    L_0AB6_16EB: inc byte [0x468c]
+    L_0AB6_16EF: mov al, byte [0x468c]
+    L_0AB6_16F2: xor ah, ah
+    L_0AB6_16F4: mov cx, 5
+    L_0AB6_16F7: imul cx
+    L_0AB6_16F9: inc ax
+    L_0AB6_16FA: push ax
+    L_0AB6_16FB: mov al, 0x11
+    L_0AB6_16FD: push ax
+    L_0AB6_16FE: mov al, byte [0x468c]
+    L_0AB6_1701: xor ah, ah
+    L_0AB6_1703: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1705: shl di, 1
+    L_0AB6_1707: shl di, 1
+    L_0AB6_1709: add di, 0x564
+    L_0AB6_170D: push ds
+    L_0AB6_170E: push di
+    L_0AB6_170F: call word 0x0DB6:0x0458
+    L_0AB6_1714: cmp byte [0x468c], 0xc
+    L_0AB6_1719: jne short 0x16eb
+    L_0AB6_171B: mov al, 0xe
+    L_0AB6_171D: push ax
+    L_0AB6_171E: call word 0x1400:0x0259
+    L_0AB6_1723: mov byte [0x468c], 1
+    L_0AB6_1728: jmp short 0x172e
+    L_0AB6_172A: inc byte [0x468c]
+    L_0AB6_172E: cmp byte [0x469e], 0
+    L_0AB6_1733: je short 0x1782
+    L_0AB6_1735: mov al, byte [0x468c]
+    L_0AB6_1738: xor ah, ah
+    L_0AB6_173A: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_173C: shl di, 1
+    L_0AB6_173E: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_1740: shl di, 1
+    L_0AB6_1742: db 0x03, 0xFE ; add di, si
+    L_0AB6_1744: mov ax, word [bp + di - 0x4e]
+    L_0AB6_1747: mov bx, word [bp + di - 0x4c]
+    L_0AB6_174A: mov dx, word [bp + di - 0x4a]
+    L_0AB6_174D: mov cx, 0x84
+    L_0AB6_1750: xor si, si
+    L_0AB6_1752: mov di, 0x4000
+    L_0AB6_1755: call word 0x1462:0x09AA
+    L_0AB6_175A: mov cx, word [0x1c66]
+    L_0AB6_175E: mov si, word [0x1c68]
+    L_0AB6_1762: mov di, word [0x1c6a]
+    L_0AB6_1766: call word 0x1462:0x09A4
+    L_0AB6_176B: mov cx, 0x81
+    L_0AB6_176E: xor si, si
+    L_0AB6_1770: xor di, di
+    L_0AB6_1772: call word 0x1462:0x0992
+    L_0AB6_1777: call word 0x1462:0x09C4
+    L_0AB6_177C: push ax
+    L_0AB6_177D: call word 0x1400:0x02C6
+    L_0AB6_1782: mov ax, 0x50
+    L_0AB6_1785: push ax
+    L_0AB6_1786: call word 0x1400:0x029E
+    L_0AB6_178B: call word 0x1400:0x02F3
+    L_0AB6_1790: mov ax, 0x32
+    L_0AB6_1793: push ax
+    L_0AB6_1794: call word 0x1400:0x029E
+    L_0AB6_1799: mov al, 0xf
+    L_0AB6_179B: push ax
+    L_0AB6_179C: call word 0x1400:0x0259
+    L_0AB6_17A1: mov al, byte [0x468c]
+    L_0AB6_17A4: xor ah, ah
+    L_0AB6_17A6: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_17A8: shl di, 1
+    L_0AB6_17AA: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_17AC: shl di, 1
+    L_0AB6_17AE: db 0x03, 0xFE ; add di, si
+    L_0AB6_17B0: mov ax, word [bp + di - 0x4e]
+    L_0AB6_17B3: mov bx, word [bp + di - 0x4c]
+    L_0AB6_17B6: mov dx, word [bp + di - 0x4a]
+    L_0AB6_17B9: call word 0x1462:0x09C4
+    L_0AB6_17BE: mov byte [bp - 0x163], al
+    L_0AB6_17C2: mov al, 1
+    L_0AB6_17C4: cmp al, byte [bp - 0x163]
+    L_0AB6_17C8: ja short 0x1805
+    L_0AB6_17CA: mov byte [bp - 0x149], al
+    L_0AB6_17CE: jmp short 0x17d4
+    L_0AB6_17D0: inc byte [bp - 0x149]
+    L_0AB6_17D4: mov al, byte [0x468c]
+    L_0AB6_17D7: xor ah, ah
+    L_0AB6_17D9: dec ax
+    L_0AB6_17DA: mov cx, 5
+    L_0AB6_17DD: imul cx
+    L_0AB6_17DF: db 0x05, 0x06, 0x00 ; add ax, 6
+    L_0AB6_17E2: push ax
+    L_0AB6_17E3: mov al, byte [bp - 0x149]
+    L_0AB6_17E7: xor ah, ah
+    L_0AB6_17E9: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_17EB: mov ax, 0x10
+    L_0AB6_17EE: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_17F0: push ax
+    L_0AB6_17F1: mov di, 0x131f
+    L_0AB6_17F4: push cs
+    L_0AB6_17F5: push di
+    L_0AB6_17F6: call word 0x0DB6:0x0458
+    L_0AB6_17FB: mov al, byte [bp - 0x149]
+    L_0AB6_17FF: cmp al, byte [bp - 0x163]
+    L_0AB6_1803: jne short 0x17d0
+    L_0AB6_1805: mov al, 8
+    L_0AB6_1807: push ax
+    L_0AB6_1808: call word 0x1400:0x0259
+    L_0AB6_180D: mov al, byte [0x468c]
+    L_0AB6_1810: xor ah, ah
+    L_0AB6_1812: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1814: shl di, 1
+    L_0AB6_1816: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_1818: shl di, 1
+    L_0AB6_181A: db 0x03, 0xFE ; add di, si
+    L_0AB6_181C: mov ax, word [bp + di - 0x4e]
+    L_0AB6_181F: mov bx, word [bp + di - 0x4c]
+    L_0AB6_1822: mov dx, word [bp + di - 0x4a]
+    L_0AB6_1825: call word 0x1462:0x09C4
+    L_0AB6_182A: db 0x2D, 0x01, 0x00 ; sub ax, 1
+    L_0AB6_182D: sbb dx, 0
+    L_0AB6_1830: mov byte [bp - 0x163], al
+    L_0AB6_1834: mov al, 1
+    L_0AB6_1836: cmp al, byte [bp - 0x163]
+    L_0AB6_183A: ja short 0x1877
+    L_0AB6_183C: mov byte [bp - 0x149], al
+    L_0AB6_1840: jmp short 0x1846
+    L_0AB6_1842: inc byte [bp - 0x149]
+    L_0AB6_1846: mov al, byte [0x468c]
+    L_0AB6_1849: xor ah, ah
+    L_0AB6_184B: dec ax
+    L_0AB6_184C: mov cx, 5
+    L_0AB6_184F: imul cx
+    L_0AB6_1851: db 0x05, 0x09, 0x00 ; add ax, 9
+    L_0AB6_1854: push ax
+    L_0AB6_1855: mov al, byte [bp - 0x149]
+    L_0AB6_1859: xor ah, ah
+    L_0AB6_185B: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_185D: mov ax, 0x10
+    L_0AB6_1860: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_1862: push ax
+    L_0AB6_1863: mov di, 0x1323
+    L_0AB6_1866: push cs
+    L_0AB6_1867: push di
+    L_0AB6_1868: call word 0x0DB6:0x0458
+    L_0AB6_186D: mov al, byte [bp - 0x149]
+    L_0AB6_1871: cmp al, byte [bp - 0x163]
+    L_0AB6_1875: jne short 0x1842
+    L_0AB6_1877: mov al, byte [0x468c]
+    L_0AB6_187A: xor ah, ah
+    L_0AB6_187C: dec ax
+    L_0AB6_187D: mov cx, 5
+    L_0AB6_1880: imul cx
+    L_0AB6_1882: db 0x05, 0x09, 0x00 ; add ax, 9
+    L_0AB6_1885: push ax
+    L_0AB6_1886: mov al, byte [0x468c]
+    L_0AB6_1889: xor ah, ah
+    L_0AB6_188B: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_188D: shl di, 1
+    L_0AB6_188F: db 0x8B, 0xF7 ; mov si, di
+    L_0AB6_1891: shl di, 1
+    L_0AB6_1893: db 0x03, 0xFE ; add di, si
+    L_0AB6_1895: mov ax, word [bp + di - 0x4e]
+    L_0AB6_1898: mov bx, word [bp + di - 0x4c]
+    L_0AB6_189B: mov dx, word [bp + di - 0x4a]
+    L_0AB6_189E: call word 0x1462:0x09C4
+    L_0AB6_18A3: db 0x8B, 0xC8 ; mov cx, ax
+    L_0AB6_18A5: db 0x8B, 0xDA ; mov bx, dx
+    L_0AB6_18A7: mov ax, 0x10
+    L_0AB6_18AA: xor dx, dx
+    L_0AB6_18AC: db 0x2B, 0xC1 ; sub ax, cx
+    L_0AB6_18AE: db 0x1B, 0xD3 ; sbb dx, bx
+    L_0AB6_18B0: push ax
+    L_0AB6_18B1: mov di, 0x1325
+    L_0AB6_18B4: push cs
+    L_0AB6_18B5: push di
+    L_0AB6_18B6: call word 0x0DB6:0x0458
+    L_0AB6_18BB: cmp byte [0x468c], 0xc
+    L_0AB6_18C0: je short 0x18c5
+    L_0AB6_18C2: jmp near 0x172a
+    L_0AB6_18C5: call word 0x0DB6:0x01E4
+    L_0AB6_18CA: mov byte [0x1d0f], al
+    L_0AB6_18CD: mov sp, bp
+    L_0AB6_18CF: pop bp
+    L_0AB6_18D0: retf 8
+    D_0AB6_18D3: db 0x05, 0xAD, 0xA5, 0xE4, 0xE2, 0xEC, 0x05, 0xA7, 0xA5, 0xAC, 0xAB, 0xEE, 0x06, 0x82, 0xAF, 0xA5 ; ................
+    D_0AB6_18E3: db 0xE0, 0xA5, 0xA4, 0x1B, 0x8A, 0x20, 0xE1, 0xA8, 0xEF, 0xEE, 0xE9, 0xA8, 0xAC, 0x20, 0xA2, 0xA5 ; ..... ....... ..
+    D_0AB6_18F3: db 0xE0, 0xE8, 0xA8, 0xAD, 0xA0, 0xAC, 0x20, 0x81, 0xA8, 0xA7, 0xAD, 0xA5, 0xE1, 0xA0, 0x21, 0x08 ; ...... .......!.
+    D_0AB6_1903: db 0x80, 0xAD, 0xAE, 0xAD, 0xA8, 0xAC, 0xAA, 0xA0, 0x08, 0x91, 0x20, 0x8D, 0xAE, 0xA2, 0xEB, 0xAC ; .......... .....
+    D_0AB6_1913: db 0x20, 0x07, 0x20, 0x83, 0xAE, 0xA4, 0xAE, 0xAC, 0x21 ;  . .....!
+
+Proc_0AB6_191C:
+    L_0AB6_191C: push bp
+    L_0AB6_191D: mov bp, sp
+    L_0AB6_191F: mov ax, 0x10a0
+    L_0AB6_1922: call word 0x1462:0x0244
+    L_0AB6_1927: sub sp, 0x10a0
+    L_0AB6_192B: mov si, 0xb800
+    L_0AB6_192E: mov es, si
+    L_0AB6_1930: mov di, 0
+    L_0AB6_1933: push es
+    L_0AB6_1934: push di
+    L_0AB6_1935: lea di, [bp - 0xfa0]
+    L_0AB6_1939: push ss
+    L_0AB6_193A: push di
+    L_0AB6_193B: mov ax, 0xfa0
+    L_0AB6_193E: push ax
+    L_0AB6_193F: call word 0x1462:0x025D
+    L_0AB6_1944: mov di, 0x455a
+    L_0AB6_1947: push ds
+    L_0AB6_1948: push di
+    L_0AB6_1949: mov di, 0x18d3
+    L_0AB6_194C: push cs
+    L_0AB6_194D: push di
+    L_0AB6_194E: push cs
+    L_0AB6_194F: call 0x1327
+    L_0AB6_1952: call word 0x1400:0x01C2
+    L_0AB6_1957: mov di, 0x45a2
+    L_0AB6_195A: push ds
+    L_0AB6_195B: push di
+    L_0AB6_195C: mov di, 0x18d9
+    L_0AB6_195F: push cs
+    L_0AB6_1960: push di
+    L_0AB6_1961: push cs
+    L_0AB6_1962: call 0x1327
+    L_0AB6_1965: mov ax, word [0x3a8]
+    L_0AB6_1968: inc ax
+    L_0AB6_1969: xor dx, dx
+    L_0AB6_196B: push dx
+    L_0AB6_196C: push ax
+    L_0AB6_196D: mov ax, 4
+    L_0AB6_1970: push ax
+    L_0AB6_1971: mov di, 0x46a2
+    L_0AB6_1974: push ds
+    L_0AB6_1975: push di
+    L_0AB6_1976: mov ax, 0x50
+    L_0AB6_1979: push ax
+    L_0AB6_197A: call word 0x1462:0x133C
+    L_0AB6_197F: cmp word [0x3a8], 0x7cf
+    L_0AB6_1985: je short 0x198a
+    L_0AB6_1987: jmp near 0x1a0b
+    L_0AB6_198A: cmp byte [0x469e], 0
+    L_0AB6_198F: je short 0x19e4
+    L_0AB6_1991: mov al, 1
+    L_0AB6_1993: push ax
+    L_0AB6_1994: mov al, 5
+    L_0AB6_1996: push ax
+    L_0AB6_1997: mov al, 2
+    L_0AB6_1999: push ax
+    L_0AB6_199A: call word 0x0DB6:0x194F
+    L_0AB6_199F: mov ax, 0x32
+    L_0AB6_19A2: push ax
+    L_0AB6_19A3: call word 0x1400:0x029E
+    L_0AB6_19A8: mov al, 1
+    L_0AB6_19AA: push ax
+    L_0AB6_19AB: mov al, 5
+    L_0AB6_19AD: push ax
+    L_0AB6_19AE: mov al, 2
+    L_0AB6_19B0: push ax
+    L_0AB6_19B1: call word 0x0DB6:0x194F
+    L_0AB6_19B6: mov ax, 0x32
+    L_0AB6_19B9: push ax
+    L_0AB6_19BA: call word 0x1400:0x029E
+    L_0AB6_19BF: mov al, 1
+    L_0AB6_19C1: push ax
+    L_0AB6_19C2: mov al, 5
+    L_0AB6_19C4: push ax
+    L_0AB6_19C5: mov al, 2
+    L_0AB6_19C7: push ax
+    L_0AB6_19C8: call word 0x0DB6:0x194F
+    L_0AB6_19CD: mov ax, 0x32
+    L_0AB6_19D0: push ax
+    L_0AB6_19D1: call word 0x1400:0x029E
+    L_0AB6_19D6: mov al, 1
+    L_0AB6_19D8: push ax
+    L_0AB6_19D9: mov al, 1
+    L_0AB6_19DB: push ax
+    L_0AB6_19DC: mov al, 8
+    L_0AB6_19DE: push ax
+    L_0AB6_19DF: call word 0x0DB6:0x194F
+    L_0AB6_19E4: mov di, 0x18df
+    L_0AB6_19E7: push cs
+    L_0AB6_19E8: push di
+    L_0AB6_19E9: mov di, 0x18e6
+    L_0AB6_19EC: push cs
+    L_0AB6_19ED: push di
+    L_0AB6_19EE: call word 0x0DB6:0x0909
+    L_0AB6_19F3: mov byte [0x1d0f], al
+    L_0AB6_19F6: les ax, [0x4552]
+    L_0AB6_19FA: mov dx, es
+    L_0AB6_19FC: db 0x05, 0x02, 0x00 ; add ax, 2
+    L_0AB6_19FF: adc dx, 0
+    L_0AB6_1A02: mov word [0x4552], ax
+    L_0AB6_1A05: mov word [0x4554], dx
+    L_0AB6_1A09: jmp short 0x1a3c
+    L_0AB6_1A0B: mov di, 0x1902
+    L_0AB6_1A0E: push cs
+    L_0AB6_1A0F: push di
+    L_0AB6_1A10: lea di, [bp - 0x10a0]
+    L_0AB6_1A14: push ss
+    L_0AB6_1A15: push di
+    L_0AB6_1A16: mov di, 0x190b
+    L_0AB6_1A19: push cs
+    L_0AB6_1A1A: push di
+    L_0AB6_1A1B: call word 0x1462:0x0329
+    L_0AB6_1A20: mov di, 0x46a2
+    L_0AB6_1A23: push ds
+    L_0AB6_1A24: push di
+    L_0AB6_1A25: call word 0x1462:0x03B6
+    L_0AB6_1A2A: mov di, 0x1914
+    L_0AB6_1A2D: push cs
+    L_0AB6_1A2E: push di
+    L_0AB6_1A2F: call word 0x1462:0x03B6
+    L_0AB6_1A34: call word 0x0DB6:0x0909
+    L_0AB6_1A39: mov byte [0x1d0f], al
+    L_0AB6_1A3C: lea di, [bp - 0xfa0]
+    L_0AB6_1A40: push ss
+    L_0AB6_1A41: push di
+    L_0AB6_1A42: mov si, 0xb800
+    L_0AB6_1A45: mov es, si
+    L_0AB6_1A47: mov di, 0
+    L_0AB6_1A4A: push es
+    L_0AB6_1A4B: push di
+    L_0AB6_1A4C: mov ax, 0xfa0
+    L_0AB6_1A4F: push ax
+    L_0AB6_1A50: call word 0x1462:0x025D
+    L_0AB6_1A55: mov al, 2
+    L_0AB6_1A57: push ax
+    L_0AB6_1A58: mov al, 3
+    L_0AB6_1A5A: push ax
+    L_0AB6_1A5B: mov al, 0x4f
+    L_0AB6_1A5D: push ax
+    L_0AB6_1A5E: mov al, 0x17
+    L_0AB6_1A60: push ax
+    L_0AB6_1A61: call word 0x1400:0x0182
+    L_0AB6_1A66: mov sp, bp
+    L_0AB6_1A68: pop bp
+    L_0AB6_1A69: retf
+    D_0AB6_1A6A: db 0x01, 0x09, 0x0D, 0x8A, 0x8E, 0x8C, 0x8C, 0x85, 0x90, 0x91, 0x80, 0x8D, 0x92, 0x9A, 0x20, 0x2D ; .............. -
+    D_0AB6_1A7A: db 0x25, 0x20, 0xEF, 0xA2, 0xAB, 0xEF, 0xA5, 0xE2, 0xE1, 0xEF, 0x20, 0xAD, 0xA5, 0x20, 0xAA, 0xAE ; % ........ .. ..
+    D_0AB6_1A8A: db 0xAC, 0xAC, 0xA5, 0xE0, 0xE7, 0xA5, 0xE1, 0xAA, 0xAE, 0xA9, 0x20, 0xAF, 0xE0, 0xAE, 0xA3, 0xE0 ; .......... .....
+    D_0AB6_1A9A: db 0xA0, 0xAC, 0xAC, 0xAE, 0xA9, 0x2C, 0x1C, 0xE1, 0xA2, 0xAE, 0xA1, 0xAE, 0xA4, 0xAD, 0xAE, 0xA9 ; .....,..........
+    D_0AB6_1AAA: db 0x20, 0xA4, 0xAB, 0xEF, 0x20, 0xE2, 0xA8, 0xE0, 0xA0, 0xA6, 0xA8, 0xE0, 0xAE, 0xA2, 0xA0, 0xAD ;  ... ...........
+    D_0AB6_1ABA: db 0xA8, 0xEF, 0x2E, 0x34, 0x81, 0xE3, 0xA4, 0xA5, 0xAC, 0x20, 0xA1, 0xAB, 0xA0, 0xA3, 0xAE, 0xA4 ; ...4..... ......
+    D_0AB6_1ACA: db 0xA0, 0xE0, 0xAD, 0xEB, 0x20, 0x82, 0xA0, 0xAC, 0x20, 0xA7, 0xA0, 0x20, 0x82, 0xA0, 0xE8, 0xA8 ; .... ... .. ....
+    D_0AB6_1ADA: db 0x20, 0xAF, 0xE0, 0xA5, 0xA4, 0xAB, 0xAE, 0xA6, 0xA5, 0xAD, 0xA8, 0xEF, 0x20, 0xA8, 0x20, 0xA7 ;  ........... . .
+    D_0AB6_1AEA: db 0xA0, 0xAC, 0xA5, 0xE7, 0xA0, 0xAD, 0xA8, 0xEF, 0x19, 0x3C, 0x3C, 0x20, 0x20, 0x92, 0xA5, 0xAB ; .........<<  ...
+    D_0AB6_1AFA: db 0xA5, 0xE4, 0xAE, 0xAD, 0x20, 0xA4, 0xAB, 0xEF, 0x20, 0xE1, 0xA2, 0xEF, 0xA7, 0xA8, 0x20, 0x20 ; .... ... .....  
+    D_0AB6_1B0A: db 0x3E, 0x3E, 0x0F, 0x28, 0x30, 0x34, 0x34, 0x29, 0x20, 0x34, 0x34, 0x33, 0x2D, 0x30, 0x31, 0x2D ; >>.(044) 443-01-
+    D_0AB6_1B1A: db 0x35, 0x34, 0x11, 0x20, 0x20, 0x52, 0x61, 0x64, 0x61, 0x20, 0x4C, 0x74, 0x64, 0x2E, 0x20, 0x20 ; 54.  Rada Ltd.  
+    D_0AB6_1B2A: db 0x8A, 0x88, 0x85, 0x82, 0x04, 0x52, 0x61, 0x64, 0x61, 0x25, 0x84, 0x8E, 0x81, 0x90, 0x8E, 0x20 ; .....Rada%..... 
+    D_0AB6_1B3A: db 0x8F, 0x8E, 0x86, 0x80, 0x8B, 0x8E, 0x82, 0x80, 0x92, 0x9C, 0x20, 0x82, 0x20, 0x8D, 0x85, 0x91 ; .......... . ...
+    D_0AB6_1B4A: db 0x97, 0x80, 0x91, 0x92, 0x8D, 0x9B, 0x89, 0x20, 0x81, 0x88, 0x87, 0x8D, 0x85, 0x91, 0x21, 0x22 ; ....... ......!"
+    D_0AB6_1B5A: db 0x84, 0x8E, 0x81, 0x90, 0x8E, 0x20, 0x8F, 0x8E, 0x86, 0x80, 0x8B, 0x8E, 0x82, 0x80, 0x92, 0x9C ; ..... ..........
+    D_0AB6_1B6A: db 0x20, 0x82, 0x20, 0x97, 0x80, 0x91, 0x92, 0x8D, 0x9B, 0x89, 0x20, 0x81, 0x88, 0x87, 0x8D, 0x85 ;  . ....... .....
+    D_0AB6_1B7A: db 0x91, 0x21, 0x0B, 0x8A, 0xAE, 0xAC, 0xAC, 0xA5, 0xE0, 0xE1, 0xA0, 0xAD, 0xE2, 0xEA, 0x19, 0x8A ; .!..............
+    D_0AB6_1B8A: db 0xAE, 0xAB, 0xA8, 0xE7, 0xA5, 0xE1, 0xE2, 0xA2, 0xAE, 0x20, 0xA8, 0xA3, 0xE0, 0xAE, 0xAA, 0xAE ; ......... ......
+    D_0AB6_1B9A: db 0xA2, 0x20, 0x5B, 0x31, 0x2E, 0x2E, 0x35, 0x5D, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x3E, 0x00 ; . [1..5]......>.
+    D_0AB6_1BAA: db 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 ; ................
+    D_0AB6_1BBA: db 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x08, 0x81, 0xEE, 0xE0, 0xAE, 0xAA, 0xE0, 0xA0 ; ................
+    D_0AB6_1BCA: db 0xE2, 0x06, 0x88, 0xA3, 0xE0, 0xAE, 0xAA, 0x20, 0x22, 0x20, 0x82, 0xA0, 0xAC, 0x20, 0xAD, 0xA5 ; ....... " ... ..
+    D_0AB6_1BDA: db 0xAE, 0xA1, 0xE5, 0xAE, 0xA4, 0xA8, 0xAC, 0xAE, 0x20, 0xA7, 0xA0, 0xE0, 0xA5, 0xA3, 0xA8, 0xE1 ; ........ .......
+    D_0AB6_1BEA: db 0xE2, 0xE0, 0xA8, 0xE0, 0xAE, 0xA2, 0xA0, 0xE2, 0xEC, 0xE1, 0xEF, 0x0F, 0x88, 0xAC, 0xEF, 0x20 ; ............... 
+    D_0AB6_1BFA: db 0x5B, 0x31, 0x30, 0x20, 0xA1, 0xE3, 0xAA, 0xA2, 0x5D, 0x20, 0x3A, 0x1C, 0x5F, 0x5F, 0x5F, 0x5F ; [10 ....] :.____
+    D_0AB6_1C0A: db 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F ; ________________
+    D_0AB6_1C1A: db 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x5F, 0x17, 0x20, 0x20, 0x20, 0x8F, 0xE0, 0xA8, 0xE1 ; ________.   ....
+    D_0AB6_1C2A: db 0xE2, 0xE3, 0xAF, 0xA0, 0xA9, 0xE2, 0xA5, 0x20, 0xAA, 0x20, 0xE0, 0xA0, 0xA1, 0xAE, 0xE2, 0xA5 ; ....... . ......
+
+Proc_0AB6_1C3A:
+    L_0AB6_1C3A: push bp
+    L_0AB6_1C3B: mov bp, sp
+    L_0AB6_1C3D: mov ax, 0x102
+    L_0AB6_1C40: call word 0x1462:0x0244
+    L_0AB6_1C45: sub sp, 0x102
+    L_0AB6_1C49: mov al, 2
+    L_0AB6_1C4B: push ax
+    L_0AB6_1C4C: mov al, 2
+    L_0AB6_1C4E: push ax
+    L_0AB6_1C4F: mov al, 0x4f
+    L_0AB6_1C51: push ax
+    L_0AB6_1C52: mov al, 0x18
+    L_0AB6_1C54: push ax
+    L_0AB6_1C55: call word 0x1400:0x0182
+    L_0AB6_1C5A: mov al, 3
+    L_0AB6_1C5C: push ax
+    L_0AB6_1C5D: call word 0x1400:0x0273
+    L_0AB6_1C62: mov al, 6
+    L_0AB6_1C64: push ax
+    L_0AB6_1C65: call word 0x1400:0x0259
+    L_0AB6_1C6A: call word 0x1400:0x01C2
+    L_0AB6_1C6F: mov al, 0x24
+    L_0AB6_1C71: push ax
+    L_0AB6_1C72: call 0
+    L_0AB6_1C75: mov al, 0xb
+    L_0AB6_1C77: push ax
+    L_0AB6_1C78: mov al, 3
+    L_0AB6_1C7A: push ax
+    L_0AB6_1C7B: mov al, 0x45
+    L_0AB6_1C7D: push ax
+    L_0AB6_1C7E: mov al, 0xa
+    L_0AB6_1C80: push ax
+    L_0AB6_1C81: call word 0x1400:0x0182
+    L_0AB6_1C86: mov al, 0
+    L_0AB6_1C88: push ax
+    L_0AB6_1C89: call word 0x1400:0x0273
+    L_0AB6_1C8E: mov al, 7
+    L_0AB6_1C90: push ax
+    L_0AB6_1C91: call word 0x1400:0x0259
+    L_0AB6_1C96: call word 0x1400:0x01C2
+    L_0AB6_1C9B: mov al, 2
+    L_0AB6_1C9D: push ax
+    L_0AB6_1C9E: mov al, 1
+    L_0AB6_1CA0: push ax
+    L_0AB6_1CA1: mov di, 0x1a6a
+    L_0AB6_1CA4: push cs
+    L_0AB6_1CA5: push di
+    L_0AB6_1CA6: call word 0x0DB6:0x0458
+    L_0AB6_1CAB: mov al, 0x3a
+    L_0AB6_1CAD: push ax
+    L_0AB6_1CAE: mov al, 1
+    L_0AB6_1CB0: push ax
+    L_0AB6_1CB1: mov di, 0x1a6a
+    L_0AB6_1CB4: push cs
+    L_0AB6_1CB5: push di
+    L_0AB6_1CB6: call word 0x0DB6:0x0458
+    L_0AB6_1CBB: mov al, 2
+    L_0AB6_1CBD: push ax
+    L_0AB6_1CBE: mov al, 8
+    L_0AB6_1CC0: push ax
+    L_0AB6_1CC1: mov di, 0x1a6a
+    L_0AB6_1CC4: push cs
+    L_0AB6_1CC5: push di
+    L_0AB6_1CC6: call word 0x0DB6:0x0458
+    L_0AB6_1CCB: mov al, 0x3a
+    L_0AB6_1CCD: push ax
+    L_0AB6_1CCE: mov al, 8
+    L_0AB6_1CD0: push ax
+    L_0AB6_1CD1: mov di, 0x1a6a
+    L_0AB6_1CD4: push cs
+    L_0AB6_1CD5: push di
+    L_0AB6_1CD6: call word 0x0DB6:0x0458
+    L_0AB6_1CDB: mov al, 0xc
+    L_0AB6_1CDD: push ax
+    L_0AB6_1CDE: call word 0x1400:0x0259
+    L_0AB6_1CE3: mov al, 6
+    L_0AB6_1CE5: push ax
+    L_0AB6_1CE6: mov al, 2
+    L_0AB6_1CE8: push ax
+    L_0AB6_1CE9: mov di, 0x1a6c
+    L_0AB6_1CEC: push cs
+    L_0AB6_1CED: push di
+    L_0AB6_1CEE: call word 0x0DB6:0x0458
+    L_0AB6_1CF3: mov al, 3
+    L_0AB6_1CF5: push ax
+    L_0AB6_1CF6: call word 0x1400:0x0259
+    L_0AB6_1CFB: mov di, 0x49fe
+    L_0AB6_1CFE: push ds
+    L_0AB6_1CFF: push di
+    L_0AB6_1D00: mov di, 0x1a7a
+    L_0AB6_1D03: push cs
+    L_0AB6_1D04: push di
+    L_0AB6_1D05: xor ax, ax
+    L_0AB6_1D07: push ax
+    L_0AB6_1D08: call word 0x1462:0x1862
+    L_0AB6_1D0D: call word 0x1462:0x179A
+    L_0AB6_1D12: call word 0x1462:0x020E
+    L_0AB6_1D17: mov al, 0x14
+    L_0AB6_1D19: push ax
+    L_0AB6_1D1A: mov al, 3
+    L_0AB6_1D1C: push ax
+    L_0AB6_1D1D: mov di, 0x1aa0
+    L_0AB6_1D20: push cs
+    L_0AB6_1D21: push di
+    L_0AB6_1D22: call word 0x0DB6:0x0458
+    L_0AB6_1D27: mov al, 5
+    L_0AB6_1D29: push ax
+    L_0AB6_1D2A: mov al, 4
+    L_0AB6_1D2C: push ax
+    L_0AB6_1D2D: mov di, 0x1abd
+    L_0AB6_1D30: push cs
+    L_0AB6_1D31: push di
+    L_0AB6_1D32: call word 0x0DB6:0x0458
+    L_0AB6_1D37: mov al, 0xf
+    L_0AB6_1D39: push ax
+    L_0AB6_1D3A: call word 0x1400:0x0259
+    L_0AB6_1D3F: mov al, 0x11
+    L_0AB6_1D41: push ax
+    L_0AB6_1D42: mov al, 6
+    L_0AB6_1D44: push ax
+    L_0AB6_1D45: mov di, 0x1af2
+    L_0AB6_1D48: push cs
+    L_0AB6_1D49: push di
+    L_0AB6_1D4A: call word 0x0DB6:0x0458
+    L_0AB6_1D4F: mov al, 9
+    L_0AB6_1D51: push ax
+    L_0AB6_1D52: call word 0x1400:0x0259
+    L_0AB6_1D57: mov al, 0xe
+    L_0AB6_1D59: push ax
+    L_0AB6_1D5A: mov al, 7
+    L_0AB6_1D5C: push ax
+    L_0AB6_1D5D: mov di, 0x1b0c
+    L_0AB6_1D60: push cs
+    L_0AB6_1D61: push di
+    L_0AB6_1D62: call word 0x0DB6:0x0458
+    L_0AB6_1D67: mov al, 0xe
+    L_0AB6_1D69: push ax
+    L_0AB6_1D6A: call word 0x1400:0x0259
+    L_0AB6_1D6F: mov di, 0x49fe
+    L_0AB6_1D72: push ds
+    L_0AB6_1D73: push di
+    L_0AB6_1D74: mov di, 0x1b1c
+    L_0AB6_1D77: push cs
+    L_0AB6_1D78: push di
+    L_0AB6_1D79: xor ax, ax
+    L_0AB6_1D7B: push ax
+    L_0AB6_1D7C: call word 0x1462:0x1862
+    L_0AB6_1D81: call word 0x1462:0x17B9
+    L_0AB6_1D86: call word 0x1462:0x020E
+    L_0AB6_1D8B: cmp byte [0x469e], 0
+    L_0AB6_1D90: je short 0x1dc4
+    L_0AB6_1D92: mov byte [0x468c], 1
+    L_0AB6_1D97: jmp short 0x1d9d
+    L_0AB6_1D99: inc byte [0x468c]
+    L_0AB6_1D9D: mov al, byte [0x468c]
+    L_0AB6_1DA0: xor ah, ah
+    L_0AB6_1DA2: mov cx, 0x14
+    L_0AB6_1DA5: imul cx
+    L_0AB6_1DA7: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_1DA9: mov ax, 0x139c
+    L_0AB6_1DAC: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_1DAE: push ax
+    L_0AB6_1DAF: call word 0x1400:0x02C6
+    L_0AB6_1DB4: mov ax, 8
+    L_0AB6_1DB7: push ax
+    L_0AB6_1DB8: call word 0x1400:0x029E
+    L_0AB6_1DBD: cmp byte [0x468c], 0xfa
+    L_0AB6_1DC2: jne short 0x1d99
+    L_0AB6_1DC4: mov ax, 0x12c
+    L_0AB6_1DC7: push ax
+    L_0AB6_1DC8: call word 0x1400:0x029E
+    L_0AB6_1DCD: call word 0x1400:0x02F3
+    L_0AB6_1DD2: call word 0x1462:0x0E65
+    L_0AB6_1DD7: mov cx, 0xcd7c
+    L_0AB6_1DDA: mov si, 0xcccc
+    L_0AB6_1DDD: mov di, 0x4ccc
+    L_0AB6_1DE0: call word 0x1462:0x09B4
+    L_0AB6_1DE5: jae short 0x1df9
+    L_0AB6_1DE7: mov di, 0x1b2e
+    L_0AB6_1DEA: push cs
+    L_0AB6_1DEB: push di
+    L_0AB6_1DEC: mov di, 0x1b33
+    L_0AB6_1DEF: push cs
+    L_0AB6_1DF0: push di
+    L_0AB6_1DF1: call word 0x0DB6:0x0909
+    L_0AB6_1DF6: mov byte [0x1d0f], al
+    L_0AB6_1DF9: mov di, 0x1b2e
+    L_0AB6_1DFC: push cs
+    L_0AB6_1DFD: push di
+    L_0AB6_1DFE: mov di, 0x1b59
+    L_0AB6_1E01: push cs
+    L_0AB6_1E02: push di
+    L_0AB6_1E03: call word 0x0DB6:0x0909
+    L_0AB6_1E08: mov byte [0x1d0f], al
+    L_0AB6_1E0B: cmp byte [0x1d0f], 0xd3
+    L_0AB6_1E10: jne short 0x1e16
+    L_0AB6_1E12: mov al, 0
+    L_0AB6_1E14: jmp short 0x1e18
+    L_0AB6_1E16: mov al, 1
+    L_0AB6_1E18: mov byte [0x469e], al
+    L_0AB6_1E1B: mov di, 0x1b7c
+    L_0AB6_1E1E: push cs
+    L_0AB6_1E1F: push di
+    L_0AB6_1E20: mov di, 0x1b88
+    L_0AB6_1E23: push cs
+    L_0AB6_1E24: push di
+    L_0AB6_1E25: call word 0x0DB6:0x0909
+    L_0AB6_1E2A: mov byte [0x1d0f], al
+    L_0AB6_1E2D: mov al, byte [0x1d0f]
+    L_0AB6_1E30: push ax
+    L_0AB6_1E31: mov di, 0x1ba2
+    L_0AB6_1E34: push cs
+    L_0AB6_1E35: push di
+    L_0AB6_1E36: call word 0x1462:0x05DE
+    L_0AB6_1E3B: je short 0x1e1b
+    L_0AB6_1E3D: mov al, byte [0x1d0f]
+    L_0AB6_1E40: xor ah, ah
+    L_0AB6_1E42: db 0x2D, 0x30, 0x00 ; sub ax, 0x30
+    L_0AB6_1E45: mov byte [0x4694], al
+    L_0AB6_1E48: mov al, byte [0x4694]
+    L_0AB6_1E4B: mov byte [bp - 1], al
+    L_0AB6_1E4E: mov al, 1
+    L_0AB6_1E50: cmp al, byte [bp - 1]
+    L_0AB6_1E53: jbe short 0x1e58
+    L_0AB6_1E55: jmp near 0x2057
+    L_0AB6_1E58: mov byte [0x4695], al
+    L_0AB6_1E5B: jmp short 0x1e61
+    L_0AB6_1E5D: inc byte [0x4695]
+    L_0AB6_1E61: mov al, 0xf
+    L_0AB6_1E63: push ax
+    L_0AB6_1E64: mov al, 0xa
+    L_0AB6_1E66: push ax
+    L_0AB6_1E67: mov al, 0x41
+    L_0AB6_1E69: push ax
+    L_0AB6_1E6A: mov al, 0x10
+    L_0AB6_1E6C: push ax
+    L_0AB6_1E6D: mov di, 0x1bc2
+    L_0AB6_1E70: push cs
+    L_0AB6_1E71: push di
+    L_0AB6_1E72: call word 0x0DB6:0x0662
+    L_0AB6_1E77: cmp byte [0x469e], 0
+    L_0AB6_1E7C: je short 0x1e87
+    L_0AB6_1E7E: mov ax, 0x1e
+    L_0AB6_1E81: push ax
+    L_0AB6_1E82: call word 0x1400:0x02C6
+    L_0AB6_1E87: mov al, 3
+    L_0AB6_1E89: push ax
+    L_0AB6_1E8A: call word 0x1400:0x0259
+    L_0AB6_1E8F: mov di, 0x49fe
+    L_0AB6_1E92: push ds
+    L_0AB6_1E93: push di
+    L_0AB6_1E94: mov di, 0x1bcb
+    L_0AB6_1E97: push cs
+    L_0AB6_1E98: push di
+    L_0AB6_1E99: xor ax, ax
+    L_0AB6_1E9B: push ax
+    L_0AB6_1E9C: call word 0x1462:0x1862
+    L_0AB6_1EA1: mov al, byte [0x4695]
+    L_0AB6_1EA4: xor ah, ah
+    L_0AB6_1EA6: xor dx, dx
+    L_0AB6_1EA8: push dx
+    L_0AB6_1EA9: push ax
+    L_0AB6_1EAA: xor ax, ax
+    L_0AB6_1EAC: push ax
+    L_0AB6_1EAD: call word 0x1462:0x18F8
+    L_0AB6_1EB2: mov di, 0x1bd2
+    L_0AB6_1EB5: push cs
+    L_0AB6_1EB6: push di
+    L_0AB6_1EB7: mov ax, 0x28
+    L_0AB6_1EBA: push ax
+    L_0AB6_1EBB: call word 0x1462:0x1862
+    L_0AB6_1EC0: call word 0x1462:0x179A
+    L_0AB6_1EC5: call word 0x1462:0x020E
+    L_0AB6_1ECA: mov al, 4
+    L_0AB6_1ECC: push ax
+    L_0AB6_1ECD: call word 0x1400:0x0259
+    L_0AB6_1ED2: cmp byte [0x469e], 0
+    L_0AB6_1ED7: je short 0x1ee2
+    L_0AB6_1ED9: mov ax, 0x2bc
+    L_0AB6_1EDC: push ax
+    L_0AB6_1EDD: call word 0x1400:0x029E
+    L_0AB6_1EE2: call word 0x1400:0x02F3
+    L_0AB6_1EE7: mov di, 0x49fe
+    L_0AB6_1EEA: push ds
+    L_0AB6_1EEB: push di
+    L_0AB6_1EEC: mov di, 0x1bf5
+    L_0AB6_1EEF: push cs
+    L_0AB6_1EF0: push di
+    L_0AB6_1EF1: xor ax, ax
+    L_0AB6_1EF3: push ax
+    L_0AB6_1EF4: call word 0x1462:0x1862
+    L_0AB6_1EF9: call word 0x1462:0x17B9
+    L_0AB6_1EFE: call word 0x1462:0x020E
+    L_0AB6_1F03: mov al, 0xe
+    L_0AB6_1F05: push ax
+    L_0AB6_1F06: call word 0x1400:0x0259
+    L_0AB6_1F0B: mov byte [0x468c], 1
+    L_0AB6_1F10: cmp byte [0x469e], 0
+    L_0AB6_1F15: je short 0x1f30
+    L_0AB6_1F17: mov al, byte [0x468c]
+    L_0AB6_1F1A: xor ah, ah
+    L_0AB6_1F1C: mov cx, 0xa
+    L_0AB6_1F1F: imul cx
+    L_0AB6_1F21: push ax
+    L_0AB6_1F22: call word 0x1400:0x02C6
+    L_0AB6_1F27: call word 0x1400:0x02FA
+    L_0AB6_1F2C: or al, al
+    L_0AB6_1F2E: je short 0x1f17
+    L_0AB6_1F30: mov al, 0x11
+    L_0AB6_1F32: push ax
+    L_0AB6_1F33: mov al, 2
+    L_0AB6_1F35: push ax
+    L_0AB6_1F36: call word 0x1400:0x0215
+    L_0AB6_1F3B: call word 0x1400:0x02F3
+    L_0AB6_1F40: mov di, 0x48fe
+    L_0AB6_1F43: push ds
+    L_0AB6_1F44: push di
+    L_0AB6_1F45: mov al, byte [0x4695]
+    L_0AB6_1F48: xor ah, ah
+    L_0AB6_1F4A: mov dx, 0xb
+    L_0AB6_1F4D: mul dx
+    L_0AB6_1F4F: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1F51: add di, 0x4831
+    L_0AB6_1F55: push ds
+    L_0AB6_1F56: push di
+    L_0AB6_1F57: mov ax, 0xa
+    L_0AB6_1F5A: push ax
+    L_0AB6_1F5B: call word 0x1462:0x182A
+    L_0AB6_1F60: call word 0x1462:0x1771
+    L_0AB6_1F65: call word 0x1462:0x020E
+    L_0AB6_1F6A: inc byte [0x468c]
+    L_0AB6_1F6E: mov al, byte [0x4695]
+    L_0AB6_1F71: xor ah, ah
+    L_0AB6_1F73: mov dx, 0xb
+    L_0AB6_1F76: mul dx
+    L_0AB6_1F78: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_1F7A: cmp byte [di + 0x4831], 0
+    L_0AB6_1F7F: jbe short 0x1f10
+    L_0AB6_1F81: mov al, 7
+    L_0AB6_1F83: push ax
+    L_0AB6_1F84: call word 0x1400:0x0259
+    L_0AB6_1F89: mov di, 0x49fe
+    L_0AB6_1F8C: push ds
+    L_0AB6_1F8D: push di
+    L_0AB6_1F8E: mov di, 0x1c05
+    L_0AB6_1F91: push cs
+    L_0AB6_1F92: push di
+    L_0AB6_1F93: xor ax, ax
+    L_0AB6_1F95: push ax
+    L_0AB6_1F96: call word 0x1462:0x1862
+    L_0AB6_1F9B: call word 0x1462:0x179A
+    L_0AB6_1FA0: call word 0x1462:0x020E
+    L_0AB6_1FA5: cmp byte [0x469e], 0
+    L_0AB6_1FAA: je short 0x1ff7
+    L_0AB6_1FAC: mov byte [0x468c], 1
+    L_0AB6_1FB1: jmp short 0x1fb7
+    L_0AB6_1FB3: inc byte [0x468c]
+    L_0AB6_1FB7: mov al, byte [0x468c]
+    L_0AB6_1FBA: xor ah, ah
+    L_0AB6_1FBC: mov cx, 0x64
+    L_0AB6_1FBF: imul cx
+    L_0AB6_1FC1: db 0x8B, 0xD0 ; mov dx, ax
+    L_0AB6_1FC3: mov ax, 0x4e48
+    L_0AB6_1FC6: db 0x2B, 0xC2 ; sub ax, dx
+    L_0AB6_1FC8: push ax
+    L_0AB6_1FC9: call word 0x1400:0x02C6
+    L_0AB6_1FCE: mov ax, 5
+    L_0AB6_1FD1: push ax
+    L_0AB6_1FD2: call word 0x1400:0x029E
+    L_0AB6_1FD7: mov al, byte [0x468c]
+    L_0AB6_1FDA: xor ah, ah
+    L_0AB6_1FDC: mov cx, 0x64
+    L_0AB6_1FDF: imul cx
+    L_0AB6_1FE1: push ax
+    L_0AB6_1FE2: call word 0x1400:0x02C6
+    L_0AB6_1FE7: mov ax, 5
+    L_0AB6_1FEA: push ax
+    L_0AB6_1FEB: call word 0x1400:0x029E
+    L_0AB6_1FF0: cmp byte [0x468c], 0xc8
+    L_0AB6_1FF5: jne short 0x1fb3
+    L_0AB6_1FF7: mov ax, 0xc8
+    L_0AB6_1FFA: push ax
+    L_0AB6_1FFB: call word 0x1400:0x029E
+    L_0AB6_2000: call word 0x1400:0x02F3
+    L_0AB6_2005: mov di, 0x49fe
+    L_0AB6_2008: push ds
+    L_0AB6_2009: push di
+    L_0AB6_200A: lea di, [bp - 0x102]
+    L_0AB6_200E: push ss
+    L_0AB6_200F: push di
+    L_0AB6_2010: mov al, byte [0x4695]
+    L_0AB6_2013: xor ah, ah
+    L_0AB6_2015: mov dx, 0xb
+    L_0AB6_2018: mul dx
+    L_0AB6_201A: db 0x8B, 0xF8 ; mov di, ax
+    L_0AB6_201C: add di, 0x4831
+    L_0AB6_2020: push ds
+    L_0AB6_2021: push di
+    L_0AB6_2022: call word 0x1462:0x0329
+    L_0AB6_2027: mov di, 0x1c22
+    L_0AB6_202A: push cs
+    L_0AB6_202B: push di
+    L_0AB6_202C: call word 0x1462:0x03B6
+    L_0AB6_2031: xor ax, ax
+    L_0AB6_2033: push ax
+    L_0AB6_2034: call word 0x1462:0x1862
+    L_0AB6_2039: call word 0x1462:0x179A
+    L_0AB6_203E: call word 0x1462:0x020E
+    L_0AB6_2043: mov ax, 0x5dc
+    L_0AB6_2046: push ax
+    L_0AB6_2047: call word 0x1400:0x029E
+    L_0AB6_204C: mov al, byte [0x4695]
+    L_0AB6_204F: cmp al, byte [bp - 1]
+    L_0AB6_2052: je short 0x2057
+    L_0AB6_2054: jmp near 0x1e5d
+    L_0AB6_2057: mov sp, bp
+    L_0AB6_2059: pop bp
+    L_0AB6_205A: retf
+    D_0AB6_205B: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ;  . . . . . . . .
+    D_0AB6_206B: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ;  . . ...........
+    D_0AB6_207B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_208B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_209B: db 0x20, 0x0E, 0x43, 0x0E, 0x4F, 0x0B, 0x4E, 0x0B, 0x54, 0x0B, 0x52, 0x0B, 0x41, 0x0B, 0x43, 0x0B ;  .C.O.N.T.R.A.C.
+    D_0AB6_20AB: db 0x54, 0x0B, 0x20, 0x0B, 0x48, 0x0E, 0x4F, 0x0B, 0x55, 0x0B, 0x53, 0x0B, 0x45, 0x0B, 0x20, 0x0B ; T. .H.O.U.S.E. .
+    D_0AB6_20BB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_20CB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_20DB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ; .......... . . .
+    D_0AB6_20EB: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x0B, 0x20, 0x00, 0x20, 0x00 ;  . . . . . . . .
+    D_0AB6_20FB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_210B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_211B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_212B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_213B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_214B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_215B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_216B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_217B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_218B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_219B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_21AB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_21BB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_21CB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_21DB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_21EB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_21FB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_220B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_221B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_222B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_223B: db 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D ; ................
+    D_0AB6_224B: db 0xB1, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D ; ................
+    D_0AB6_225B: db 0xDB, 0x0D, 0xDB, 0x0D, 0xB1, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB1, 0x03 ; ................
+    D_0AB6_226B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D ; ................
+    D_0AB6_227B: db 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xB2, 0x05, 0xB1, 0x03 ; ................
+    D_0AB6_228B: db 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xB2, 0x05 ; ................
+    D_0AB6_229B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05 ; ................
+    D_0AB6_22AB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D ; ................
+    D_0AB6_22BB: db 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xB2, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D ; ................
+    D_0AB6_22CB: db 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xB2, 0x05, 0xB1, 0x03 ; ................
+    D_0AB6_22DB: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_22EB: db 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_22FB: db 0xB0, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xB1, 0x05 ; ................
+    D_0AB6_230B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_231B: db 0xB0, 0x03, 0xB0, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_232B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xDB, 0x0D ; ................
+    D_0AB6_233B: db 0xB2, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D ; ................
+    D_0AB6_234B: db 0xB2, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_235B: db 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_236B: db 0xB0, 0x03, 0xB0, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_237B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_238B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_239B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D ; ................
+    D_0AB6_23AB: db 0xB1, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_23BB: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_23CB: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D ; ................
+    D_0AB6_23DB: db 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_23EB: db 0xDB, 0x0D, 0xB2, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_23FB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_240B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_241B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_242B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_243B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D ; ................
+    D_0AB6_244B: db 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_245B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_246B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D ; ................
+    D_0AB6_247B: db 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_248B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_249B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_24AB: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_24BB: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_24CB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_24DB: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_24EB: db 0xDB, 0x0D, 0xB1, 0x05, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_24FB: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_250B: db 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xB2, 0x05 ; ................
+    D_0AB6_251B: db 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D ; ................
+    D_0AB6_252B: db 0xDB, 0x0D, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_253B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_254B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_255B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_256B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_257B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_258B: db 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_259B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_25AB: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_25BB: db 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_25CB: db 0xB0, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_25DB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_25EB: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_25FB: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_260B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_261B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_262B: db 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_263B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_264B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB1, 0x03 ; ................
+    D_0AB6_265B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_266B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_267B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_268B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_269B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_26AB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_26BB: db 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_26CB: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_26DB: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_26EB: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05 ; ................
+    D_0AB6_26FB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_270B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_271B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_272B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_273B: db 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D ; ................
+    D_0AB6_274B: db 0xB1, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D ; ................
+    D_0AB6_275B: db 0xDB, 0x0D, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03 ; ................
+    D_0AB6_276B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB1, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_277B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_278B: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D ; ................
+    D_0AB6_279B: db 0xB2, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_27AB: db 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D ; ................
+    D_0AB6_27BB: db 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xDB, 0x0D, 0xB2, 0x05, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_27CB: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x0D, 0xB2, 0x05, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_27DB: db 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_27EB: db 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_27FB: db 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_280B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_281B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_282B: db 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_283B: db 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_284B: db 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_285B: db 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_286B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_287B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_288B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_289B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_28AB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_28BB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_28CB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_28DB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_28EB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_28FB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_290B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_291B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_292B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_293B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_294B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_295B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_296B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_297B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_298B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_299B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_29AB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_29BB: db 0x20, 0x00, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ;  ...............
+    D_0AB6_29CB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_29DB: db 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01 ; ................
+    D_0AB6_29EB: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09 ; ................
+    D_0AB6_29FB: db 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2A0B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09 ; ................
+    D_0AB6_2A1B: db 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2A2B: db 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01 ; ................
+    D_0AB6_2A3B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2A4B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0x20, 0x00 ; .............. .
+    D_0AB6_2A5B: db 0x20, 0x00, 0x20, 0x00, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ;  . .............
+    D_0AB6_2A6B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2A7B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01 ; ................
+    D_0AB6_2A8B: db 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_2A9B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2AAB: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09 ; ................
+    D_0AB6_2ABB: db 0xB2, 0x01, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2ACB: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_2ADB: db 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2AEB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0x20, 0x00, 0x20, 0x00 ; ............ . .
+    D_0AB6_2AFB: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ;  . . ...........
+    D_0AB6_2B0B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2B1B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01 ; ................
+    D_0AB6_2B2B: db 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2B3B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2B4B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09 ; ................
+    D_0AB6_2B5B: db 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2B6B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2B7B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2B8B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ; .......... . . .
+    D_0AB6_2B9B: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ;  . . . .........
+    D_0AB6_2BAB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2BBB: db 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01 ; ................
+    D_0AB6_2BCB: db 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2BDB: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2BEB: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2BFB: db 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2C0B: db 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03 ; ................
+    D_0AB6_2C1B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2C2B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ; ........ . . . .
+    D_0AB6_2C3B: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ;  . . . . .......
+    D_0AB6_2C4B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2C5B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xDB, 0x09, 0xB2, 0x01 ; ................
+    D_0AB6_2C6B: db 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2C7B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2C8B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2C9B: db 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2CAB: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_2CBB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2CCB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ; ...... . . . . .
+    D_0AB6_2CDB: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0xB1, 0x03, 0xB1, 0x03 ;  . . . . . .....
+    D_0AB6_2CEB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2CFB: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01 ; ................
+    D_0AB6_2D0B: db 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2D1B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2D2B: db 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2D3B: db 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2D4B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2D5B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2D6B: db 0xB1, 0x03, 0xB1, 0x03, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ; .... . . . . . .
+    D_0AB6_2D7B: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0xB1, 0x03 ;  . . . . . . ...
+    D_0AB6_2D8B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2D9B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01 ; ................
+    D_0AB6_2DAB: db 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2DBB: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03 ; ................
+    D_0AB6_2DCB: db 0xDB, 0x09, 0xB2, 0x01, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2DDB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2DEB: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2DFB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2E0B: db 0xB1, 0x03, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ; .. . . . . . . .
+    D_0AB6_2E1B: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ;  . . . . . . . .
+    D_0AB6_2E2B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2E3B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xB2, 0x01 ; ................
+    D_0AB6_2E4B: db 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09 ; ................
+    D_0AB6_2E5B: db 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09 ; ................
+    D_0AB6_2E6B: db 0xB2, 0x01, 0xB0, 0x03, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03, 0xDB, 0x09, 0xDB, 0x09 ; ................
+    D_0AB6_2E7B: db 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01, 0xB0, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2E8B: db 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xDB, 0x09, 0xB2, 0x01 ; ................
+    D_0AB6_2E9B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2EAB: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ;  . . . . . . . .
+    D_0AB6_2EBB: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ;  . . . . . . . .
+    D_0AB6_2ECB: db 0x20, 0x00, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ;  ...............
+    D_0AB6_2EDB: db 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_2EEB: db 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_2EFB: db 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_2F0B: db 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_2F1B: db 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2F2B: db 0xB1, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03, 0xB0, 0x03 ; ................
+    D_0AB6_2F3B: db 0xB0, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0x20, 0x00 ; .............. .
+    D_0AB6_2F4B: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ;  . . . . . . . .
+    D_0AB6_2F5B: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ;  . . . . . . . .
+    D_0AB6_2F6B: db 0x20, 0x00, 0x20, 0x00, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ;  . .............
+    D_0AB6_2F7B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2F8B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2F9B: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2FAB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2FBB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2FCB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03 ; ................
+    D_0AB6_2FDB: db 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0xB1, 0x03, 0x20, 0x00, 0x20, 0x00 ; ............ . .
+    D_0AB6_2FEB: db 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00, 0x20, 0x00 ;  . . . . . . . .
+    D_0AB6_2FFB: db 0x00, 0x00, 0x00, 0x00, 0x00 ; .....

@@ -1,0 +1,53 @@
+# DOS builds: see ASM/README.md and PAS/README.md. DOS tools write upper-case
+# names, so these match any case.
+*.[Ee][Xx][Ee]
+*.[Tt][Pp][Uu]
+*.[Oo][Vv][Rr]
+*.[Mm][Aa][Pp]
+*.[Ll][Ss][Tt]
+*.[Bb][Aa][Kk]
+*.[Dd][Ss][Kk]
+
+# Game runtime files: the original music stream and high-score tables
+*.[Cc][Mm][Rr]
+*.[Rr][Ee][Cc]
+
+# Emulator disk and CD images
+*.img
+*.ima
+*.iso
+*.vhd
+*.vhdx
+*.vdi
+*.vmdk
+*.qcow2
+
+# Node.js and Vite (WEB)
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors and operating systems
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+.DS_Store
+Thumbs.db
+desktop.ini

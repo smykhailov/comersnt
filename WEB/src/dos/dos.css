@@ -1,0 +1,240 @@
+/*
+ * DOS text mode: 80x25 character cells of 8x16 pixels (640x400), native-sized or scaled
+ * as large as the browser window allows and centred on black, like a picture on a monitor.
+ *
+ * Colours work like Turbo Pascal's Crt unit:
+ *   .fg-N = TextColor(N)        N = 0..15
+ *   .bg-N = TextBackground(N)   only 3 bits count, so 8..15 show as 0..7
+ *
+ * Positions are 1-based cells, like GotoXY, inside the enclosing box:
+ *   .dos-at   --x, --y
+ *   .dos-box  --w, --h
+ */
+
+@font-face {
+  font-family: 'Web IBM VGA 8x16';
+  src: url('../assets/fonts/WebPlus_IBM_VGA_8x16.woff') format('woff');
+  font-display: block;
+}
+
+:root {
+  --dos-black: #000;
+  --dos-blue: #00a;
+  --dos-green: #0a0;
+  --dos-cyan: #0aa;
+  --dos-red: #a00;
+  --dos-magenta: #a0a;
+  --dos-brown: #a50;
+  --dos-light-gray: #aaa;
+  --dos-dark-gray: #555;
+  --dos-light-blue: #55f;
+  --dos-light-green: #5f5;
+  --dos-light-cyan: #5ff;
+  --dos-light-red: #f55;
+  --dos-light-magenta: #f5f;
+  --dos-yellow: #ff5;
+  --dos-white: #fff;
+
+  /* The ▒ glyph (code 177) is a 1-pixel checkerboard. */
+  --dos-checker: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2' height='2'%3E%3Cpath d='M1 0h1v1H1zM0 1h1v1H0z'/%3E%3C/svg%3E");
+
+  background: var(--dos-black);
+}
+
+.dos-screen {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 640px;
+  height: 400px;
+  overflow: hidden;
+  font:
+    16px/16px 'Web IBM VGA 8x16',
+    monospace;
+  white-space: pre;
+  /* Centre, then scale by min(100vw / 640px, 100vh / 400px); tan(atan2(a, b)) is a / b. */
+  translate: -50% -50%;
+  scale: min(tan(atan2(100vw, 640px)), tan(atan2(100vh, 400px)));
+}
+
+.dos-screen-native {
+  scale: 1;
+}
+
+.dos-at {
+  position: absolute;
+  top: calc((var(--y) - 1) * 16px);
+  left: calc((var(--x) - 1) * 8px);
+}
+
+.dos-box {
+  width: calc(var(--w) * 8px);
+  height: calc(var(--h) * 16px);
+}
+
+/* ┌─┐│└┘ as in the VGA font: 1px lines on glyph row 7, 2px lines on glyph columns 3-4. */
+.dos-frame-single {
+  background-image:
+    linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0),
+    linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0);
+  background-position:
+    left 3px top 7px,
+    left 3px bottom 8px,
+    left 3px top 7px,
+    right 3px top 7px;
+  background-repeat: no-repeat;
+  background-size:
+    calc(100% - 6px) 1px,
+    calc(100% - 6px) 1px,
+    2px calc(100% - 15px),
+    2px calc(100% - 15px);
+}
+
+/* ╔═╗║╚╝: outer lines on glyph row 5 and columns 2-3, inner lines on row 7 and columns 5-6. */
+.dos-frame-double {
+  background-image:
+    linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0),
+    linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0),
+    linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0),
+    linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0);
+  background-position:
+    left 2px top 5px,
+    left 2px bottom 8px,
+    left 2px top 5px,
+    right 1px top 5px,
+    left 5px top 7px,
+    left 5px bottom 10px,
+    left 5px top 7px,
+    right 4px top 7px;
+  background-repeat: no-repeat;
+  background-size:
+    calc(100% - 3px) 1px,
+    calc(100% - 3px) 1px,
+    2px calc(100% - 13px),
+    2px calc(100% - 13px),
+    calc(100% - 9px) 1px,
+    calc(100% - 9px) 1px,
+    2px calc(100% - 17px),
+    2px calc(100% - 17px);
+}
+
+/* ▒ fill in the current TextColor over the current TextBackground. */
+.dos-shade::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background-color: currentColor;
+  mask: var(--dos-checker) 0 0 / 2px 2px;
+}
+
+/* Window shadow, as the game draws it: ▒ in LightGray on Black, 2 columns right, 1 row down. */
+.dos-shadow::before,
+.dos-shadow::after {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 100%;
+  height: 100%;
+  content: '';
+  clip-path: polygon(
+    calc(100% - 16px) 0,
+    100% 0,
+    100% 100%,
+    0 100%,
+    0 calc(100% - 16px),
+    calc(100% - 16px) calc(100% - 16px)
+  );
+}
+
+.dos-shadow::before {
+  background-color: var(--dos-black);
+}
+
+.dos-shadow::after {
+  background-color: var(--dos-light-gray);
+  mask: var(--dos-checker) 0 0 / 2px 2px;
+}
+
+/* TextColor(0..15) */
+.fg-0 {
+  color: var(--dos-black);
+}
+.fg-1 {
+  color: var(--dos-blue);
+}
+.fg-2 {
+  color: var(--dos-green);
+}
+.fg-3 {
+  color: var(--dos-cyan);
+}
+.fg-4 {
+  color: var(--dos-red);
+}
+.fg-5 {
+  color: var(--dos-magenta);
+}
+.fg-6 {
+  color: var(--dos-brown);
+}
+.fg-7 {
+  color: var(--dos-light-gray);
+}
+.fg-8 {
+  color: var(--dos-dark-gray);
+}
+.fg-9 {
+  color: var(--dos-light-blue);
+}
+.fg-10 {
+  color: var(--dos-light-green);
+}
+.fg-11 {
+  color: var(--dos-light-cyan);
+}
+.fg-12 {
+  color: var(--dos-light-red);
+}
+.fg-13 {
+  color: var(--dos-light-magenta);
+}
+.fg-14 {
+  color: var(--dos-yellow);
+}
+.fg-15 {
+  color: var(--dos-white);
+}
+
+/* TextBackground(0..15) */
+.bg-0,
+.bg-8 {
+  background-color: var(--dos-black);
+}
+.bg-1,
+.bg-9 {
+  background-color: var(--dos-blue);
+}
+.bg-2,
+.bg-10 {
+  background-color: var(--dos-green);
+}
+.bg-3,
+.bg-11 {
+  background-color: var(--dos-cyan);
+}
+.bg-4,
+.bg-12 {
+  background-color: var(--dos-red);
+}
+.bg-5,
+.bg-13 {
+  background-color: var(--dos-magenta);
+}
+.bg-6,
+.bg-14 {
+  background-color: var(--dos-brown);
+}
+.bg-7,
+.bg-15 {
+  background-color: var(--dos-light-gray);
+}
