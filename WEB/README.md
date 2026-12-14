@@ -116,6 +116,18 @@ npm run build
 
 Use `npm run format` to apply the repository's Prettier rules.
 
+## GitHub Pages
+
+The [Deploy to GitHub Pages workflow](../.github/workflows/deploy-pages.yml)
+builds the web app with Node.js 26 and publishes only `WEB/dist`. It runs when
+changes to `WEB` or the workflow are pushed to `main`, or when started manually
+from `main`.
+
+The site will be available at <https://smykhailov.github.io/comersnt/>.
+The workflow uses the Pages base path when building, so scripts, styles, fonts
+and optional music load correctly from the project URL without changing local
+development.
+
 ## Font licence
 
 `src/assets/fonts/WebPlus_IBM_VGA_8x16.woff` is "Px437 IBM VGA 8x16" from
