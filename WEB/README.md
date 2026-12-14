@@ -121,11 +121,33 @@ Use `npm run format` to apply the repository's Prettier rules.
 The [Deploy to GitHub Pages workflow](../.github/workflows/deploy-pages.yml)
 builds the web app with Node.js 26 and publishes only `WEB/dist`. It runs when
 changes to `WEB` or the workflow are pushed to `main`, or when started manually
-from `main`.
+from `main`. Build/upload and deployment run in separate jobs, with deployment
+depending on a successful build.
 
-The site will be available at <https://smykhailov.github.io/comersnt/>.
+The custom domain is <https://comersnt.cc/>. In the repository's
+**Settings > Pages**, set the publishing source to **GitHub Actions** and the
+custom domain to `comersnt.cc`. Pages must be enabled before running the
+workflow. A `CNAME` file is not required for Actions-based publishing.
+
+At the domain's DNS provider, replace the apex (`@`) parking records with these
+GitHub Pages records and point `www` directly to the GitHub Pages hostname:
+
+| Type  | Name | Value                |
+| ----- | ---- | -------------------- |
+| A     | @    | 185.199.108.153      |
+| A     | @    | 185.199.109.153      |
+| A     | @    | 185.199.110.153      |
+| A     | @    | 185.199.111.153      |
+| CNAME | www  | smykhailov.github.io |
+
+Preserve unrelated mail and verification records. Once DNS propagates and
+GitHub provisions the certificate, enable **Enforce HTTPS** in Pages settings.
+DNS propagation and certificate availability can take up to 24 hours.
+See [GitHub's custom-domain documentation](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+
 The workflow uses the Pages base path when building, so scripts, styles, fonts
-and optional music load correctly from the project URL without changing local
+and optional music load correctly at the custom domain's root, or at the default
+project URL when no custom domain is configured, without changing local
 development.
 
 ## Font licence
